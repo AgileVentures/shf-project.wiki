@@ -6,4 +6,4 @@ We use PivotalTracker.  [SHF PivotalTracker](https://www.pivotaltracker.com/n/pr
 
 Here's the basic workflow (draft 1.0):
 
-
+![PivotalTracker workflow v 1.0](shf-project/docs/pivotal_tracker_feature.png)
