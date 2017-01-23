@@ -8,3 +8,4 @@ This is the place for documents about the **SHF** (Svediges Hundforetagare / Swe
 
 - [How to Use I18n to Localize SHF](https://github.com/AgileVentures/shf-project/wiki/How-to-Use-I18n-to-Localize-SHF) : A guide for using I18n to localize SHF, with an example that walks through localizing a menu
 
+- [MembershipApplication State Diagram and Transition Table](https://github.com/AgileVentures/shf-project/wiki/Membership-Application-State-Diagram-and-Transition-Table)
