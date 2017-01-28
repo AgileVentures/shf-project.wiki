@@ -1,7 +1,7 @@
 ### January 28, 2017
-1. Establish / confirm standing (team) weekly meeting time (Friday's, at what \<time\>??)
+1. Establish / confirm standing (team) weekly meeting time (Friday's, at 19:30 UTC)
 2. Discuss sprint length (we had decided on 1 week at last meeting, but given that the client can only meet with us every two weeks it probably makes sense to have 2-week sprints)
-3. Establish standing bi-weekly client meeting (Tuesday, time?? - may need to confirm time with client)
+3. Establish standing bi-weekly client meeting (Tuesdays, 19:30 UTC)
 4. Review finished stories - mark as "Finished" if team agrees
   - [ ] https://www.pivotaltracker.com/story/show/138063103
   - [ ] https://www.pivotaltracker.com/n/projects/1904891/stories/138066675
@@ -19,6 +19,6 @@
 5. Discuss and decide how to record business/system requirements
   - [ ] https://www.pivotaltracker.com/story/show/137113879
 5. Reminders
-  - [ ] Next team meeting: Friday, February 3 (\<time\>)
+  - [ ] Next team meeting: Friday, February 3 19:30 UTC
 
 
