@@ -1,0 +1,24 @@
+### January 28, 2017
+1. Establish / confirm standing (team) weekly meeting time (Friday's, at what \<time\>??)
+2. Discuss sprint length (we had decided on 1 week at last meeting, but given that the client can only meet with us every two weeks it probably makes sense to have 2-week sprints)
+3. Establish standing bi-weekly client meeting (Tuesday, time?? - may need to confirm time with client)
+4. Review finished stories - mark as "Finished" if team agrees
+  - [ ] https://www.pivotaltracker.com/story/show/138063103
+  - [ ] https://www.pivotaltracker.com/n/projects/1904891/stories/138066675
+  - [ ] https://www.pivotaltracker.com/story/show/138063171
+    - [ ] Part 3: https://github.com/AgileVentures/shf-project/pull/129
+    - [ ] Part 2: https://github.com/AgileVentures/shf-project/pull/128
+    - [ ] Part 1: https://github.com/AgileVentures/shf-project/pull/127
+  - [ ] https://www.pivotaltracker.com/story/show/138126241
+  - [ ] https://www.pivotaltracker.com/story/show/138069705
+  - [ ] Others?
+5. Review outstanding stories in sprint
+  - [ ] Discussion or clarification required?
+  - [ ] Blockers?
+  - [ ] Sprint plan change required? (e.g. move unfinished story to next sprint)
+5. Discuss and decide how to record business/system requirements
+  - [ ] https://www.pivotaltracker.com/story/show/137113879
+5. Reminders
+  - [ ] Next team meeting: Friday, February 3 (\<time\>)
+
+
