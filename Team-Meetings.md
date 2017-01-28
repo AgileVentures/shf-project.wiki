@@ -1,7 +1,8 @@
 ### January 28, 2017
-1. Establish / confirm standing (team) weekly meeting time (Friday's, at 19:30 UTC)
+1. Establish / confirm standing (team) weekly meeting time (**Fridays, at 19:30 UTC**)
 2. Discuss sprint length (we had decided on 1 week at last meeting, but given that the client can only meet with us every two weeks it probably makes sense to have 2-week sprints)
-3. Establish standing bi-weekly client meeting (Tuesdays, 19:30 UTC)
+3. Establish standing bi-weekly client meeting (**Tuesdays, 19:30 UTC**) 
+  - [ ] (Susanna to confirm with client)
 4. Review finished stories - mark as "Finished" if team agrees
   - [ ] https://www.pivotaltracker.com/story/show/138063103
   - [ ] https://www.pivotaltracker.com/n/projects/1904891/stories/138066675
