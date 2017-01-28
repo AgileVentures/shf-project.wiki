@@ -12,6 +12,7 @@
     - [ ] Part 1: https://github.com/AgileVentures/shf-project/pull/127
   - [ ] https://www.pivotaltracker.com/story/show/138126241
   - [ ] https://www.pivotaltracker.com/story/show/138069705
+  - [ ] https://www.pivotaltracker.com/story/show/138382175
   - [ ] Others?
 5. Review outstanding stories in sprint
   - [ ] Discussion or clarification required?
@@ -23,5 +24,4 @@
   - [ ] Next team meeting: Friday, February 3 19:30 UTC
 
 BUGS found in production -- We should be sure to address this!  (I'm not sure when or where to put this into the agenda.  I don't want it too late because I want to make sure we have the time needed.)
-
 
