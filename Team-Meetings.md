@@ -21,4 +21,6 @@
 5. Reminders
   - [ ] Next team meeting: Friday, February 3 19:30 UTC
 
+BUGS found in production -- We should be sure to address this!  (I'm not sure when or where to put this into the agenda.  I don't want it too late because I want to make sure we have the time needed.)
+
 
