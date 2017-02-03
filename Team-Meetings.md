@@ -1,13 +1,19 @@
 ### February 3, 2017
-1. Review finished/delivered stories/chores/bugs - mark as "Finished" if team agrees
+1. Review finished/delivered stories/chores/bugs - mark as "Deliver" ~~"Finished"~~ if team agrees
   - https://www.pivotaltracker.com/n/projects/1904891
+
 2. Review outstanding stories/chores/bugs in sprint
   - Discussion or clarification required?
   - Blockers?
   - Sprint plan change required? (e.g. move unfinished story to next sprint)
-3. Reminders
+
+3. Issues / Thoughts ?
+  - Retrospectives:  We haven't been doing them.  I know that there are things that I think need to be revisited and reviewed (because we now understand more about the system).  I want to raise this so that we can think about how to work them in and take steps to do it.
+
+4. Reminders
   - Next client meeting on **Sunday, Feb 5 at 19:00 UTC**.
   - Next team meeting: **Friday, February 10 19:30 UTC**.
+
 
 ### January 28, 2017
 1. Establish / confirm standing (team) weekly meeting time (**Fridays, at 19:30 UTC**)
