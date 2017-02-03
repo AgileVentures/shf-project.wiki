@@ -1,5 +1,5 @@
 ### February 3, 2017
-1. Review finished/delivered stories/chores/bugs - mark as "Deliver" ~~"Finished"~~ if team agrees
+1. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
   - https://www.pivotaltracker.com/n/projects/1904891
 
 2. Review outstanding stories/chores/bugs in sprint
