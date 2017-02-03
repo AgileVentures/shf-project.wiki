@@ -1,3 +1,14 @@
+### February 3, 2017
+1. Review finished/delivered stories/chores/bugs - mark as "Finished" if team agrees
+  - https://www.pivotaltracker.com/n/projects/1904891
+2. Review outstanding stories/chores/bugs in sprint
+  - Discussion or clarification required?
+  - Blockers?
+  - Sprint plan change required? (e.g. move unfinished story to next sprint)
+3. Reminders
+  - Next client meeting on **Sunday, Feb 5 at 19:00 UTC**.
+  - Next team meeting: **Friday, February 10 19:30 UTC**.
+
 ### January 28, 2017
 1. Establish / confirm standing (team) weekly meeting time (**Fridays, at 19:30 UTC**)
 2. Discuss sprint length (we had decided on 1 week at last meeting, but given that the client can only meet with us every two weeks it probably makes sense to have 2-week sprints)
@@ -25,16 +36,4 @@
   - [ ] Next team meeting: Friday, February 3 19:30 UTC
 
 BUGS found in production -- We should be sure to address this!  (I'm not sure when or where to put this into the agenda.  I don't want it too late because I want to make sure we have the time needed.)
-
-### February 3, 2017
-1. Review finished/delivered stories/chores/bugs - mark as "Finished" if team agrees
-  - https://www.pivotaltracker.com/n/projects/1904891
-2. Review outstanding stories/chores/bugs in sprint
-  - Discussion or clarification required?
-  - Blockers?
-  - Sprint plan change required? (e.g. move unfinished story to next sprint)
-3. Reminders
-  - Next client meeting on **Sunday, Feb 5 at 19:00 UTC**.
-  - Next team meeting: **Friday, February 10 19:30 UTC**.
-
 
