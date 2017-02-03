@@ -7,8 +7,9 @@
   - Blockers?
   - Sprint plan change required? (e.g. move unfinished story to next sprint)
 
-3. Issues / Thoughts ?
-  - Retrospectives:  We haven't been doing them.  I know that there are things that I think need to be revisited and reviewed (because we now understand more about the system).  I want to raise this so that we can think about how to work them in and take steps to do it.
+3. Other Issues or Thoughts?
+  - What should we do to be prepared for the client meeting?  What do we want to accomplish in the meeting? How will we do it? 
+  - Retrospectives:  We haven't been doing them.  I know that there are things that I think need to be revisited and reviewed (because we now understand more about the system).  I want to raise this so that we can think about how to work them in and take steps to do it.  - ashley
 
 4. Reminders
   - Next client meeting on **Sunday, Feb 5 at 19:00 UTC**.
