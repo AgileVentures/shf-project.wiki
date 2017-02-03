@@ -30,9 +30,9 @@ BUGS found in production -- We should be sure to address this!  (I'm not sure wh
 1. Review finished/delivered stories/chores/bugs - mark as "Finished" if team agrees
   - https://www.pivotaltracker.com/n/projects/1904891
 2. Review outstanding stories/chores/bugs in sprint
-  - [ ] Discussion or clarification required?
-  - [ ] Blockers?
-  - [ ] Sprint plan change required? (e.g. move unfinished story to next sprint)
+  - Discussion or clarification required?
+  - Blockers?
+  - Sprint plan change required? (e.g. move unfinished story to next sprint)
 3. Reminders
   - Next client meeting on **Sunday, Feb 5 at 19:00 UTC**.
   - Next team meeting: **Friday, February 10 19:30 UTC**.
