@@ -6,7 +6,7 @@ We use PivotalTracker.  [SHF PivotalTracker](https://www.pivotaltracker.com/n/pr
 
 Here's the basic workflow for a **FEATURE** (draft 1.0):
 
-![PivotalTracker workflow v 1.0](https://raw.githubusercontent.com/AgileVentures/shf-project/develop/docs/pivotal_tracker_feature.png)
+![PivotalTracker workflow v 1.0](https://raw.githubusercontent.com/AgileVentures/shf-project/develop/docs/dev-workflow/pivotal_tracker_feature.png)
 
 
 'entry' = what you do when you enter the state.  Ex: When you go to the **Waiting for Client** state, you first _press the Deliver button_
