@@ -6,6 +6,7 @@
     - etc .....
   - Other items worked on during prior Sprint
     - list items here ....
+  - Demo (item 1 above)
 
 2. Review backlog for prioritization and clarification
   - List candidate items here
