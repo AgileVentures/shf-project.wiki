@@ -7,9 +7,17 @@
   - Other items worked on during prior Sprint
     - list items here ....
   - Demo (item 1 above)
+    - demo env: Heroku (shf-project.herokuapp.com)
+      - **team needs credentials for Heroku**
 
 2. Review backlog for prioritization and clarification
-  - List candidate items here
+  - Mapping & Geocoding
+  - Payments
+  - Emails to users (e.g. when membership is accepted)
+  - Password recover/change
+  - Company information entry (about the company, contact persons(s), etc.)
+  - Link to events
+  - Supporting "supportive" members
 
 3. Questions the team has for the client
 
