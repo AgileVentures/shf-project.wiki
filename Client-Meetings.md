@@ -10,6 +10,8 @@
       - **Client remarks**:
         - client accepts story
         - client wants to see _all_ company categories in companies index view
+          - One story: put into current production version - one row showing all categories
+          - 2nd story: mock up alternative(s)
   - Demo completed items
 
   - Accepted items go into production when?
