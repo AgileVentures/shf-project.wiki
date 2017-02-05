@@ -41,15 +41,16 @@ shf-project::DATABASE=> SELECT * FROM companies
 shf-project::DATABASE=> \g
 shf-project::DATABASE=> \q
 <your local prompt> $ git remote -v
-
+heroku	https://git.heroku.com/shf-project.git (fetch)
+heroku	https://git.heroku.com/shf-project.git (push)
 <your local prompt> $ git fetch heroku
 ```
   The above will:
   1. send all query output to a file named `psql-output-101702041700.txt` on your Heroku server
   2. execute the query `SELECT * FROM companies`
   3. quit psql (`\q`)
-  4. list the remotes associated with your heroku git repo
-  5. do a git fetch to update your local herkou git repo with what's on your Heroku server
+  4. list the remotes associated with your heroku git repo (the remote it typically named `heroku`)
+  5. do a git fetch to update your local git repo with what's on your Heroku server (via the remote named `heroku`)
 
 * After the `git fetch`, you should have `pysql-output-101702041700.txt` on your local machine, where you can look at the results of the SQL query `SELECT * FROM companies`
 
