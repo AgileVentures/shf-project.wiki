@@ -52,7 +52,7 @@ heroku	https://git.heroku.com/shf-project.git (push)
   4. list the remotes associated with your heroku git repo (the remote it typically named `heroku`)
   5. do a git fetch to update your local git repo with what's on your Heroku server (via the remote named `heroku`)
 
-* After the `git fetch`, you should have `pysql-output-101702041700.txt` on your local machine, where you can look at the results of the SQL query `SELECT * FROM companies`
+* After the `git fetch`, you should have `psql-output-101702041700.txt` on your local machine, where you can look at the results of the SQL query `SELECT * FROM companies`
 
 * See the psql commands for Input/Output for more  (from psql help via `\?`):
   ```
