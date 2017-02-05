@@ -27,7 +27,7 @@
     = Reminder for upcoming membership renewal
   - Password recover/change
     - **Admin changes password for user**  (one of top priorities)
-    - Self-service bu user
+    - Self-service by user
   - **Company information entry** (about the company, contact persons(s), etc.)
   - Link to events
   - Supporting "supportive" members
