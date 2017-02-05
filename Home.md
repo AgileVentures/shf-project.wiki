@@ -4,11 +4,14 @@ This is the place for documents about the **SHF** (Svediges Hundforetagare / Swe
 
 ## Table of Contents:
 
-- Meeting Agendas and Notes
+### Meeting Agendas and Notes
   - [Team Meetings](https://github.com/AgileVentures/shf-project/wiki/Team-Meetings)
   - [Client Meetings](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)
 
+### SHF Business: Goals, Rules, Decisions, Features
+- [SHF Business Goals, Rules, and Decisions](https://github.com/AgileVentures/shf-project/wiki/SHF-Business-Goals,-Rules,-and-Decisions)
 
+### Developing and Contributing
 - [Workflow: Using PivotalTracker](https://github.com/AgileVentures/shf-project/wiki/Workflow:-Using-Pivotal-Tracker) - how we use PivotalTracker
 
 - [How to Use I18n to Localize SHF](https://github.com/AgileVentures/shf-project/wiki/How-to-Use-I18n-to-Localize-SHF) : A guide for using I18n to localize SHF, with an example that walks through localizing a menu
