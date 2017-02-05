@@ -32,4 +32,4 @@
 4. Questions the client has for the team
 
 5. Confirm date and time for next client meeting
-  - **Tuesday, February 21 - 19:30 UTC**
+  - **Thursday, February 23 - 19:30 UTC**
