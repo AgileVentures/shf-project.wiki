@@ -7,7 +7,7 @@
     - [Members get Newsletter: download emails to csv](https://www.pivotaltracker.com/story/show/133081751)
       - **Client remarks**: CSV fields are sufficient, client accepts story
     - [Ability to show/hide company search form](https://www.pivotaltracker.com/story/show/138068115)
-      **Client remarks**:
+      - **Client remarks**:
         - client accepts story
         - client wants to see _all_ company categories in companies index view
   - Demo completed items
