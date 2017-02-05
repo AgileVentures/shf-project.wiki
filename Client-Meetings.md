@@ -14,7 +14,7 @@
           - 2nd story: mock up alternative(s)
   - Demo completed items
 
-  - Accepted items go into production when?
+  - Accepted items go into production shortly after client meeting.
 
 2. Review backlog for prioritization and clarification  (**bolded items** are highest priority)
   - **Mapping & Geocoding** (default landing page)
