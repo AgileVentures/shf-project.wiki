@@ -3,16 +3,26 @@
 1. Review of prior Sprint, completed February 3, 2017
   - Work completed during the sprint (stories & bugs visible to client)
     - [Delete company associated with deleted membership application.](https://www.pivotaltracker.com/story/show/138063171)
+      - **Client remarks**: client accepts story
     - [Members get Newsletter: download emails to csv](https://www.pivotaltracker.com/story/show/133081751)
+      - **Client remarks**: CSV fields are sufficient, client accepts story
     - [Ability to show/hide company search form](https://www.pivotaltracker.com/story/show/138068115)
   - Demo completed items
+    - **Client remarks**: client accepts story
 
-2. Review backlog for prioritization and clarification
-  - Mapping & Geocoding
+  - Accepted items go into production when?
+
+2. Review backlog for prioritization and clarification  (**bolded items** are highest priority)
+  - **Mapping & Geocoding** (default landing page)
+    - Company location on map
+    - Click pin and see company info
+    - Company URL - click to open separate window/tab
   - Payments
   - Emails to users (e.g. when membership is accepted)
   - Password recover/change
-  - Company information entry (about the company, contact persons(s), etc.)
+    - **Admin changes password for user**  (one of top priorities)
+    - Self-service bu user
+  - **Company information entry** (about the company, contact persons(s), etc.)
   - Link to events
   - Supporting "supportive" members
   - Others ??
