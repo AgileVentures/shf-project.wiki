@@ -22,7 +22,9 @@
     - Click pin and see company info
     - Company URL - click to open separate window/tab
   - Payments
-  - Emails to users (e.g. when membership is accepted)
+  - Emails to users
+    - When membership is accepted
+    = Reminder for upcoming membership renewal
   - Password recover/change
     - **Admin changes password for user**  (one of top priorities)
     - Self-service bu user
