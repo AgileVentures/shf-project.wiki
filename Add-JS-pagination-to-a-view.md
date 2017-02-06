@@ -69,7 +69,7 @@ In ```applications.js```, add a callback function that looks like this (modified
 ```
 $('body').on('ajax:success', '.companies_pagination', function (e, data) {
       $('#companies_list').html(data);
-    });
+});
 ```
 Here, we are adding a callback function for all elements on the page that have class ```.companies_pagination```.  As we saw above, that is the class we gave to the pagination links ("Next", "Previous", etc.).
 
