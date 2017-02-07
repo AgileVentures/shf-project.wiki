@@ -50,6 +50,12 @@ In the code snippet below, we are:
 ```
 (Note that we are also using a div of class ```.center``` to style the pagination links)
 
+For more information, see those links:
+
+https://gist.github.com/jeroenr/3142686, and
+
+https://github.com/bootstrap-ruby/will_paginate-bootstrap
+
 ### Step 2: Enable controller action to respond to XHR request
 The controller action for this particular example view looks like this:
 ```
