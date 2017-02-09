@@ -7,8 +7,8 @@
 3. Review outstanding stories/chores/bugs in sprint
 
 4. Reminders
-  - Next client meeting on **February 23rd, 19:30 UTC**.
-  - Next team meeting: **Friday, February 17 19:30 UTC**.
+  - Next client meeting on **February 23rd, 18:30 UTC**.
+  - Next team meeting: **Friday, February 17 18:30 UTC**.
 
 <hr>
 
