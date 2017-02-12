@@ -24,7 +24,12 @@ If at all possible or relevant, include a link to PivotalTracker or a document o
 This is a unique identifier assigned to every SHF member.  Currently, it's assigned manually when a SHF admin approves an applicant for membership.  SHF-project should assign it automatically in the future.
 
 
-### Companies -- when they're considered "complete" or not.  And what "complete" means.
+## Companies
+
+### Org. Nr. (Swedish Company Number)
+These are unique identifying numbers assigned by the government. Some member 'companies' have an org. nr. that is actually for an individual. The gem we use, `orgnummer` seems to be a bit buggy when telling us whether the number belongs to an individual or not.  Since we don't reliably know if the number is for an individual or company, we don't display the number publicly.  Admins can see the number so that they can use it to look up information when determining if an applicant should be a member.
+
+### When they're considered "complete" or not.  And what "complete" means.
 When someone fills out their application for SHF membership, they need to enter the unique organization number (sveriges org. nr.) for their company.  If/when they are approved for membership, then they can provide details about their company -- the name, location, etc.  (No need to provide the information if they are not approved.  The org. nr. and documentation they provide is sufficient for the SHF admins to look up information.)
 
 Until a company _name_ and _region_ have been provided, the information for a company is not _complete_ and the company will not be displayed on the website. 
