@@ -10,6 +10,10 @@
 
 
 ## Deploying to the production server:
+
+- setting up the system ('droplet') on DigitalOcean
+  - must set up swap space otherwise it may run out of memory and kill the compilation process
+
 - uses config/deploy.rb and Capfile
   - how is APP_PATH set?  
 
