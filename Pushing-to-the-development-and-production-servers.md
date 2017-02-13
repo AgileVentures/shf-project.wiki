@@ -1,4 +1,9 @@
 
+## Setting up the deployment server
+The server is set up as described in this tutorial:
+https://gorails.com/deploy/ubuntu/16.04  (The GoRails guide to deploying Ruby on Rails (on DigitalOcean) )
+
+
 ## Pushing to the development server:
 - uses CI set up via sempaphore (github hook)
   - need to see what that is; 
