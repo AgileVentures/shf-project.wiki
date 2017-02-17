@@ -1,3 +1,23 @@
+### February 17, 2017
+1. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+  - https://www.pivotaltracker.com/n/projects/1904891
+
+2. Review outstanding stories/chores/bugs in sprint 7
+
+3. Review questions for client
+  a. **Member address**
+    - Currently, there is no address attached directly to the member (user) account.  Rather there is an address associated with a user's membership application.  However a user can have multiple Applications. Does this mean that each application can have a different address associated with that particular user?
+    - We also know that in the future - when we accept payments online from members - we will need to send a receipt to the member that contains the member's address. For that we will need to have a single address associated with the user that would be included in the receipt.
+    - **Proposal** - Add an address directly to the user's account.  This address would be the default for membership applications as well as for payment receipt.  (if we need to accommodate a different Address for a specific membership application then we could do that also)
+
+4. Plan sprint 8
+
+5. Reminders
+  - Next client meeting on **February 23rd, 18:30 UTC**.
+  - Next team meeting: **Friday, February 24 18:30 UTC**.
+
+<hr>
+
 ### February 9, 2017
 1. Review Susanna's UI designs for company search/mapping
 
