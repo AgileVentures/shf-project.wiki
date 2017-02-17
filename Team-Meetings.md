@@ -7,15 +7,10 @@
 3. Review questions for client
 
   a. **Member address**
-    - Currently, there is no address attached directly to the member (user) account.  Rather there is an address associated with a user's membership application.  However a user can have multiple Applications.
-    - We also know that in the future - when we accept payments online from members - we will need to send a receipt to the member that contains the member's address. For that we will need to have a single address associated with the user that would be included in the receipt.
-    - **Proposal** - Add two addresses directly to the user's account.  One address is "mailing" and the other "billing".
-The "mailing" address would be the default for membership applications, and the "billing" address would be used for payment/billing purposes.
-        - We want to be in compliance with Swedish privacy laws
-        - Where do we send mailings to the user?
-        - Where do we send the billing and/or receipt?
-        - Note: we could ask the user if we should use their personal address or a company address.
-  
+    - Currently, there is no address attached directly to the member (user) account.  Rather there is an address associated with a user's membership application.  However a user can have multiple Applications, which could lead to duplication and errors in data entry.
+    - **Proposal** - Add the user's address directly to the user's account.  We could call this the "mailing" address or the "home" address - whichever is most appropriate.  This address would be used for all membership applications created by the user.
+        - NOTE: We want to be in compliance with Swedish privacy laws
+
   b. **Review the "All Users" view**
     - What information would be helpful in assessing in managing users and user activity?
 
