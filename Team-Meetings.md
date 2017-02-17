@@ -11,7 +11,7 @@
     - We also know that in the future - when we accept payments online from members - we will need to send a receipt to the member that contains the member's address. For that we will need to have a single address associated with the user that would be included in the receipt.
     - **Proposal** - Add an address directly to the user's account.  This address would be the default for membership applications as well as for payment receipt.  (if we need to accommodate a different Address for a specific membership application then we could do that also)
   
-  b. **Review the "All Users" view
+  b. **Review the "All Users" view**
     - What information would be helpful in assessing in managing users and user activity?
 
 4. Plan sprint 8
