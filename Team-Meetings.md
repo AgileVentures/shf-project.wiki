@@ -13,6 +13,7 @@
 
   b. **Review the "All Users" view**
     - What information would be helpful in assessing in managing users and user activity?
+    - When we move the user address to the user account (from membership application) we will also be able to show user name and address (if useful).
 
 4. Plan sprint 8
 
