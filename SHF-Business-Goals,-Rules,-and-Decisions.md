@@ -16,11 +16,11 @@ If at all possible or relevant, include a link to PivotalTracker or a document o
 - provide value to members by promoting them and their companies on the SHF website
   - providing value to members mean members will find it worthwhile to continue paying to be a member of SHF!
 - provide value to "visitors": people that are not members, that are browsing the SHF website, **looking for ethical dog-industry/dog service companies that can help them**
-  - the main reason people ("visitors") come to the SHF website is to find dog-related services that can help them.
+  - **The main reason people ("visitors") come to the SHF website is to find dog-related services that can help them.**
   - Sweden has a growing group of retired people that are getting dogs after their children have grown and moved away.  (Pensioners / "empty-nesters" ).  This is a group / demographic to be very aware of.  Want to be sure that the site is easy for that group to use
 
 
-Searching for Companies:
+### Searching for Companies:
   - Visitors want to be able to find a company that is nearby.  They may start out searching for a company that provides the services they want (the _business categories_) that is within a certain distance.  
   - Visitors may want to adjust the distance.  Ex:  if they didn't find enough companies within 10km, they may want to adjust the distance to search for companies within 15km.
     - We may want to sort companies by distance (closest are at the top of the list)
