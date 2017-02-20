@@ -21,3 +21,5 @@ This is the place for documents about the **SHF** (Svediges Hundforetagare / Swe
   - [How to Use I18n to Localize SHF](https://github.com/AgileVentures/shf-project/wiki/How-to-Use-I18n-to-Localize-SHF) : A guide for using I18n to localize SHF, with an example that walks through localizing a menu
   - [Notes on looking at DB info on Heroku](https://github.com/AgileVentures/shf-project/wiki/Notes-on-looking-at-DB-info-on-Heroku)
   - [Add JS pagination to a view](https://github.com/AgileVentures/shf-project/wiki/Add-JS-pagination-to-a-view)
+
+### Design Considerations
