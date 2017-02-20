@@ -85,4 +85,4 @@ The callback fires when an XHR request, initiated by the user clicking on one of
 
 The rendered HTML returned by the controller is represented here in the ```data``` argument to the (anonymous) callback handler function.  That function simply replaces the existing div containing the paginated table with the updated div.
 
-Note that here we are delegating the callback handling to the body of the DOM.  This is because the pagination links that are associated with the callback Will be replaced when the div is replaced.  Delegating to the body ensures that the callback will still be enabled for the replacement links.
+Note that here we are delegating the callback handling to the body of the DOM.  This is because the pagination links that are associated with the callback will be replaced when the div is replaced.  Delegating to the body ensures that the callback will still be enabled for the replacement links.
