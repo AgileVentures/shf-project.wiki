@@ -23,3 +23,4 @@ This is the place for documents about the **SHF** (Svediges Hundforetagare / Swe
   - [Add JS pagination to a view](https://github.com/AgileVentures/shf-project/wiki/Add-JS-pagination-to-a-view)
 
 ### Design Considerations
+  - [Addresses and Geolocation ](https://www.pivotaltracker.com/n/projects/1904891/stories/140192663)
