@@ -2,7 +2,7 @@
 
 ### February 23, 2017
 
-1. Review of prior Sprint, completed February ??, 2017
+1. Review of prior Sprint, completed February 17, 2017
   - Work completed during the sprint (stories & bugs visible to client)
 
   - Demo completed items
@@ -11,7 +11,18 @@
 
 2. Review how the "Status buttons" work
   - diagram showing the basic flow / status changes
-  - go over how "need more information from applicant" and "applicantion is ready for review" works
+  - go over how "need more information from applicant" and "application is ready for review" works
+
+3. Questions for client
+  a. Member address
+
+Currently, there is no address attached directly to the member (user) account. Rather there is an address associated with a user's membership application. However a user can have multiple Applications, which could lead to duplication and errors in data entry.
+Proposal - Add the user's address directly to the user's account. We could call this the "mailing" address or the "home" address - whichever is most appropriate. This address would be used for all membership applications created by the user.
+NOTE: We want to be in compliance with Swedish privacy laws
+  b. Review the "All Users" view
+
+What information would be helpful in assessing in managing users and user activity?
+When we move the user address to the user account (from membership application) we will also be able to show user name and address (if useful).
 
 3. Review backlog for prioritization and clarification  (**bold items** are highest priority)
 The focus is on what provides value to the members; what things the members can see.
