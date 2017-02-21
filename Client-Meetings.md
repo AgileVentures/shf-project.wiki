@@ -24,7 +24,7 @@
     - What information would be helpful in assessing in managing users and user activity?
     - When we move the user address to the user account (from membership application) we will also be able to show user name and address (if useful).
 
-3. Review backlog for prioritization and clarification  (**bold items** are highest priority)
+4. Review backlog for prioritization and clarification  (**bold items** are highest priority)
 The focus is on what provides value to the members; what things the members can see.
 
   - **Mapping & Geocoding** (default landing page)
@@ -47,13 +47,10 @@ The focus is on what provides value to the members; what things the members can 
   - "Supportive" memberships
   - Others ??
 
-3. Questions the team has for the client
+5. Questions the client has for the team
 
-4. Questions the client has for the team
-
-5. Confirm date and time for next client meeting
-  - ** ???  - 19:30 UTC**
-
+6. Confirm date and time for next client meeting
+  - ** March 7 - 18:30 UTC**
 
 ---
 ## Past Meetings (recent = at the top)
