@@ -11,6 +11,11 @@ This is the place for documents about the **SHF** (Svediges Hundforetagare / Swe
 ### SHF Business: Goals, Rules, Decisions, Features
 - [SHF Business Goals, Rules, and Decisions](https://github.com/AgileVentures/shf-project/wiki/SHF-Business-Goals,-Rules,-and-Decisions)
 
+
+#### Design Considerations - discussions and decisions
+  - [Addresses and Geolocation ](https://www.pivotaltracker.com/n/projects/1904891/stories/140192663) This takes you to the item in PivotalTracker.  There is a discussion there in the 'Activity' section about the considerations, classes, and decisions for handling addresses and geocoding and mapping. 
+
+
 ### Developing and Contributing
 - [Workflow: Using PivotalTracker](https://github.com/AgileVentures/shf-project/wiki/Workflow:-Using-Pivotal-Tracker) - how we use PivotalTracker
 - [MembershipApplication State Diagram and Transition Table](https://github.com/AgileVentures/shf-project/wiki/Membership-Application-State-Diagram-and-Transition-Table)
@@ -21,6 +26,3 @@ This is the place for documents about the **SHF** (Svediges Hundforetagare / Swe
   - [How to Use I18n to Localize SHF](https://github.com/AgileVentures/shf-project/wiki/How-to-Use-I18n-to-Localize-SHF) : A guide for using I18n to localize SHF, with an example that walks through localizing a menu
   - [Notes on looking at DB info on Heroku](https://github.com/AgileVentures/shf-project/wiki/Notes-on-looking-at-DB-info-on-Heroku)
   - [Add JS pagination to a view](https://github.com/AgileVentures/shf-project/wiki/Add-JS-pagination-to-a-view)
-
-### Design Considerations
-  - [Addresses and Geolocation ](https://www.pivotaltracker.com/n/projects/1904891/stories/140192663) This takes you to the item in PivotalTracker.  There is a discussion there in the 'Activity' section about the considerations, classes, and decisions for handling addresses and geocoding and mapping. 
