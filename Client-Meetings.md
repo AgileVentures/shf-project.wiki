@@ -15,12 +15,15 @@
 
 3. Questions for client
 
-  a. **Member address**
+  a. **Addresses: mailing, billing, company location(s)**
+    - We need to all understand the different addresses to track, and how to make it easy for the users to enter them (providing defaults).  See the [1 page PDF sketch and notes](https://github.com/AgileVentures/shf-project/blob/develop/docs/SHF%20Addresses%20-%20ideas%20version%201.0.pdf)
+
+  b. **Member address**
     - Currently, there is no address attached directly to the member (user) account. Rather there is an address associated with a user's membership application. However a user can have multiple Applications, which could lead to duplication and errors in data entry.
     - **Proposal** - Add the user's address directly to the user's account. We could call this the "mailing" address or the "home" address - whichever is most appropriate. This address would be used for all membership applications created by the user.
       - NOTE: We want to make sure we are in compliance with Swedish privacy laws
 
-  b. **Review the "All Users" view**
+  c. **Review the "All Users" view**
     - What information would be helpful in assessing in managing users and user activity?
     - When we move the user address to the user account (from membership application) we will also be able to show user name and address (if useful).
 
