@@ -1,0 +1,27 @@
+The production server: configuration, backups, etc.
+
+## Configuration
+Is a *DigitalOcean* droplet
+
+Configured just like [this GoRails guide on setting up a Ruby on Rails production environment: 'Deploy Ruby On Rails on Ubuntu 14.04 Trusty Tahr'](https://gorails.com/deploy/ubuntu/14.04)
+
+
+
+## Logs
+The logs (the logs in the Rails /logs directory) are 'rotated' using the unix `logrotate` program.
+This means that the logs are copied and compressed on a certain schedule so that we don't end up with 1 giant log file.
+
+The log rotation schedule was set up as is described in this guide:
+[GoRails guide 'Rotating Rails Production Logs with LogRotate'](https://gorails.com/guides/rotating-rails-production-logs-with-logrotate)
+
+Except that we currently keep *all* logs.  Until we know how much data to keep and/or have another place to store the older logs, we will keep them all.
+
+Before changing `/etc/logrotation.conf`, a copy of the file was saved as `/etc/logrotation.conf.orig`
+
+## Backups
+
+Backups were set up using the `backups` and `whenever` gems as is described in this [GoRails guide for setting up production backups: 'Hourly Production Server Database And File Backups'](https://gorails.com/guides/hourly-production-server-database-and-file-backups) ***EXCEPT*** backups are done _daily_ instead of hourly since the current use is not that heavy.
+
+[Backup a Rails Database With the Backup and Whenever Gems](http://vladigleba.com/blog/2014/06/30/backup-a-rails-database-with-the-backup-and-whenever-gems/) is a blog post that describes setting up backups using the same approach.  This blog post describes how to set up the configuration for the `whenever` gem.
+
+
