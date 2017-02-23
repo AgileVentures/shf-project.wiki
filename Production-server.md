@@ -3,8 +3,11 @@ The production server: configuration, backups, etc.
 ## Configuration
 Is a *DigitalOcean* droplet
 
-Configured just like [this GoRails guide on setting up a Ruby on Rails production environment: 'Deploy Ruby On Rails on Ubuntu 14.04 Trusty Tahr'](https://gorails.com/deploy/ubuntu/14.04)
+Configured with this process [this GoRails guide on setting up a Ruby on Rails production environment: 'Deploy Ruby On Rails on Ubuntu 14.04 Trusty Tahr'](https://gorails.com/deploy/ubuntu/14.04)
 
+With these differences:
+- no documentation is installed for any gems.  This is accomplished by setting the `--no-documentation` option for the `deploy` user as follows:
+  - when you're logged in to the production server as the `deploy` user, execute this command: `echo "gem: --no-document" > ~/.gemrc`
 
 
 ## Logs
