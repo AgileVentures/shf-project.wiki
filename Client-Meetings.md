@@ -1,6 +1,6 @@
 ## Upcoming Meetings:
 
-### February 23, 2017
+### February 23, 2017, 18:30 UTC
 
 1. Review of prior Sprint, completed February 17, 2017
   - Work completed during the sprint (stories & bugs visible to client)
