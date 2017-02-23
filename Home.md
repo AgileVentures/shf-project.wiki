@@ -21,7 +21,7 @@ This is the place for documents about the **SHF** (Svediges Hundforetagare / Swe
 - [MembershipApplication State Diagram and Transition Table](https://github.com/AgileVentures/shf-project/wiki/Membership-Application-State-Diagram-and-Transition-Table)
 
 - Production configuration
-  - []()
+  - [Production server configuration](https://github.com/AgileVentures/shf-project/wiki/Production-server)
   - [Pushing to the development and production servers](https://github.com/AgileVentures/shf-project/wiki/Pushing-to-the-development-and-production-servers)
 
 ### How-tos:
