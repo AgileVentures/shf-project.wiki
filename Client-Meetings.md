@@ -7,6 +7,7 @@
 
   - Demo completed items
 
+
   - Accepted items go into production shortly after client meeting.
 
 2. Review how the "Status buttons" work
@@ -26,6 +27,8 @@
   c. **Review the "All Users" view**
     - What information would be helpful in assessing in managing users and user activity?
     - When we move the user address to the user account (from membership application) we will also be able to show user name and address (if useful).
+      - Client feedback:
+        - Show the **Open** applications
 
 4. Review backlog for prioritization and clarification  (**bold items** are highest priority)
 The focus is on what provides value to the members; what things the members can see.
