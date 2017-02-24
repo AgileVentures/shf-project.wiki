@@ -13,6 +13,8 @@ There are services that will provide that information. (Google is one such servi
 **"Mapping"** = display a location on a map.  The map might be 'static' (you can't zoom or move around ['pan'] with it) or 'dynamic' (you can zoom in and out and pan around)
 
 
+## Main gems to use / consider:
+
 ### Geocoder gem
 <http://www.rubygeocoder.com/>
 
@@ -20,14 +22,19 @@ There are services that will provide that information. (Google is one such servi
 
 Easily do geocoding and reverse geocoding.  You can specify the service you want to use.  Will also automagically compute distances and places "nearby".
 
-A good basic tutorial:  https://www.sitepoint.com/geocoder-display-maps-and-find-places-in-rails/
-
-Free RailsCast episode:  http://railscasts.com/episodes/273-geocoder
-
 ### GeoMaps4Rails gem
 <https://github.com/apneadiving/Google-Maps-for-Rails>
 
 Easily display Google maps.  Uses Javascript to display maps.  You can easily customize markers, display polygons, lines, etc.  
+
+
+## Resources, Tutorials, Examples:
+
+
+A good basic tutorial:  https://www.sitepoint.com/geocoder-display-maps-and-find-places-in-rails/
+
+Free RailsCast episode:  http://railscasts.com/episodes/273-geocoder
+
 
 Simple tutorial for German address geolocating with Google: 
 http://larsgebhardt.de/advanced-geocoding-with-ruby-on-rails/
