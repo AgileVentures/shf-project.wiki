@@ -15,6 +15,11 @@ Environment variables are used to set passwords, users, etc.  These are set in a
 
 
 ## Logs
+
+### cron log
+By default, Ubuntu does not log cron activity to a separate log.  This was changed by editing `\etc\rsyslog.d\50-default.conf` and removing the `#` to uncomment out the line before `cron.*`.  Then `rsyslog` the and `cron` services were restarted.
+
+### Log rotation
 The logs (the logs in the Rails /logs directory) are 'rotated' using the unix `logrotate` program.
 This means that the logs are copied and compressed on a certain schedule so that we don't end up with 1 giant log file.
 
