@@ -56,7 +56,7 @@ The focus is on what provides value to the members; what things the members can 
 5. Questions the client has for the team
 
 6. Confirm date and time for next client meeting
-  - **March 7 - 18:30 UTC**
+  - **March 6 - 18:30 UTC**
 
 ---
 ## Past Meetings (recent = at the top)
