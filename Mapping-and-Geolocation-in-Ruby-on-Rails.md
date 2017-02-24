@@ -2,27 +2,32 @@
 
 _This is a work in progress.  If you have any links to resources that might be helpful, add them!_
 
-- [Geocoding](#geocoding)
-- [Mapping (displaying location(s) on a map)](#mapping)
-- [Working Examples](#working-examples)
 
----
 
-## Geocoding
 **"Geocoding"** means to take information that represents a place (ex: an address) and get the *latitude and longitude* coordinates for it.
 
 **"Reverse geocoding"** really is the reverse of that:  given a latitude and longitude, get the address.
 
 There are services that will provide that information. (Google is one such service).  You need a way to send a message to the service and then deal with the information it sends back.
 
+**"Mapping"** = display a location on a map.  The map might be 'static' (you can't zoom or move around ['pan'] with it) or 'dynamic' (you can zoom in and out and pan around)
 
-The Geocoder gem:
-http://www.rubygeocoder.com/
-https://github.com/alexreisner/geocoder
+
+### Geocoder gem
+<http://www.rubygeocoder.com/>
+
+<https://github.com/alexreisner/geocoder>
+
+Easily do geocoding and reverse geocoding.  You can specify the service you want to use.  Will also automagically compute distances and places "nearby".
 
 A good basic tutorial:  https://www.sitepoint.com/geocoder-display-maps-and-find-places-in-rails/
 
 Free RailsCast episode:  http://railscasts.com/episodes/273-geocoder
+
+### GeoMaps4Rails gem
+<https://github.com/apneadiving/Google-Maps-for-Rails>
+
+Easily display Google maps.  Uses Javascript to display maps.  You can easily customize markers, display polygons, lines, etc.  
 
 Simple tutorial for German address geolocating with Google: 
 http://larsgebhardt.de/advanced-geocoding-with-ruby-on-rails/
@@ -31,17 +36,6 @@ http://larsgebhardt.de/advanced-geocoding-with-ruby-on-rails/
 
 A few tips:  http://hankstoever.com/posts/11-Pro-Tips-for-Using-Geocoder-with-Rails
 
-
----
-## Mapping
-
-Display a location (or locations) on a map.
-
-### Resources and Info:
-
----
-
-## Tutorials 
 
 Another basic tutorial, mostly focusing on displaying maps:
 
@@ -55,12 +49,7 @@ Another basic tutorial, mostly focusing on displaying maps:
 
 <https://github.com/thesuss/sf-online-august>
 
-
-<http://garden-club.herokuapp.com/>
-
 <http://garden-club.herokuapp.com/users/1/profile>
-
-<http://garden-club.herokuapp.com/articles/2>
 
 
 #### AgileVentures:
