@@ -6,6 +6,7 @@
   - Work completed during the sprint (stories & bugs visible to client)
 
   - Demo completed items
+    - **All stories accepted**
 
 
   - Accepted items go into production shortly after client meeting.
@@ -24,10 +25,19 @@
     - **Proposal** - Add the user's address directly to the user's account. We could call this the "mailing" address or the "home" address - whichever is most appropriate. This address would be used for all membership applications created by the user.
       - NOTE: We want to make sure we are in compliance with Swedish privacy laws
 
+  - **Client Review:**
+    - Mailing address for Member
+      - enter after membership is accepted
+    - Billing address for Member
+      - implement later after payments work
+      - only one billing address possible
+    - Company address - Can be multiple locations
+      - enter after membership is accepted
+
   c. **Review the "All Users" view**
     - What information would be helpful in assessing in managing users and user activity?
     - When we move the user address to the user account (from membership application) we will also be able to show user name and address (if useful).
-      - Client feedback:
+      - **Client feedback:**
         - Show the **Open** applications
 
 4. Review backlog for prioritization and clarification  (**bold items** are highest priority)
