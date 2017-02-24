@@ -2,9 +2,11 @@
 
 _This is a work in progress.  If you have any links to resources that might be helpful, add them!_
 
-- [Geocoding](#Geocoding)
-- [Mapping (displaying location(s) on a map)](#Mapping)
-- Working Examples
+- [Geocoding](#geocoding)
+- [Mapping (displaying location(s) on a map)](#mapping)
+- [Working Examples](#working-examples)
+
+---
 
 ## Geocoding
 **"Geocoding"** means to take information that represents a place (ex: an address) and get the *latitude and longitude* coordinates for it.
@@ -30,7 +32,7 @@ http://larsgebhardt.de/advanced-geocoding-with-ruby-on-rails/
 A few tips:  http://hankstoever.com/posts/11-Pro-Tips-for-Using-Geocoder-with-Rails
 
 
-
+---
 ## Mapping
 
 Display a location (or locations) on a map.
@@ -42,19 +44,23 @@ Display a location (or locations) on a map.
 ## Tutorials 
 
 Another basic tutorial, mostly focusing on displaying maps:
-https://anadea.info/blog/how-to-integrate-google-maps-into-ruby-on-rails-app
+
+<https://anadea.info/blog/how-to-integrate-google-maps-into-ruby-on-rails-app>
 
 
 ## Working examples:
 
 #### CraftAcademy projects:
-http://slow-food-august.herokuapp.com/
-https://github.com/thesuss/sf-online-august
+<http://slow-food-august.herokuapp.com/>
+
+<https://github.com/thesuss/sf-online-august>
 
 
-http://garden-club.herokuapp.com/
-http://garden-club.herokuapp.com/users/1/profile
-http://garden-club.herokuapp.com/articles/2
+<http://garden-club.herokuapp.com/>
+
+<http://garden-club.herokuapp.com/users/1/profile>
+
+<http://garden-club.herokuapp.com/articles/2>
 
 
 #### AgileVentures:
