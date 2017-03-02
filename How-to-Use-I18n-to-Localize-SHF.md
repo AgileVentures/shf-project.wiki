@@ -30,6 +30,10 @@ run the i18n-tasks command to see if there are any translations that exist in on
 
 `i18n-task health` is another good command.  Run and look at the documentation for i18n-tasks for more info. `i18n-tasks --help` to see all commands.
 
+### Things to Keep in Mind as you Localise
+
+This is a really good list of things you need to be thinking about as you localize.  This is how MediaWiki does Localisation/Internationalisation, but has tips that apply for anyone working on any system:
+  - [Localisation - Hints](https://www.mediawiki.org/wiki/Localisation#Internationalisation_hints)  
 
 ## How to replace text in a menu (localizing a menu entry)
 
