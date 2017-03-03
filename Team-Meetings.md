@@ -1,3 +1,17 @@
+### March 3, 2017
+1. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+  - https://www.pivotaltracker.com/n/projects/1904891
+
+2. Review outstanding stories/chores/bugs in sprint 8
+
+3. Review questions for client
+
+4. Plan sprint 9
+
+5. Reminders
+  - Next client meeting on **March 6 - 18:30 UTC**.
+  - Next team meeting: **Friday, March 10 18:30 UTC**.
+
 ### February 17, 2017
 1. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
   - https://www.pivotaltracker.com/n/projects/1904891
