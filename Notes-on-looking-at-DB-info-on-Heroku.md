@@ -10,7 +10,8 @@ This is written for this project (SHF-project), but should work for any project 
 ## Log in and Start Postgesql on Heroku
 * Log in to Heroku:  `heroku login`  (from a local shell)
 
-* Start the Postgres command line interface: `heroku pg:psql`
+* Start the Postgres command line interface: `heroku pg:psql --app shf-project`
+  `--app shf-project`  will use the database associated with the application `shf-project`
   You should see heroku connect to postgresql and then psql should show the version and a prompt:
 ```
 --> Connecting to postgresql-regular-17431
