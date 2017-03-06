@@ -1,5 +1,42 @@
 ## Upcoming Meetings:
 
+### March 6, 2017
+
+1. Review of prior Sprint, completed February 3, 2017
+  - Work completed during the sprint (stories & bugs visible to client)
+
+  - Demo completed items
+
+2. Review backlog f(**bold items** are highest priority)
+
+  - **Mapping & Geocoding** (default landing page)
+    - Company location on map
+    - Click pin and see company info
+    - Company URL - click to open separate window/tab
+  - Payments
+  - Emails to users
+    - When membership is accepted
+    - when other membership state changes happen (request for more information, etc.)
+    = Reminder for upcoming membership renewal
+  - Password recover/change
+    - **Admin changes password for user**  (one of the top priorities)
+    - Self-service by user (user can reset/change their own password)
+  - Company information entry 
+    - **text edit box so a member can enter a more detailed description about the company**
+    - additional contact information
+    - other information for a company? 
+  - Link to events
+  - "Supportive" memberships
+  - Others ??
+
+3. Questions the client has for the team
+
+4. Confirm date and time for next client meeting
+  - **March 21 - 18:30 UTC**
+
+---
+## Past Meetings (recent = at the top)
+
 ### February 23, 2017, 18:30 UTC
 
 1. Review of prior Sprint, completed February 17, 2017
@@ -67,9 +104,6 @@ The focus is on what provides value to the members; what things the members can 
 
 6. Confirm date and time for next client meeting
   - **March 6 - 18:30 UTC**
-
----
-## Past Meetings (recent = at the top)
 
 ### February 5, 2017
 
