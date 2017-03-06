@@ -27,7 +27,8 @@
     - other information for a company? 
   - Link to events
   - "Supportive" memberships
-  - Others ??
+  - Member Pages
+    - **Ability to edit page contents**
 
 3. Questions the client has for the team
 
