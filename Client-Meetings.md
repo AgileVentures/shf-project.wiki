@@ -33,6 +33,7 @@
   - To-Do
     - Member info: `region` and `kommun` are _required_
       - Note these as required in form (with star)
+      - Require "required" attributes are entered before saving or updating
     - Password change button title (swinglesh)
     - User index page
       - "ago" versus "sedan"
