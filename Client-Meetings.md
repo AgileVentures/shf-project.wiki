@@ -2,7 +2,7 @@
 
 ### March 6, 2017
 
-1. Review of prior Sprint, completed February 3, 2017
+1. Review of prior Sprint, completed March 3, 2017
   - Work completed during the sprint (stories & bugs visible to client)
 
   - Demo completed items
