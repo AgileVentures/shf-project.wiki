@@ -30,6 +30,13 @@
   - Member Pages
     - **Ability to edit page contents**
 
+  - To-Do
+    - Member info: `region` and `kommun` are _required_
+      - Note these as required in form (with star)
+    - Password change button title (swinglesh)
+    - User index page
+      - "ago" versus "sedan"
+
 3. Questions the client has for the team
 
 4. Confirm date and time for next client meeting
