@@ -19,7 +19,7 @@
     - when other membership state changes happen (request for more information, etc.)
     = Reminder for upcoming membership renewal
   - Password recover/change
-    - **Admin changes password for user**  (one of the top priorities)
+    - Admin changes password for user  (one of the top priorities)
     - Self-service by user (user can reset/change their own password)
   - Company information entry 
     - **text edit box so a member can enter a more detailed description about the company**
