@@ -5,6 +5,10 @@
   - https://www.pivotaltracker.com/n/projects/1904891
 
 3. Review outstanding stories/chores/bugs in sprint 9
+  - Ashley: PRs I'll commit soon (from breaking up the big "address...location...company map" PR)
+    - [If there is no information for a field, don't show the label (and blank/empty)](https://www.pivotaltracker.com/story/show/140162709)
+    - [Add geocoding to Address](https://www.pivotaltracker.com/story/show/140865585)
+    - [Dynamic map for a company](https://www.pivotaltracker.com/story/show/133079479)
 
 4. Other/Misc.  _(Please add items here if you have any))
 - S3 cost estimate done (Ashley)
