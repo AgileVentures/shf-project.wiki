@@ -6,9 +6,12 @@
 
 3. Review outstanding stories/chores/bugs in sprint 9
 
-4. Reminders
-  - Next client meeting on **March 6 - 18:30 UTC**.
-  - Next team meeting: **Tuesday, March 21 18:30 UTC (Stockholm)**.
+4. Other/Misc.  _(Please add items here if you have any))
+- S3 cost estimate done (Ashley)
+
+5. Reminders
+  - Next team meeting:  **Friday, March 17 18:30 UTC**
+  - Next client meeting: **Tuesday, March 21 18:15 UTC (= 19:15 Stockholm/CED)**.
 
 <hr>
 
