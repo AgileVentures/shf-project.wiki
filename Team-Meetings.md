@@ -11,7 +11,7 @@
     - [Dynamic map for a company](https://www.pivotaltracker.com/story/show/133079479)
 
 4. Other/Misc.  _(Please add items here if you have any)_
-- S3 cost estimate done (Ashley)
+  - S3 cost estimate done (Ashley)
 
 5. Reminders
   - Next team meeting:  **Friday, March 17 18:30 UTC**
