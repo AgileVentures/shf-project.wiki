@@ -1,10 +1,12 @@
 ### March 10, 2017  (end of week 1, sprint 9)
-1. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+1. Scrum
+
+2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
   - https://www.pivotaltracker.com/n/projects/1904891
 
-2. Review outstanding stories/chores/bugs in sprint 9
+3. Review outstanding stories/chores/bugs in sprint 9
 
-5. Reminders
+4. Reminders
   - Next client meeting on **March 6 - 18:30 UTC**.
   - Next team meeting: **Tuesday, March 21 18:30 UTC (Stockholm)**.
 
