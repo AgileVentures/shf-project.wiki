@@ -3,6 +3,7 @@
 1. Scrum
 
 2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+
   - https://www.pivotaltracker.com/n/projects/1904891
 
 3. Review outstanding stories/chores/bugs in sprint 9
