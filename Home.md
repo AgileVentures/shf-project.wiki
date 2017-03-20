@@ -31,3 +31,4 @@ This is the place for documents about the **SHF** (Svediges Hundforetagare / Swe
 
 ### Resources:
  - [[Mapping and Geolocating | Mapping-and-Geolocation-in-Ruby-on-Rails]]
+ - [[Security and User File Uploads and Downloads]]
