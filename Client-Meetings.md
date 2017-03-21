@@ -8,12 +8,15 @@
   - Show searched companies on a map
 
 3. Other Sprint 10 items (selected)
+  - Admin can upload PDF documents of meetings
+  - Members can view meeting PDF documented
   - Visitor: Search for companies within a certain distance of a particular location
   - A company owner can choose how much of their address to show (text and map)
   - Member can edit Information about  their company using in-line editor
   - Membership information - enforce required fields
   - Company information - enforce required fields
   - Online editor for admin to edit "member pages" (the static ones)
+  - Visitor: Search for companies within a certain distance of a particular location
 
 4. Confirm date and time for next client meeting
   - **April 3 - 19:00 UTC**
