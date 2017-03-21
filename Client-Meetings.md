@@ -1,4 +1,23 @@
-## Upcoming Meetings:
+### March 21, 2017
+
+1. Review of prior Sprint, completed March 17, 2017
+  - Work completed during the sprint (stories & bugs visible to client)
+  - Demo completed items
+
+2. Review work in-progress
+  - Show searched companies on a map
+
+3. Other Sprint 10 items (selected)
+  - Visitor: Search for companies within a certain distance of a particular location
+  - A company owner can choose how much of their address to show (text and map)
+  - Member can edit Information about  their company using in-line editor
+  - Membership information - enforce required fields
+  - Company information - enforce required fields
+  - Online editor for admin to edit "member pages" (the static ones)
+
+4. Confirm date and time for next client meeting
+  - **April 4 - 18:30 UTC**
+---
 
 ### March 6, 2017
 
@@ -44,7 +63,6 @@
   - **March 21 - 18:30 UTC**
 
 ---
-## Past Meetings (recent = at the top)
 
 ### February 23, 2017, 18:30 UTC
 
