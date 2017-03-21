@@ -16,7 +16,7 @@
   - Online editor for admin to edit "member pages" (the static ones)
 
 4. Confirm date and time for next client meeting
-  - **April 4 - 18:30 UTC**
+  - **April 3 - 19:00 UTC**
 ---
 
 ### March 6, 2017
