@@ -1,3 +1,32 @@
+### March 24, 2017 (start of sprint 10)
+
+1. Scrum
+
+2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+
+    - https://www.pivotaltracker.com/n/projects/1904891
+
+3. Review outstanding stories/chores/bugs in sprint 10
+
+4. Sprint 10 work
+    - need to schedule time to review the [AWS S3 cost estimate](https://calculator.s3.amazonaws.com/index.html#key=calc-829B3A41-55D7-4B39-8C5D-D5B4F18622C1&r=FRA&s=S3).  Need to get board's approval to spend money because it's now critical to have backups and storage space.  We're now going to have clients add their own data: customizing their company page.  If we lose their work and don't have a backup, that will be bad.  We also don't want to lose meeting minutes uploaded (or any other files uploaded).  [Here's the PT task](https://www.pivotaltracker.com/story/show/141386517)
+
+
+5. Other items
+  - Ashley is evaluating the "StoriesOnBoard" User Story tool.  She's set up a [test board for SHF](https://ashleycaroline.storiesonboard.com/m/shf-sveriges-hund-foretagare-swedish-ethical-dog-companies).  You may have to sign up for a free evaluation account with Stories On Board.  It _can_ be integrated with PivotalTracker, but haven't done that so far.  
+    - goal of that test story board for SHF:  see how it works for tracking real features and stories we're doing.  (This actually tracks stories, not just the low-level tasks like PivotalTracker.  It uses horizontal (priority and order ) _and_ vertical (release dates and detailed tasks) organization
+
+
+
+6. Reminders
+
+    - Next team meeting:  **Friday, March 31 18:30 UTC**
+    - Next client meeting: **MONDAY, April 3 19:00 UTC (= 20:00 Stockholm/CED)**.
+
+<hr>
+
+
+
 ### March 17, 2017 (end of sprint 9)
 
 1. Scrum
