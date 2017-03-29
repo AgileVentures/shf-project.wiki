@@ -11,6 +11,7 @@ With these differences:
 
 
 ### To log in as the deployment user, you must use **SSH**.
+  This means you cannot use the DigitalOcean console to log in as that user.
   Please contact one of the project leads if you need the userid and SSH access.
 
 
