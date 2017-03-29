@@ -9,6 +9,11 @@ With these differences:
 - no documentation is installed for any gems.  This is accomplished by setting the `--no-documentation` option for the `deploy` user as follows:
   - when you're logged in to the production server as the `deploy` user, execute this command: `echo "gem: --no-document" > ~/.gemrc`
 
+
+### To log in as the deployment user, you must use **SSH**.
+  Please contact one of the project leads if you need the userid and SSH access.
+
+
 ### Environment Variables
 Environment variables are used to set passwords, users, etc.  These are set in a `.env` file, and the `dotenv` is used to access them.  The Capistrano component `capistrano/env-config` uses (required) `dotenv`; that is how the `dotenv` gem is included in the project (how it gets into `Gemfile.lock`).
 
