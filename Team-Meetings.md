@@ -20,7 +20,7 @@
 6. Reminders
 
     - Next team meeting:  **Friday, April 7 18:30 UTC**
-    - Next client meeting: **MONDAY, April 3 19:00 UTC (= 20:00 Stockholm/CED)**.
+    - Next client meeting: **MONDAY, April 3 18:00 UTC (= 20:00 Stockholm/CED)**.
 
 <hr>
 
