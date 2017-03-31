@@ -1,4 +1,4 @@
-### March 31, 2017 (middle of sprint 10)
+### March 31, 2017 (end of sprint 10)  
 
 1. Scrum
 
@@ -15,12 +15,32 @@
 
 
 5. Other items
+   - Ashley did a show-and-tell of the "StoriesOnBoard" tool
+   - We've provided a lot of capabilties for our users.  They need time to really use them and then give us and SHF feedback
+       - will mention this in the client meeting on Monday
+       - this provides us with a natural opportunity to reflect and improve internal (debt) stuff (because we don't have features that immediately need to be done) 
+   - we talked about the need to review how we organize javascript, and how to handle _loading order_ (when different scripts are loaded, at what point are they ready/available to be used?, TurboLinks), and a convention for naming and using them.
+      - we are now using enough JS (with CKEditor and mapping stuff) that it's the right time to address this
+      - Ashley recommends that we use the `js-namespace-rails` gem
+      - sprint 11 or 12?
+  
+    - We now have some technical debt to address (lots of things are in PivotalTracker as chores).  
+    - We also have "project management debt":  
+       - need to do some grooming (review, organization) of PivotalTracker items
+       - badly need to update how our project looks and the descriptions on AgileVentures
+       - need to make sure we make it enticing and easy for new members to be involved
+           - how to run the system (what it does, what it looks like; how to be a visitor, user, member, admin)
+           - how to set up for development  (tools, steps, getting data to work with)
+           - how to participate in the project (how we use gitHub, doing a PR, working with PivotalTracker + GitHub, etc.)
   
 
 6. Reminders
 
     - Next team meeting:  **Friday, April 7 18:30 UTC**
     - Next client meeting: **MONDAY, April 3 18:00 UTC (= 20:00 Stockholm/CED)**.
+        - Susanna confirmed the date & time with Ulrika 
+        - reminder to be ready to demo the features (we have lots to show!)
+
 
 <hr>
 
