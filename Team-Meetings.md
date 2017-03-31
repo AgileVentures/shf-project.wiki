@@ -6,6 +6,8 @@
 
     - https://www.pivotaltracker.com/n/projects/1904891
 
+    - lots of big things have been accomplished! :-)  Uploading, editing custom information for company pages, mapping!
+
 3. Review outstanding stories/chores/bugs in sprint 10
 
 4. Sprint 10 work
