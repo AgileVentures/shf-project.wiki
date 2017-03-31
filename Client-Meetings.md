@@ -1,3 +1,41 @@
+### April 3, 2017
+
+1. Review of prior Sprint, completed March 31, 2017
+   - Work completed during the sprint
+   - Demo completed items
+     - Members can edit custom information for their company (Patrick)
+     - Admin can upload SHF documents (Meeting minutes) (Ashley)
+     - Companies show on a map on the home page and can be searched (Ashley)
+
+2. Review work in-progress
+    - monthly storage costs (Ashley)
+
+  
+3. Getting Feedback from SHF users
+   - It's important to get feedback 
+      - we've now provided a lot of capabilities
+      - is this actually valuable to SHF?  to SHF Members?  (are we doing the right things?)
+      - are these things working well?  how can they be better?  do they need to be fixed/changed?
+   - _Specifically_ point out what the system does for SHF members and ask for their feedback (Go to where they are:  Facebook?  emails? newsletter?)
+      - ask specific questions and point out specific things (the value provided, how things work, etc.)
+
+
+4. Other Sprint 11 items (selected)
+   - Visitor: Search for companies within a certain distance of a particular location
+   - A company owner can choose how much of their address to show (text and map)
+   - Online editor for admin to edit "member pages" (the static ones)
+
+   - Membership information - enforce required fields
+   - Company information - enforce required fields
+
+
+
+
+4. Confirm date and time for next client meeting
+  - **April  -  ??? UTC**
+---
+
+
 ### March 21, 2017
 
 1. Review of prior Sprint, completed March 17, 2017
