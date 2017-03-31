@@ -2,6 +2,14 @@
 
 This is the place for documents about the **SHF** (Svediges Hundforetagare / Swedish Ethical Dog Companies) project.
 
+
+### Important Upcoming Events:
+
+- Next **Client review meeting:** Monday, 3 April  (see date & time on the [[Client Meetings]] page)
+
+
+---
+
 ## Table of Contents:
 
 ### Meeting Agendas and Notes
