@@ -32,7 +32,7 @@
 
 
 4. Confirm date and time for next client meeting
-  - **April  -  ??? UTC**
+  - **MONDAY, April 3 18:00 UTC (= 20:00 Stockholm/CED)**
 ---
 
 
