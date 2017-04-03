@@ -1,6 +1,6 @@
 ### April 3, 2017
 
-1. Review of prior Sprint, completed March 31, 2017
+1. Review of prior Sprint (sprint 10), completed March 31, 2017
    - Work completed during the sprint
    - Demo completed items
      - Members can edit custom information for their company (Patrick)
