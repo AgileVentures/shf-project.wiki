@@ -1,4 +1,4 @@
-### April 3, 2017
+### April 7, 2017
 
 1. Review of prior Sprint (sprint 10), completed March 31, 2017
    - Work completed during the sprint
@@ -21,7 +21,7 @@
 
 
 4. Other Sprint 11 items (selected)
-   - Visitor: Search for companies within a certain distance of a particular location
+   - Visitor: Search for companies near me (the person browsing the site)
    - A company owner can choose how much of their address to show (text and map)
    - Online editor for admin to edit "member pages" (the static ones)
 
