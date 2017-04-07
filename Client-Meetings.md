@@ -29,7 +29,7 @@
    - Company information - enforce required fields
 
 4. Confirm date and time for next client meeting
-  - **MONDAY, April 10 18:00 UTC (= 20:00 Stockholm/CED)**
+  - **MONDAY, April 17 18:00 UTC (= 20:00 Stockholm/CED)**
 ---
 
 
