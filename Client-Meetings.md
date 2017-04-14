@@ -1,3 +1,20 @@
+### April 17, 2017
+
+1. Review of prior Sprint (sprint 11), completed March 7, 2017
+   - Work completed during the sprint
+   - Demo completed items
+     - Admin can edit member pages
+
+2. Review work-in-process
+
+3. Review plan for sprint 12
+
+4. Review backlog and priorities
+
+5. Confirm date and time for next client meeting
+  - **MONDAY, May 1, 18:00 UTC (= 20:00 Stockholm/CED)**
+
+
 ### April 7, 2017
 
 1. Review of prior Sprint (sprint 10), completed March 31, 2017
