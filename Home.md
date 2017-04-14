@@ -5,7 +5,7 @@ This is the place for documents about the **SHF** (Svediges Hundforetagare / Swe
 
 ### Important Upcoming Events:
 
-- Next **Client review meeting:** Monday, 3 April  (see date & time on the [[Client Meetings]] page)
+- Next **Client review meeting:** Monday, 17 April  (see date & time on the [[Client Meetings]] page)
 
 
 ---
