@@ -10,7 +10,7 @@
 3. Review plan for sprint 12
 
 4. Questions for client
-  - For story https://www.pivotaltracker.com/story/show/141116065 (company owner can choose how much. of their address to show in text form, and correspondingly how close the mapped location is to their actual address)
+  - For story https://www.pivotaltracker.com/story/show/141116065 (company owner can choose at what level of granularity to disclose their address - in text form and in maps)
 
     1. Can address visibility be set at a level where _no_ address information is shown, and thus _no_ map is shown for that company?
     2. Proposed address visibility levels:
