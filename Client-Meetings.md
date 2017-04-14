@@ -9,9 +9,20 @@
 
 3. Review plan for sprint 12
 
-4. Review backlog and priorities
+4. Questions for client
+  - For story https://www.pivotaltracker.com/story/show/141116065 (company owner can choose how much. of their address to show in text form, and correspondingly how close the mapped location is to their actual address)
 
-5. Confirm date and time for next client meeting
+    1. Can address visibility be set at a level where _no_ address information is shown, and thus _no_ map is shown for that company?
+    2. Proposed address visibility levels:
+      a. Street - map point is at exact physical address
+      b. City - map point is at center of city
+      c. Kommun - map point is at center of kommun
+    3. Address granularity will _not_ include Region (too coarse to be useful, plus region can include "Sweden" and "Online")
+    4. If the answer to the first question is "yes", then the coarsest setting for address visibility would be kommun, and above that the user would just select "Don't show my address".
+
+5. Review backlog and priorities
+
+6. Confirm date and time for next client meeting
   - **MONDAY, May 1, 18:00 UTC (= 20:00 Stockholm/CED)**
 
 
