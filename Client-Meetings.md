@@ -20,6 +20,8 @@
     3. Address granularity will _not_ include Region (too coarse to be useful, plus region can include "Sweden" and "Online")
     4. If the answer to the first question is "yes", then the coarsest setting for address visibility would be kommun, and above that the user would just select "Don't show my address".
 
+  - The list of Member "static" pages does not include the characters ä, å and ö in the displayed page name.  How important is it that these letters be included?
+
 5. Review backlog and priorities
 
 6. Confirm date and time for next client meeting
