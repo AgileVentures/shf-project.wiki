@@ -61,7 +61,7 @@ Is for anyone or any organization that just wants to support SHF.  Is not for  a
   
 
 ### 8. Events 
-Tie in to DinKurs system to show upcoming events to the public
+Tie in to [DinKurs.se](https://dinkurs.se/?set_lang=sv) system to show upcoming member events to the public.
 
   - site visitors can search for events near them that SHF Members offer
   
