@@ -22,6 +22,11 @@
 
   - The list of Member "static" pages does not include the characters ä, å and ö in the displayed page name.  How important is it that these letters be included?  (The page name is shown correctly when the page is viewed)
 
+
+  - Showing a reason why SHF is waiting for a payment
+    - suggestion:  show a drop-down list of 3 - 4 typical reasons _and_ provide an 'other' field where SHF admin can write in a reason.  After some time (a month or 2?), learn from the data: look at all of the reasons entered and modify the list of 'typical' reasons.  (Add to the list, change items, whatever seems appropriate.)
+
+
 5. Review backlog and priorities
 
 6. Confirm date and time for next client meeting
