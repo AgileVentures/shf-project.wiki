@@ -15,9 +15,9 @@
 
     1. Can address visibility be set at a level where _no_ address information is shown, and thus _no_ map is shown for that company?
     2. Proposed address visibility levels:
-      a. Street - map point is at exact physical address
-      b. City - map point is at center of city
-      c. Kommun - map point is at center of kommun
+      - Street - map point is at exact physical address
+      - City - map point is at center of city
+      - Kommun - map point is at center of kommun
     3. Address granularity will _not_ include Region (too coarse to be useful, plus region can include "Sweden" and "Online")
     4. If the answer to the first question is "yes", then the coarsest setting for address visibility would be kommun, and above that the user would just select "Don't show my address".
 
