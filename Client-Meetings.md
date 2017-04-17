@@ -1,15 +1,16 @@
 ### April 17, 2017
 
-1. Review of prior Sprint (sprint 11), completed March 7, 2017
+### 1. Review of prior Sprint (sprint 11), completed March 7, 2017
    - Work completed during the sprint
    - Demo completed items
      - Admin can edit member pages
 
-2. Review work-in-process
+### 2. Review work-in-process
 
-3. Review plan for sprint 12
+### 3. Review plan for sprint 12
+   _Maybe also look at [# 5 below?](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings/_edit#5-review-backlog-and-priorities)_
 
-4. Questions for client
+### 4. Questions for client
   - For story https://www.pivotaltracker.com/story/show/141116065 (user with a company can choose at what level of granularity to disclose their address - in text form and in maps)
 
     1. Can address visibility be set at a level where _no_ address information is shown, and thus _no_ map is shown for that company?
@@ -23,15 +24,31 @@
   - The list of Member "static" pages does not include the characters ä, å and ö in the displayed page name.  How important is it that these letters be included?  (The page name is shown correctly when the page is viewed)
 
 
-  - Showing a reason why SHF is waiting for a payment
+  - Showing a reason why SHF is waiting for a payment ([PivotalTracker user story here](https://www.pivotaltracker.com/story/show/143810729) :
     - suggestion:  show a drop-down list of 3 - 4 typical reasons _and_ provide an 'other' field where SHF admin can write in a reason.  After some time (a month or 2?), learn from the data: look at all of the reasons entered and modify the list of 'typical' reasons.  (Add to the list, change items, whatever seems appropriate.)
 
 
-5. Review backlog and priorities
+### 5. Review backlog and priorities
 
-6. Confirm date and time for next client meeting
+  - Ashley put together a first draft of the **[[Major SHF Areas]]**
+  
+  - Next Major Milestone:  Email Notifications?
+
+    - must get email capability in place on the server (sending, receiving, email accounts)
+    - then can decide what area will be targeted first.  suggestion:
+      1. users and members can update their own passwords 
+      2. email notifications when membership-status related events happen (approved, rejected, etc.)
+
+
+
+### 6. Other Questions or Issues?
+
+
+### 7. Confirm date and time for next client meeting
   - **MONDAY, May 1, 18:00 UTC (= 20:00 Stockholm/CED)**
 
+---
+---
 
 ### April 7, 2017
 
