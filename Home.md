@@ -21,6 +21,9 @@ We meet with the **client** every other week. (That's as often as her schedule c
   - [Client Meetings](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)
 
 ### SHF Business: Goals, Rules, Decisions, Features
+
+- [[Major SHF Areas]] of Functionality 
+
 - [SHF Business Goals, Rules, and Decisions](https://github.com/AgileVentures/shf-project/wiki/SHF-Business-Goals,-Rules,-and-Decisions)
 
 
