@@ -35,8 +35,11 @@ Need to get email set up on the server.  Needs to be able to send and receive em
  - donations?
 
 
+### 4. Visitors Using the Site to Find SHF Approved Companies/Members
 
-### 4. Approving 'Certified' categories for a Member
+
+
+### 5. Approving 'Certified' categories for a Member
 SHF must review documentation and approve
   - admin gets notified when a member wants to add a new category so that the admin can review the documents and approve the additional category
     
@@ -44,23 +47,23 @@ SHF must review documentation and approve
   
 
 
-### 5. Member pages for the public
-  - email members that still do not have a "complete" company page.  "Complete" means they have chosen a region (even if the region is "Sverige" or "online" and there is a company name.)
+### 6. Member pages for the public
+  - email members that still do not have [complete company information.](https://github.com/AgileVentures/shf-project/wiki/SHF-Business-Goals,-Rules,-and-Decisions#when-theyre-considered-complete-or-not--and-what-complete-means)  "Complete" means they have chosen a region (even if the region is "Sverige" or "online" and there is a company name.)
    If the company page is not complete, nothing is shown to the public.
    
 
-### 6. Information pages for members
+### 7. Information pages for members
 SHF information for SHF members.  (Meeting minutes, newsletters, etc.)
 
 
 
-### 7. 'Supporting' Memberships
+### 8. 'Supporting' Memberships
 Is for anyone or any organization that just wants to support SHF.  Is not for  active members.
   - What are the benefits of a "supporting" membership?  Does this type of membership currently exist?
   
   
 
-### 8. Events 
+### 9. Events 
 Tie in to [DinKurs.se](https://dinkurs.se/?set_lang=sv) system to show upcoming member events to the public.
 
   - site visitors can search for events near them that SHF Members offer
@@ -68,11 +71,11 @@ Tie in to [DinKurs.se](https://dinkurs.se/?set_lang=sv) system to show upcoming 
 
 
 
-### 9. System Usability / Design 
+### 10. System Usability / Design 
 Layout, look & feel of the site.  Improvements, changes, etc.
 
 
-### 10. Members using the system
+### 11. Members using the system
 Users signing in, signing up
   - Password management
     - requires email notification to be in place
