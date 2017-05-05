@@ -34,6 +34,7 @@ We meet with the **client** every other week. (That's as often as her schedule c
 ### Developing and Contributing
 - [Workflow: Using PivotalTracker](https://github.com/AgileVentures/shf-project/wiki/Workflow:-Using-Pivotal-Tracker) - how we use PivotalTracker
 - [MembershipApplication State Diagram and Transition Table](https://github.com/AgileVentures/shf-project/wiki/Membership-Application-State-Diagram-and-Transition-Table)
+- Cucumber features
 
 - Production configuration
   - [Production server configuration](https://github.com/AgileVentures/shf-project/wiki/Production-server)
