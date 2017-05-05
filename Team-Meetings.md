@@ -1,3 +1,20 @@
+### May 5, 2017 (sprint 10)  
+
+1. Scrum
+
+2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+
+
+3. Review outstanding stories/chores/bugs in the current sprint
+
+4. Current Sprint Work
+
+5. Other items
+
+6. Reminders
+
+
+
 ### March 31, 2017 (end of sprint 10)  
 
 1. Scrum
