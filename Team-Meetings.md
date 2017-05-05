@@ -1,9 +1,9 @@
-### May 5, 2017 (sprint 13)  
+
+### May 11, 2017 (sprint 14)  
 
 1. Scrum
 
 2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
-
 
 3. Review outstanding stories/chores/bugs in the current sprint
 
@@ -12,6 +12,25 @@
 5. Other items
 
 6. Reminders
+- Next Client meeting?
+
+
+
+### May 5, 2017 (sprint 13)  
+
+1. Scrum
+
+2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+
+3. Review outstanding stories/chores/bugs in the current sprint
+
+4. Current Sprint Work
+
+5. Other items
+- New weekly meeting time:  Thursdays at 7:30pm CEST, 1:30pm EDT, 10:30am PDT
+
+6. Reminders
+- Client meeting confirmed for Monday, May 8
 
 
 
