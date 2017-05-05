@@ -1,4 +1,4 @@
-### May 5, 2017 (sprint 12)  
+### May 5, 2017 (sprint 13)  
 
 1. Scrum
 
