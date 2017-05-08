@@ -1,13 +1,19 @@
 ### May 8, 2017
 
 
-### 1. Review of prior Sprint (sprint 14), completed May 5, 2017
+### 1. Review of prior Sprint (sprint 13), completed May 5, 2017
    - Work completed during the sprint
    - Demo completed items:
      - A company owner can choose how much of their address to show (Pat) 
+       - accepted!
  
 
-### 2. Review work-in-process and plan for next sprint (15)
+### 2. Review work-in-process and plan for next sprint (14)
+We started discussing what information SHF must have for a company.  This lead us into a discussion about addresses:
+  - what addresses does SHF need to have for a member?  To mail things out (and will need for billing soon)
+  - a company will have an address because Sweden requires it when they get an Org. nr.
+  - what is the relationship between a member's address and a company's mailing address?
+
 
 ### 4. Questions for client
 
