@@ -13,6 +13,23 @@
 
 - User story: "Visitor searches for companies near them" (Ashley) _Is this needed now? Can visitors accomplish this with the current map?_
   
+
+**Email addresses needed:**
+
+1.  notification email address (goes out from SHF)  no replies 
+
+    example:  noreply@sverigeshundforetagare.se
+
+   will be managed at MailGun 
+
+2.  replies will get sent to
+email the a real person will read
+
+    info@sverigeshundforetagare.se
+
+
+
+
 ### 5. Review backlog and priorities
 
   -  **[[Major SHF Areas]]**
