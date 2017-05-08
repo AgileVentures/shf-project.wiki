@@ -1,21 +1,18 @@
 ### May 8, 2017
 
 
-### 1. Review of prior Sprint (sprint 13), completed March 5, 2017
+### 1. Review of prior Sprint (sprint 14), completed May 5, 2017
    - Work completed during the sprint
    - Demo completed items:
      - A company owner can choose how much of their address to show (Pat) 
  
 
-### 2. Review work-in-process
-
-### 3. Review plan for next sprint (14)
-- User story: "Visitor searches for companies near them" (Ashley) _Is this needed now? Can visitors accomplish this with the current map?_
-  
+### 2. Review work-in-process and plan for next sprint (15)
 
 ### 4. Questions for client
-  
 
+- User story: "Visitor searches for companies near them" (Ashley) _Is this needed now? Can visitors accomplish this with the current map?_
+  
 ### 5. Review backlog and priorities
 
   -  **[[Major SHF Areas]]**
