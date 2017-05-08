@@ -9,8 +9,10 @@
 
 ### 2. Review work-in-process
 
-### 3. Review plan for next sprint
+### 3. Review plan for next sprint (14)
+- User story: "Visitor searches for companies near them" (Ashley) _Is this needed now? Can visitors accomplish this with the current map?_
   
+
 ### 4. Questions for client
   
 
