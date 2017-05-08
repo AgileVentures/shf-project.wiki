@@ -1,6 +1,34 @@
 ### May 8, 2017
 
 
+### 1. Review of prior Sprint (sprint 13), completed March 5, 2017
+   - Work completed during the sprint
+   - Demo completed items:
+     - A company owner can choose how much of their address to show (Pat) 
+ 
+
+### 2. Review work-in-process
+
+### 3. Review plan for next sprint
+  
+### 4. Questions for client
+  
+
+### 5. Review backlog and priorities
+
+  -  **[[Major SHF Areas]]**
+  
+  - Next Major Milestone:  Email Notifications
+
+   
+
+### 6. Other Questions or Issues?
+
+
+### 7. Confirm date and time for next client meeting
+  - **MONDAY, May 22, 18:00 UTC (= 20:00 Stockholm/CED)**
+
+---
 
 
 ### April 17, 2017
