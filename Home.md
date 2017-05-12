@@ -29,6 +29,8 @@ We meet with the **client** every other week. (That's as often as her schedule c
 ### Developing and Contributing
 - [Workflow: Using PivotalTracker](https://github.com/AgileVentures/shf-project/wiki/Workflow:-Using-Pivotal-Tracker) - how we use PivotalTracker
 - Working with Git and Github
+   - [Developing a Feature (or bug or chore)](https://github.com/AgileVentures/shf-project/wiki/Developing-a-Feature-(or-bug,-chore))
+   - [Resolving Pull Request merge conflicts](https://github.com/AgileVentures/shf-project/wiki/Resolving-Pull-Request-merge-conflicts)
 
 ### Design Considerations - discussions and decisions
   - [Addresses and Geolocation ](https://www.pivotaltracker.com/n/projects/1904891/stories/140192663) This takes you to the item in PivotalTracker.  There is a discussion there in the 'Activity' section about the considerations, classes, and decisions for handling addresses and geocoding and mapping. 
