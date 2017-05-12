@@ -88,25 +88,12 @@ Mechanics (all in **personal repo** on Github):
 2. Select the *development* branch in the “Branch: “ pull-down menu
 3. Click the “Compare” link
 
-    On the next page, the “base fork” and “base” should be **AgileVentures/MetPlus_PETS** and **development**, respectively.
+    On the next page, the “base fork” and “base” should be **AgileVentures/shf-project** and **development**, respectively.
 
-4. Confirm “head fork: is set to **username/MetPlus_PETS**
-5. Set “compare: “ to your feature branch name (e.g. *forgot-password-#78*)
+4. Confirm “head fork: is set to **username/shf-project**
+5. Set “compare: “ to your feature branch name (e.g. *forgot-password-#781123*)
 6. Review the file changes that are shown and confirm that all is OK.
-7. Set the title of the pull request -
-
-    If this PR closes a waffle issue:
-
-        Closes AgileVentures/MetPlus_tracker#nn
-
-    If this PR *does not* close a waffle issue:
-
-        Connects to AgileVentures/MetPlus_tracker#nn
-
-    where "nn" is the issue number in Waffle.
-
-    This should cause github to automatically move the Waffle issue to the 'Done' column, once the PR is merged into the **project repo** (if closing an issue), or associate the PR with a waffle issue (if *not* closing the issue). (The "Closes" and "Connects to" portions of the title are critical and should be written verbatim)
-
+7. Set the title of the pull request
 8. Click “Create Pull Request”
 
 This last step will kick off a CI (continuous integration) process that will configure a test environment, load your changes, run all code tests (rspec, cucumber) and perform other checks configured within the CI tool (this project is using Semaphore).  If any problems arise you will see those at the end of the CI run and will need to address those before the Pull Request can be merged into the **project repo**.
