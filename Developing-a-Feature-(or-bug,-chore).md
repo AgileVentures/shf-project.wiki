@@ -10,11 +10,11 @@ It is assumed that the development environment has been previously setup as foll
 1. You have access to the Pivotal Tracker Board associated with this project (https://www.pivotaltracker.com/n/projects/1904891)
 
 # Developing a new feature
-## Step 1: Update Waffle
-When you are ready to start work on a Waffle issue:
+## Step 1: Update Pivotal Tracker
+When you are ready to start work on a story (feature, bug or chore):
 
-1. Assign the specific issue that you will work on to yourself  (please don’t assign yourself an issue unless you actually going to start work)
-2. Move the issue (drag and drop) to the ‘In Progress’ column
+1. Assign the specific story that you will work on to yourself  (please don’t assign yourself an issue unless you actually going to start work)
+2. Click on the "Start" button
 
 ## Step 2: Update local repo development branch
 Reason: Your **local repo** *development* branch needs to stay in sync with the **project repo** *development* branch.  This is because you want to have your feature branch (to be created below) to have the latest project code before you start adding code for the feature you’re working on.
