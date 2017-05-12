@@ -1,8 +1,3 @@
-# Welcome to the shf-project wiki!
-
-This is the place for documents about the **SHF** (Svediges Hundforetagare / Swedish Ethical Dog Companies) project.
-
-
 ### Important Upcoming Events:
 
 - Next **Client review meeting**: - see date & time on the [[Client Meetings]] page)
