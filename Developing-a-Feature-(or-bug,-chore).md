@@ -49,17 +49,13 @@ Develop the code for your feature (or chore/bug) as usual.  You can make interim
 When you have completed development, make your final commit to the feature branch in your **local repo**.
 
 ## Step 5: Update local repo development branch (if required)
-Didn’t we just do this is step 2?  Yes, so you really only need to do this if any commits have occurred to the *development* branch in the **project repo** since you performed step 1.  You can check this by comparing the latest commit on that branch to the commit history in your *development* branch in your **local repo**.   
+Didn’t we just do this is step 2?  Yes, but there may have been changes to the **upstream repo** in the meantime, and we want to incorporate those changes into your feature branch before you create a pull request.
+
+so you really only need to do this if any commits have occurred to the *development* branch in the **project repo** since you performed step 1.  You can check this by comparing the latest commit on that branch to the commit history in your *development* branch in your **local repo**.   
 
 The latest commit in the **project repo** can be seen on Github (make sure you select the *development* branch). 
 
 Mechanics (all in **local repo**):
-
-    git checkout development
-    git log —oneline
-
-The "log" command will show the commit history in descending (time) order.  
-If the commit history does not include the latest commit in the **project repo**, then do the following:
 
     git fetch upstream
     git merge upstream/development
