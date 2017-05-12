@@ -5,7 +5,7 @@ It is assumed that the development environment has been previously setup as foll
 1. The **project repo** (https://github.com/AgileVentures/shf-project) has been forked into your **personal repo** (https://github.com/<username\>/shf-project) (Replace "\<username>" with your Github user name)
 1. You have cloned your **personal repo** to your local development machine and thus have a **local repo**
 1. You have established the **project repo** as a remote repo to your local git environment and named it *upstream*
-1. You have established the **personal repo** as a remote repo to your local git environment and named it *origin*  (this should have happened by default when you cloned your **personal repo** in step 2
+1. You have established the **personal repo** as a remote repo to your local git environment and named it *origin*  (this should have happened by default when you cloned your **personal repo** in step 1 [here](https://github.com/AgileVentures/shf-project#step-1-fork-the-repository)
 1. Your **local repo** contains at least two branches reflecting the **project** (*upstream*) **repo**: *master* and *development*
 1. You have access to the Waffle Board associated with this project (https://waffle.io/AgileVentures/MetPlus_tracker)
 
