@@ -94,8 +94,10 @@ Mechanics (all in **personal repo** on Github):
 5. Confirm “compare: “ is to your feature branch name (e.g. *forgot-password-#781123*)
 6. Review the file changes that are shown and confirm that all is OK.
 7. Click “Create Pull Request”
+8. On the next page, give the PR a title, enter the URL to the PT story, and provide all other information as requested in the PR template.
+9. Click “Create Pull Request”
 
-This last step will kick off a CI (continuous integration) process that will configure a test environment, load your changes, run all code tests (rspec, cucumber) and perform other checks configured within the CI tool (this project is using Semaphore).  If any problems arise you will see those at the end of the CI run and will need to address those before the Pull Request can be merged into the **project repo**.
+   This last step will kick off a CI (continuous integration) process that will configure a test environment, load your changes, run all code tests (rspec, cucumber) and perform other checks configured within the CI tool (this project is using Semaphore).  If any problems arise you will see those at the end of the CI run and will need to address those before the Pull Request can be merged into the **project repo**.
 
 ## Step 9: Confirm Waffle Status
 Move the issue to the ‘Need Review’ column.
