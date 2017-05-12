@@ -61,7 +61,7 @@ Mechanics (all in **local repo**):
     git merge upstream/development
 
 ## Step 6: Rebase development changes into feature branch (if required)
-If you did not have to update the **local repo** *development* branch in the prior step, then skip this step.  Otherwise, you will need to rebase changes from the **local repo** *development* branch into the feature branch.  This means taking changes that are present in the *development* branch - that were added to *development* after you created the feature branch in step 2 - and adding these changes into the feature branch. 
+If no changes were pulled down from **upstream repo** in the prior step, then skip this step.  Otherwise, you will need to rebase changes from the **local repo** *development* branch into the feature branch.  This means taking changes that are present in the *development* branch - that were added to *development* after you created the feature branch in step 2 (and added to your local *development* branch in the prior step) - and adding these changes into the feature branch. 
 
 Reason: This step will add changes to your *development* branch that have already been applied to the **project repo** *development* branch.  The result is that when you deliver your feature (that is, create a Pull Request), those changes will not be (needlessly) included in that Pull Request.
 
