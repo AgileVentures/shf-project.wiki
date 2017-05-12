@@ -13,7 +13,7 @@ It is assumed that the development environment has been previously setup as foll
 ## Step 1: Update Pivotal Tracker
 When you are ready to start work on a story (feature, bug or chore):
 
-1. Assign the specific story that you will work on to yourself  (please don’t assign yourself an issue unless you actually going to start work)
+1. Assign the specific story that you will work on to yourself  (please don’t assign yourself a story unless you actually going to start work)
 2. Click on the "Start" button
 
 ## Step 2: Update local repo development branch
@@ -32,12 +32,12 @@ Reason: All of your development should occur in feature branches - ideally, one 
 
 Mechanics (all in **local repo**):
 
-1. Create a branch whose name indicates the PT story. For example, if you are going to work on issue #781123 (which is, say, a new feature for ‘forgot password’ management):
+1. Create a branch whose name indicates the PT story. For example, if you are going to work on PT story #781123 (which is, say, a new feature for ‘forgot password’ management):
 
         git checkout -b forgot-password#781123
 
     This both creates and checkouts that branch in one command.  
-    The feature name should provide a (short) description of the issue.  It can be useful to include the PT story number in the branch name, as done here.
+    The feature name should provide a (short) description of the story.  It can be useful to include the PT story number in the branch name, as done here.
 
 2. Push the new branch to your **personal repo**:
 
