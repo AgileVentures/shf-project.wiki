@@ -41,7 +41,7 @@ Mechanics (all in **local repo**):
 
 2. Push the new branch to your **personal repo**:
 
-        git push -u origin forgot-password-#78
+        git push -u origin forgot-password#781123
 
 ## Step 4: Develop the Feature
 Develop the code for your feature (or chore/bug) as usual.  You can make interim commits to your **local repo** if this is a particularly large feature that takes a lot of time.
