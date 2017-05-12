@@ -10,7 +10,11 @@ This is the place for documents about the **SHF** (Svediges Hundforetagare / Swe
 
 ---
 
-## Table of Contents:
+### Developing and Contributing
+- Working with Git and Github
+   - [Developing a Feature (or bug or chore)](https://github.com/AgileVentures/shf-project/wiki/Developing-a-Feature-(or-bug,-chore))
+   - [Resolving Pull Request merge conflicts](https://github.com/AgileVentures/shf-project/wiki/Resolving-Pull-Request-merge-conflicts)
+- [Workflow: Using PivotalTracker](https://github.com/AgileVentures/shf-project/wiki/Workflow:-Using-Pivotal-Tracker) - how we use PivotalTracker
 
 ### Meeting Agendas and Notes
 We have a weekly **team** meeting (scrum & review) every THURSDAY at 17:30 UTC (== 19:30 CET, 13:30 EDT, 10:30 PDT). We review the current state of the project with each other and plan ahead for the upcoming client meeting.
@@ -25,12 +29,6 @@ We meet with the **client** every other week. (That's as often as her schedule c
 - [[Major SHF Areas]] of Functionality 
 
 - [SHF Business Goals, Rules, and Decisions](https://github.com/AgileVentures/shf-project/wiki/SHF-Business-Goals,-Rules,-and-Decisions)
-
-### Developing and Contributing
-- Working with Git and Github
-   - [Developing a Feature (or bug or chore)](https://github.com/AgileVentures/shf-project/wiki/Developing-a-Feature-(or-bug,-chore))
-   - [Resolving Pull Request merge conflicts](https://github.com/AgileVentures/shf-project/wiki/Resolving-Pull-Request-merge-conflicts)
-- [Workflow: Using PivotalTracker](https://github.com/AgileVentures/shf-project/wiki/Workflow:-Using-Pivotal-Tracker) - how we use PivotalTracker
 
 ### Design Considerations - discussions and decisions
   - [Addresses and Geolocation ](https://www.pivotaltracker.com/n/projects/1904891/stories/140192663) This takes you to the item in PivotalTracker.  There is a discussion there in the 'Activity' section about the considerations, classes, and decisions for handling addresses and geocoding and mapping. 
