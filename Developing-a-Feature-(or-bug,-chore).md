@@ -25,7 +25,7 @@ Mechanics (all in **local repo**):
     git fetch upstream
     git merge upstream/development
 
-You should not have merge conflicts in step 3, unless you’ve made changes to your local *development* branch directly (which you should not do).
+You should not have merge conflicts in this step , unless you’ve made changes to your local *development* branch directly (which you should never do).
 
 ## Step 3: Create the feature branch in local and personal repos
 Reason: All of your development should occur in feature branches - ideally, one branch per Waffle ticket.  This keeps your local *development* branch clean (reflecting *upstream* repo), allows you to abandon development approaches easily if required (e.g., simply delete the feature branch), and also allows you to maintain multiple work-in-process branches if you need to (e.g., work on a feature branch while also working own fixing a critical bug - each in its own branch).
