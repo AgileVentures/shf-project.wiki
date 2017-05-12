@@ -7,7 +7,7 @@ It is assumed that the development environment has been previously setup as foll
 1. You have established the **project repo** as a remote repo to your local git environment and named it *upstream*
 1. You have established the **personal repo** as a remote repo to your local git environment and named it *origin*  (this should have happened by default when you cloned your **personal repo** in step 1 [here](https://github.com/AgileVentures/shf-project#step-1-fork-the-repository)
 1. Your **local repo** contains at least two branches reflecting the **project** (*upstream*) **repo**: *master* and *development*
-1. You have access to the Pivotal Tracker Board associated with this project (https://www.pivotaltracker.com/n/projects/1904891)
+1. You have access to the Pivotal Tracker (PT) Board associated with this project (https://www.pivotaltracker.com/n/projects/1904891)
 
 # Developing a new feature
 ## Step 1: Update Pivotal Tracker
@@ -28,16 +28,16 @@ Mechanics (all in **local repo**):
 You should not have merge conflicts in this step , unless you’ve made changes to your local *development* branch directly (which you should never do).
 
 ## Step 3: Create the feature branch in local and personal repos
-Reason: All of your development should occur in feature branches - ideally, one branch per Waffle ticket.  This keeps your local *development* branch clean (reflecting *upstream* repo), allows you to abandon development approaches easily if required (e.g., simply delete the feature branch), and also allows you to maintain multiple work-in-process branches if you need to (e.g., work on a feature branch while also working own fixing a critical bug - each in its own branch).
+Reason: All of your development should occur in feature branches - ideally, one branch per PT ticket.  This keeps your local *development* branch clean (reflecting *upstream* repo), allows you to abandon development approaches easily if required (e.g., simply delete the feature branch), and also allows you to maintain multiple work-in-process branches if you need to (e.g., work on a feature branch while also working own fixing a critical bug - each in its own branch).
 
 Mechanics (all in **local repo**):
 
-1. Create a branch whose name contains the Waffle issue number. For example, if you are going to work on issue #78 (which is, say, a new feature for ‘forgot password’ management):
+1. Create a branch whose name indicates the PT story. For example, if you are going to work on issue #781123 (which is, say, a new feature for ‘forgot password’ management):
 
-        git checkout -b forgot-password-#78
+        git checkout -b forgot-password#781123
 
     This both creates and checkouts that branch in one command.  
-    The feature name should provide a (short) description of the issue, and should include the issue number.
+    The feature name should provide a (short) description of the issue.  It can be useful to include the PT story number in the branch name, as done here.
 
 2. Push the new branch to your **personal repo**:
 
