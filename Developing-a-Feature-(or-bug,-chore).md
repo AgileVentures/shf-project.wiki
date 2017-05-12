@@ -85,16 +85,15 @@ Mechanics (all in **local repo**):
 Mechanics (all in **personal repo** on Github):
 
 1. Go to your **personal repo** on Github
-2. Select the *development* branch in the “Branch: “ pull-down menu
+2. Select the feature branch in the “Branch: “ pull-down menu
 3. Click the “Compare” link
 
     On the next page, the “base fork” and “base” should be **AgileVentures/shf-project** and **development**, respectively.
 
 4. Confirm “head fork: is set to **username/shf-project**
-5. Set “compare: “ to your feature branch name (e.g. *forgot-password-#781123*)
+5. Confirm “compare: “ is to your feature branch name (e.g. *forgot-password-#781123*)
 6. Review the file changes that are shown and confirm that all is OK.
-7. Set the title of the pull request
-8. Click “Create Pull Request”
+7. Click “Create Pull Request”
 
 This last step will kick off a CI (continuous integration) process that will configure a test environment, load your changes, run all code tests (rspec, cucumber) and perform other checks configured within the CI tool (this project is using Semaphore).  If any problems arise you will see those at the end of the CI run and will need to address those before the Pull Request can be merged into the **project repo**.
 
