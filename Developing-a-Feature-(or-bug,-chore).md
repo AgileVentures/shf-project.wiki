@@ -2,7 +2,7 @@ This is an overview of developing a feature (or fixing a bug, completing a chore
 
 It is assumed that the development environment has been previously setup as follows:
 
-1. The **project repo** (https://github.com/AgileVentures/shf-project) has been forked into your **personal repo** (https://github.com/<username\>/shf-project) (Replace "<username>" with your Github user name)
+1. The **project repo** (https://github.com/AgileVentures/shf-project) has been forked into your **personal repo** (https://github.com/<username\>/shf-project) (Replace "\<username>" with your Github user name)
 1. You have cloned your **personal repo** to your local development machine and thus have a **local repo**
 1. You have established the **project repo** as a remote repo to your local git environment and named it *upstream*
 1. You have established the **personal repo** as a remote repo to your local git environment and named it *origin*  (this should have happened by default when you cloned your **personal repo** in step 2
