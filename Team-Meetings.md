@@ -11,9 +11,6 @@
 
 5. Other items
 
-6. Reminders
-- Next Client meeting?
-
 
 
 ### May 5, 2017 (sprint 13)  
