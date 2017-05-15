@@ -16,8 +16,8 @@ When you are ready to start work on a story (feature, bug or chore):
 1. Assign the specific story that you will work on to yourself  (please don’t assign yourself a story unless you actually going to start work)
 2. Click on the "Start" button
 
-## Step 2: Update local repo development branch
-Reason: Your **local repo** *development* branch needs to stay in sync with the **project repo** *development* branch.  This is because you want to have your feature branch (to be created below) to have the latest project code before you start adding code for the feature you’re working on.
+## Step 2: Update local repo *develop* branch
+Reason: Your **local repo** *develop* branch needs to stay in sync with the **project repo** *development* branch.  This is because you want to have your feature branch (to be created below) to have the latest project code before you start adding code for the feature you’re working on.
 
 Mechanics (all in **local repo**):
 
