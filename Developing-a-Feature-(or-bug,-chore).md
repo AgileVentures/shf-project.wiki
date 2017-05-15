@@ -17,18 +17,18 @@ When you are ready to start work on a story (feature, bug or chore):
 2. Click on the "Start" button
 
 ## Step 2: Update local repo *develop* branch
-Reason: Your **local repo** *develop* branch needs to stay in sync with the **project repo** *development* branch.  This is because you want to have your feature branch (to be created below) to have the latest project code before you start adding code for the feature you’re working on.
+Reason: Your **local repo** *develop* branch needs to stay in sync with the **project repo** *develop* branch.  This is because you want to have your feature branch (to be created below) to have the latest project code before you start adding code for the feature you’re working on.
 
 Mechanics (all in **local repo**):
 
-    git checkout development
+    git checkout develop
     git fetch upstream
-    git merge upstream/development
+    git merge upstream/develop
 
-You should not have merge conflicts in this step , unless you’ve made changes to your local *development* branch directly (which you should never do).
+You should not have merge conflicts in this step , unless you’ve made changes to your local *develop* branch directly (which you should never do).
 
 ## Step 3: Create the feature branch in local and personal repos
-Reason: All of your development should occur in feature branches - ideally, one branch per PT ticket.  This keeps your local *development* branch clean (reflecting *upstream* repo), allows you to abandon development approaches easily if required (e.g., simply delete the feature branch), and also allows you to maintain multiple work-in-process branches if you need to (e.g., work on a feature branch while also working own fixing a critical bug - each in its own branch).
+Reason: All of your development should occur in feature branches - ideally, one branch per PT ticket.  This keeps your local *develop* branch clean (reflecting *upstream* repo), allows you to abandon development approaches easily if required (e.g., simply delete the feature branch), and also allows you to maintain multiple work-in-process branches if you need to (e.g., work on a feature branch while also working own fixing a critical bug - each in its own branch).
 
 Mechanics (all in **local repo**):
 
@@ -48,27 +48,23 @@ Develop the code for your feature (or chore/bug) as usual.  You can make interim
 
 When you have completed development, make your final commit to the feature branch in your **local repo**.
 
-## Step 5: Update local repo development branch (if required)
-Didn’t we just do this is step 2?  Yes, but there may have been changes to the **upstream repo** in the meantime, and we want to incorporate those changes into your feature branch before you create a pull request.
-
-so you really only need to do this if any commits have occurred to the *development* branch in the **project repo** since you performed step 1.  You can check this by comparing the latest commit on that branch to the commit history in your *development* branch in your **local repo**.   
-
-The latest commit in the **project repo** can be seen on Github (make sure you select the *development* branch). 
+## Step 5: Update local repo *develop* branch (if required)
+Didn’t we just do this is step 2?  Yes, but there may have been changes to the **upstream repo** in the meantime, and we want to incorporate those changes into your feature branch before you create a pull request. 
 
 Mechanics (all in **local repo**):
 
     git fetch upstream
-    git merge upstream/development
+    git merge upstream/develop
 
 ## Step 6: Rebase development changes into feature branch (if required)
-If no changes were pulled down from **upstream repo** in the prior step, then skip this step.  Otherwise, you will need to rebase changes from the **local repo** *development* branch into the feature branch.  This means taking changes that are present in the *development* branch - that were added to *development* after you created the feature branch in step 2 (and added to your local *development* branch in the prior step) - and adding these changes into the feature branch. 
+If no changes were pulled down from **upstream repo** in the prior step, then skip this step.  Otherwise, you will need to rebase changes from the **local repo** *develop* branch into the feature branch.  This means taking changes that are present in the *develop* branch - that were added to *develop* after you created the feature branch in step 2 (and added to your local *develop* branch in the prior step) - and adding these changes into the feature branch. 
 
-Reason: This step will add changes to your *development* branch that have already been applied to the **project repo** *development* branch.
+Reason: This step will add changes to your *develop* branch that have already been applied to the **project repo** *develop* branch.
 
 Mechanics (all in **local repo**):
 
     git checkout <feature-branch-name>
-    git rebase development
+    git rebase develop
 
 Run all tests (rspec, cucumber) to confirm that any changes brought in by rebasing did not break anything.  
 If there are errors, fix those and repeat steps 5 and 6.
@@ -88,7 +84,7 @@ Mechanics (all in **personal repo** on Github):
 2. Select the feature branch in the “Branch: “ pull-down menu
 3. Click the “Compare” link
 
-    On the next page, the “base fork” and “base” should be **AgileVentures/shf-project** and **development**, respectively.
+    On the next page, the “base fork” and “base” should be **AgileVentures/shf-project** and **develop**, respectively.
 
 4. Confirm “head fork: is set to **username/shf-project**
 5. Confirm “compare: “ is to your feature branch name (e.g. *forgot-password-#781123*)
