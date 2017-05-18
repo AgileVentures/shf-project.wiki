@@ -1,5 +1,5 @@
 
-### May 13, 2017 (sprint 14)  
+### May 18, 2017 (sprint 14)  
 
 1. Scrum
 
@@ -10,6 +10,54 @@
 4. Current Sprint Work
 
 5. Other items
+
+
+
+### May 13, 2017 (sprint 14)  
+
+1. Scrum
+
+2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+
+3. Review outstanding stories/chores/bugs in the current sprint
+
+4. Current Sprint Work
+
+- SHF Admin selects or enters a custom reason for why SHF is waiting for an applicant to respond (Ashley)
+  - discussed different ways to store the reasons.  Will store them in the db and will handle localization/i18n with a simple column that notes the language (instead of using the `config/locale` files).  Pat suggested ways to record the 'custom' reasons entered in a text field and convert them to an entry in the db.
+
+- AWS account has been set up (Susanna).  If/when Ashley moves or copies backup files there, she'll let the team know.
+
+- Mailgun account is ready (Susanna and Patrick).  We're now ready to start implementing some functionality that uses email.  Discussed different user stories that are candidates.  _User wants to reset their password_ seems the best user story to do first. (It's needed, and also small and well scoped.)
+
+
+5. Other items
+
+- In working with the real (production) data, Susanna noticed members that perhaps were deleted in the past, but are now showing up again.  
+  1. How can we look at the history to see if they were deleted (and if so, when?)
+     - Ashley can look through the daily backups: `production.log` files and the data in the db (ex: uncompress and then grep for `DELETE from "membership_application"...`)
+     - Susanna will talk with Ulrike   
+     - highlights the need to track history (see below)
+
+- Membership numbers:  Previously, SHF had been tracking and assigning membership numbers manually.  It's now time for this system to take that over
+  - must ensure membership numbers are unique
+  - assigned in sequence
+  - will an admin ever need to edit the membership number?  (perhaps)
+  - need to explore edge cases and exceptions
+
+
+- Questions about which members/users have or have not been deleted raise the issue that we must now **track events that happen with users and members** so that there is a complete history that can be examined.  Ex:
+  - When was someone added? Deleted?  
+  - When was information changed?  what was changed?
+  - more than just noting the creation or deletion of an instance of a `membership_application`
+
+  Must explore this and develop the user stories.  Is probably large enough to be a _milestone_ because it delivers substantial capabilities.  (= more than just a few user stories and likely spans more than 1 sprint)
+  - This will become especially critical when billing is done:  SHF admins will need to reliably see the history of membership changes _and_ payment history
+
+
+
+
+
 
 
 
