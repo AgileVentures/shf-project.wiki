@@ -28,20 +28,22 @@ Mechanics (all in **local repo**):
 You should not have merge conflicts in this step , unless you’ve made changes to your local *develop* branch directly (which you should never do).
 
 ## Step 3: Create the feature branch in local and personal repos
-Reason: All of your development should occur in feature branches - ideally, one branch per PT ticket.  This keeps your local *develop* branch clean (reflecting *upstream* repo), allows you to abandon development approaches easily if required (e.g., simply delete the feature branch), and also allows you to maintain multiple work-in-process branches if you need to (e.g., work on a feature branch while also working own fixing a critical bug - each in its own branch).
+Reason: All of your development should occur in feature branches - ideally, one branch per PT ticket.
+
+This keeps your local *develop* branch clean (reflecting *upstream* repo), allows you to abandon development approaches easily if required (e.g., simply delete the feature branch), and also allows you to maintain multiple work-in-process branches if you need to (e.g., work on a feature branch while also working own fixing a critical bug - each in its own branch).
 
 Mechanics (all in **local repo**):
 
-1. Create a branch whose name indicates the PT story. For example, if you are going to work on PT story #781123 (which is, say, a new feature for ‘forgot password’ management):
+1. Create a branch whose name indicates the sprint number PT story. For example, if you're in sprint 14 and are going to work on PT story #781123 (which is, say, a new feature for ‘forgot password’ management):
 
-        git checkout -b forgot-password#781123
+        git checkout -b sprint14-forgot-password#781123
 
     This both creates and checkouts that branch in one command.  
-    The feature name should provide a (short) description of the story.  It can be useful to include the PT story number in the branch name, as done here.
+    The feature name should provide a (short) description of the story.  It can be _very helpful_ to include the sprint number and the PT story number in the branch name, as done here. 
 
 2. Push the new branch to your **personal repo**:
 
-        git push -u origin forgot-password#781123
+        git push -u origin sprint14-forgot-password#781123
 
 ## Step 4: Develop the Feature
 Develop the code for your feature (or chore/bug) as usual.  You can make interim commits to your **local repo** if this is a particularly large feature that takes a lot of time.
@@ -87,7 +89,7 @@ Mechanics (all in **personal repo** on Github):
     On the next page, the “base fork” and “base” should be **AgileVentures/shf-project** and **develop**, respectively.
 
 4. Confirm “head fork: is set to **username/shf-project**
-5. Confirm “compare: “ is to your feature branch name (e.g. *forgot-password-#781123*)
+5. Confirm “compare: “ is to your feature branch name (e.g. *sprint14-forgot-password-#781123*)
 6. Review the file changes that are shown and confirm that all is OK.
 7. Click “Create Pull Request”
 8. On the next page, give the PR a title, enter the URL to the PT story, and provide all other information as requested in the PR template.
