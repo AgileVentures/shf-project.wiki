@@ -1,15 +1,33 @@
 
 ### May 18, 2017 (sprint 14)  
 
+We'll meet twice a week _on the hour_: 
+
+
 1. Scrum
 
 2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
 
+- Robert will fix `seeds.rb` problem: creating multiple MembershipApplications (should instead just change state to generate a 'history')
+
+
 3. Review outstanding stories/chores/bugs in the current sprint
+ - moved things forward to sprint 15
 
 4. Current Sprint Work
 
 5. Other items
+
+- Ashley: github permissions, include sprint number in the branch name
+
+- Status of what membership applications were or were not actually deleted:  Members with expired memberships (owe payment) were not deleted, but have been emailed 
+
+
+Client meeting: MONDAY, May 22, 18:00 UTC (= 20:00 Stockholm/CED)
+
+
+- question for Ulrike/ SHF: 
+If a person works for 2 different companies, must they submit 2 different membership applications?  And if so, does that mean they need to pay twice?
 
 
 ---
