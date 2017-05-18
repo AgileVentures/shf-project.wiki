@@ -1,7 +1,10 @@
 ### Important Upcoming Events:
 
 - Next **Client review meeting**: - see date & time on the [[Client Meetings]] page)
+ 
+  MONDAY, May 22, 18:00 UTC
 
+  (_Mon 05-22_ *11:00am* PDT, *12:00pm* CST, *1:00pm* CDT, *2:00pm* EDT, *3:00pm* BT, *7:00pm* BST, *8:00pm* CEST, *9:00pm* MT, *10:00pm* GST, *11:30pm* IST, _Tue 05-23_ *2:00am* CST, *3:00am* UT)
 
 ---
 
@@ -12,7 +15,7 @@
 - [Workflow: Using PivotalTracker](https://github.com/AgileVentures/shf-project/wiki/Workflow:-Using-Pivotal-Tracker) - how we use PivotalTracker
 
 ### Meeting Agendas and Notes
-We have a weekly **team** meeting (scrum & review) every **THURSDAY at 17:30 UTC** (== 19:30 CET, 13:30 EDT, 10:30 PDT). We review the current state of the project with each other and plan ahead for the upcoming client meeting.  _(Here is a blank agenda you can copy and paste for each meeting: [[Team Meeting Agenda template]])_
+We have a weekly **team** meeting (scrum & review) every **MONDAY and THURSDAY at 17:00 UTC** (== 19:00 CET, 13:00 EDT, 10:00 PDT). We review the current state of the project with each other and plan ahead for the upcoming client meeting.  _(Here is a blank agenda you can copy and paste for each meeting: [[Team Meeting Agenda template]])_
 
 We meet with the **client** every other week. (That's as often as her schedule currently allows.)  The meeting date and time varies a bit because of scheduling issues, but it generally is on **Tuesdays around 18:30 UTC**. We always list the next client meeting date/time in the [Client Meeting notes (below)](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings). _Be sure to check the Client Meetings doc (below) to see the date and time for the next meeting(s)._  
 
