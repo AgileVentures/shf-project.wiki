@@ -1,3 +1,5 @@
+_This is a basic agenda for our team meetings.  You can copy this into meeting notes and then fill out the date and sprint number as needed._
+
 
 ### Month dd, 2017 (sprint n)  
 
@@ -11,5 +13,5 @@
 
 5. Other items
 
-
 ---
+
