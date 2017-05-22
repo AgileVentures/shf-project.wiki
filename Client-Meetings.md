@@ -1,3 +1,26 @@
+### May 22, 2017
+
+### 1. Review of prior Sprint (sprint 14), completed May 19, 2017
+   - Work completed during the sprint
+   - Demo completed items:
+     - Include _address_ in CSV export of member info (Ashley)
+     - Show actual document titles for member pages (Pat) 
+     - Company map annotation (report error, terms of service) - show in Swedish (Pat)
+     - Company website opened in new window (Pat)
+     - Remove member page disclaimer re special characters (Pat)
+
+### 2. Review work-in-process and plan for next sprint (15)
+
+
+
+### 3. Questions for client
+
+  - Follow-up on prior meeting's discussion regarding addresses?
+  - If a person works for 2 different companies, must they submit 2 different membership applications? And if so, does that mean they need to pay twice?
+  
+### 4. Confirm date and time for next client meeting
+  - **MONDAY, June 5, 18:00 UTC (= 20:00 Stockholm/CED)*
+
 ### May 8, 2017
 
 
