@@ -4,7 +4,6 @@
    - Work completed during the sprint
    - Demo completed items:
      - Include _address_ in CSV export of member info (Ashley)
-     - Show actual document titles for member pages (Pat) 
      - Company map annotation (report error, terms of service) - show in Swedish (Pat)
      - Company website opened in new window (Pat)
      - Remove member page disclaimer re special characters (Pat)
