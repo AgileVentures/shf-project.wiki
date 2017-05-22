@@ -23,7 +23,7 @@
   - If a person works for 2 different companies, must they submit 2 different membership applications? And if so, does that mean they need to pay twice?
   
 ### 4. Confirm date and time for next client meeting
-  - **MONDAY, June 5, 18:00 UTC (= 20:00 Stockholm/CED)*
+  - *SUNDAY, June 4, 18:00 UTC (= 20:00 Stockholm/CED)*
 
 ### May 8, 2017
 
