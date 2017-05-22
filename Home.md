@@ -2,7 +2,7 @@
 
 - Next **Client review meeting**: - see date & time on the [[Client Meetings]] page)
  
-  MONDAY, May 22, 18:00 UTC
+  SUNDAY, June 4, 18:00 UTC (= 20:00 Stockholm/CED)
 
   (_Mon 05-22_ *11:00am* PDT, *12:00pm* CST, *1:00pm* CDT, *2:00pm* EDT, *3:00pm* BT, *7:00pm* BST, *8:00pm* CEST, *9:00pm* MT, *10:00pm* GST, *11:30pm* IST, _Tue 05-23_ *2:00am* CST, *3:00am* UT)
 
