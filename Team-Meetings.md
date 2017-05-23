@@ -8,6 +8,7 @@
 3. Review outstanding stories/chores/bugs in the current sprint
 
 - Why aren't production logs happening? [PT task](https://www.pivotaltracker.com/story/show/145940689)
+
   URGENT!  `rails_12factor` gem redefines what is done with logs (sends them to STDOUT).  What part of this gem is really needed?  
 
 
