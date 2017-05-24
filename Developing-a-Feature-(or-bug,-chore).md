@@ -79,7 +79,7 @@ Mechanics (all in **local repo**):
     git checkout <feature-branch-name>
     git push origin <feature-branch-name>
 
-**Note** If you rebased your feature branch (step 6) then you should force you push to origin - that is, the second command above would actually be:
+**Note**: If you rebased your feature branch (step 6) then you should force you push to origin - that is, the second command above would actually be:
 
     git push -f origin <feature-branch-name>
 
