@@ -19,8 +19,8 @@ We have a weekly **team** meeting (scrum & review) every **MONDAY and THURSDAY a
 
 We meet with the **client** every other week. (That's as often as her schedule currently allows.)  The meeting date and time varies a bit because of scheduling issues, but it generally is on **Tuesdays around 18:30 UTC**. We always list the next client meeting date/time in the [Client Meeting notes (below)](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings). _Be sure to check the Client Meetings doc (below) to see the date and time for the next meeting(s)._  
 
-  - [Team Meetings](https://github.com/AgileVentures/shf-project/wiki/Team-Meetings)
-  - [Client Meetings](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)
+  - **[Team Meetings](https://github.com/AgileVentures/shf-project/wiki/Team-Meetings)**
+  - **[Client Meetings](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)**
 
 ### SHF Business: Goals, Rules, Decisions, Features
 
