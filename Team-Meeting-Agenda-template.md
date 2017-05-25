@@ -9,6 +9,8 @@ _This is a basic agenda for our team meetings.  You can copy this into meeting n
 
 3. Review outstanding stories/chores/bugs in the current sprint
 
+   Any BLOCKERs?
+
 4. Current Sprint Work
 
 5. Other items
