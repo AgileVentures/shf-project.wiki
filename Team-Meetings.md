@@ -1,4 +1,20 @@
 
+### Monday May 29, 2017 (sprint 15)  
+
+1. Scrum
+
+2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+
+3. Review outstanding stories/chores/bugs in the current sprint
+
+4. Current Sprint Work
+
+5. Other items
+
+---
+
+
+
 ### May 25, 2017 (sprint 15)  
 
 1. Scrum
@@ -9,11 +25,12 @@
 
   - Why aren't production logs happening? [PT task](https://www.pivotaltracker.com/story/show/145940689)
 
-    URGENT!  `rails_12factor` gem redefines what is done with logs (sends them to STDOUT).  What part of this gem is really needed?  
+   `rails_12factor` gem redefines what is done with logs (sends them to STDOUT).  What part of this gem is really needed?  Patrick and Ashley will work on this
 
 
 
 4. Current Sprint Work
+**BLOCKERs:**  Need Susanna to confirm the email registration so that work can continue getting email working.
 
 5. Other items
 
