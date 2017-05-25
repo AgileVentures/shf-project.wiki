@@ -9,6 +9,9 @@
 
 4. Current Sprint Work
 
+   Any BLOCKERs?
+
+
 5. Other items
 
 ---
@@ -30,6 +33,7 @@
 
 
 4. Current Sprint Work
+
 **BLOCKERs:**  Need Susanna to confirm the email registration so that work can continue getting email working.
 
 5. Other items
