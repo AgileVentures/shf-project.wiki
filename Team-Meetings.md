@@ -1,4 +1,26 @@
 
+### Thursday June 1, 2017 (sprint 15)  
+
+1. Scrum
+
+2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+
+3. Review outstanding stories/chores/bugs in the current sprint
+
+
+4. Current Sprint Work
+
+   Any BLOCKERs?
+
+
+5. Other items
+
+
+---
+
+
+
+
 ### Monday May 29, 2017 (sprint 15)  
 
 1. Scrum
@@ -7,12 +29,22 @@
 
 3. Review outstanding stories/chores/bugs in the current sprint
 
+Robert: Questions about Membership Application state changes: waiting for payment, accept <-> reject.  (He wrote them in his PR).  Susanna clarified
+
+
 4. Current Sprint Work
 
    Any BLOCKERs?
 
+Susanna has confirmed email registration.  She'll work with Patrick to figure out if that's resolved and if not, what's next for them to do.
+
 
 5. Other items
+
+- Can we move the Monday meeting time so it's 30 minutes sooner?  Robert has a conflict.
+ 
+   Ashley has the _AV Agile Book Club podcast_ discussion/recording right before the Monday meeting.  She'll see if that can be adjusted.
+
 
 ---
 
