@@ -38,9 +38,20 @@
 
 5. Other items
 
-We really must get control of our config and sysAdmin so that we can understand how things are set up and get things configured as they need to be.
+- We really must get control of our config and sysAdmin so that we can understand how things are set up and get things configured as they need to be.
    - GitHub (collaborators, managers, etc)
    - Semaphore CI builds (split into parallel jobs)
+
+   After she finishes her current features, Ashley will focus on these and other sysadmin/devops tasks and issues.
+
+
+- GitHub process:  **Only PR author should update the PR branch if it's out of date** _(prompted by a good question from Robert)_
+
+   Up until now, if a PR branch was out of date because the `develop` branch had been updated (e.g. PRs were merged into it) and it seemed like changes would not cause problems with the PR, anyone could push the Github "Update Branch" button.  But that's not really a good practice.
+
+   The author needs to always review the merges in case it breaks something or has an unintended side-effect. (We have had some occasions where GitHub’s “automatic” merging caused problems.)
+
+   So that’s a change:  The _**author**_ of an out-of-date Github PR needs to pull the latest `develop` branch, merge their PR branch with `develop` (and ensure that merge doesn’t break something), then push their updated PR branch back up to Github.
 
 ---
 
