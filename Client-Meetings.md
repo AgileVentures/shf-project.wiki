@@ -1,3 +1,32 @@
+### June 4, 2017
+
+### 1. Review of prior Sprint (sprint 15), completed June 2, 2017
+   - Work completed during the sprint
+     - Backups now stored on AWS
+     - Email delivery service configured and ready for feature development
+     - Numerous code fixes / improvements
+   - Demo completed items:
+     - Feature: Add 'Waiting for Payment'  as a state for MembershipApplications (Robert)
+     - BUG fix: Company search results duplicated for multiple categories. (Pat)
+     - BUG fix: Text sorting (names, regions, etc.) not respecting Swedish sorting order. (Pat)
+     - Membership application status: Admin _maintains_ reasons for "waiting for info from user" (Ashley)
+
+### 2. Review work-in-process and plan for next sprint (16)
+
+  - Membership application status: Admin _enters_ reason for "waiting for info from user"
+  - Document: Addresses for Members, Companies, and how they relate
+  - Backups: continue progress to move to AWS
+  - Member Page: add new (blank) member page (which can then be edited and content added)
+  - Bug Fix: Company search results duplicated for multiple categories
+  - Bug Fix: DB sorting not respecting Swedish sorting order
+
+### 3. Questions / Review it for client
+
+  - If a person works for 2 different companies, must they submit 2 different membership applications? And if so, does that mean they need to pay twice?
+  
+### 4. Confirm date and time for next client meeting
+  - *Monday, June 19, 18:00 UTC (= 20:00 Stockholm/CED)*
+
 ### May 22, 2017
 
 ### 1. Review of prior Sprint (sprint 14), completed May 19, 2017
