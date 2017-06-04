@@ -30,7 +30,10 @@ We meet with the **client** every other week. (That's as often as her schedule c
 
 ### Design Considerations - discussions and decisions
   - [Addresses and Geolocation ](https://www.pivotaltracker.com/n/projects/1904891/stories/140192663) This takes you to the item in PivotalTracker.  There is a discussion there in the 'Activity' section about the considerations, classes, and decisions for handling addresses and geocoding and mapping. 
+
   - [MembershipApplication State Diagram and Transition Table](https://github.com/AgileVentures/shf-project/wiki/Membership-Application-State-Diagram-and-Transition-Table)
+
+  - [Addresses that SHF needs and defaults for the UI](https://github.com/AgileVentures/shf-project/wiki/Addresses-SHF-must-track)
 
 
 ### Production configuration
