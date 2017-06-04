@@ -13,19 +13,20 @@
 
 ### 2. Review work-in-process and plan for next sprint (16)
 
-  - Membership application status: Admin _enters_ reason for "waiting for info from user"
-  - Document: Addresses for Members, Companies, and how they relate
-  - Backups: continue progress to move to AWS
+  - Membership application status: Admin _enters_ reason for "waiting for info from user" (Ashley)
+  - Document: Addresses for Members, Companies, and how they relate (Ashley)
   - Member Page: add new (blank) member page (which can then be edited and content added)
-  - Bug Fix: Company search results duplicated for multiple categories
-  - Bug Fix: DB sorting not respecting Swedish sorting order
+  - Show both contact email and user login email on the 'user details' page
 
-### 3. Questions / Review it for client
+### 3. Questions for client
 
   - If a person works for 2 different companies, must they submit 2 different membership applications? And if so, does that mean they need to pay twice?
+    - Discussed in prior meeting, and answer was "probably no" - any more thoughts on this?
   
 ### 4. Confirm date and time for next client meeting
   - *Monday, June 19, 18:00 UTC (= 20:00 Stockholm/CED)*
+
+---
 
 ### May 22, 2017
 
