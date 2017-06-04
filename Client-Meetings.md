@@ -4,12 +4,14 @@
    - Work completed during the sprint
      - Backups now stored on AWS
      - Email delivery service configured and ready for feature development
+     - Membership application status: Admin _maintains_ reasons for "waiting for info from user" (Ashley)
      - Numerous code fixes / improvements
+
    - Demo completed items:
      - Feature: Add 'Waiting for Payment'  as a state for MembershipApplications (Robert)
      - BUG fix: Company search results duplicated for multiple categories. (Pat)
      - BUG fix: Text sorting (names, regions, etc.) not respecting Swedish sorting order. (Pat)
-     - Membership application status: Admin _maintains_ reasons for "waiting for info from user" (Ashley)
+
 
 ### 2. Review work-in-process and plan for next sprint (16)
 
