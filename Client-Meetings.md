@@ -1,3 +1,32 @@
+### June 19, 2017
+
+### 1. Review of prior Sprint (sprint 16)
+   - Work completed during the sprint
+  
+
+   - Demo completed items:
+  
+
+### 2. Review work-in-process and plan for next sprint (17)
+
+
+
+### 3. Questions for client
+
+ 
+### 4. Other Questions or Issues?
+
+  - Review Google Analytics
+
+  
+### 5. Confirm date and time for next client meeting
+  - * ??? , 18:00 UTC (= 20:00 Stockholm/CED)*
+
+---
+
+
+
+
 ### June 4, 2017
 
 ### 1. Review of prior Sprint (sprint 15), completed June 2, 2017
