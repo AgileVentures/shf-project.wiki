@@ -7,13 +7,19 @@
 
 3. Review outstanding stories/chores/bugs in the current sprint
 
+   - Lara T was able to join us to add Patrick and Ashley to the Semaphore collaborators
+   - Patrick will try to change the semaphore settings to run RSpec & Cucumber tests in parallel
+   - Ashley will figure out the implications (costs, limitations) for setting up and transferring the project ownership to a semaphore _organization_
 
 4. Current Sprint Work
 
-   Any BLOCKERs?
+   Any BLOCKERs?  
+     a few, noted in Pivotal Tracker
 
 
 5. Other items
+   We'll move the meeting times for both Monday and Thursday 30 minutes earlier.  Was 17:00 UTC, will now be 16:30 UTC
+
 
 
 ---
