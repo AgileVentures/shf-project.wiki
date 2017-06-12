@@ -1,4 +1,87 @@
 
+### Monday June 12, 2017 (sprint 16)  
+
+
+1. Scrum
+
+2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+
+3. Review outstanding stories/chores/bugs in the current sprint
+
+moving to Ruby 2.4
+  - 'rebase' or 'merge' 
+  - moving to 2.4.1 :  had issue with backup gem;  (resolved)
+
+ moving to Rails 5.1
+
+- do things in small step
+
+- also need some known process for updating Ubuntu packages
+   - not critical right now; just need a known way to do it
+  
+Patrick todo:  move to Ruby 2.4.1, then can move to Rails 5.1 
+
+
+other
+
+User feedback:
+  - need multiple addresses:  having a **visiting** address (= the address that a website visitor sees when looking at a company), a **billing** address,   a **postal** address
+   - should we adjust our 
+
+Hips payment system (in Halmstad)
+ - Susanna's experience with it in her job (Halland transportation ) 
+   -  were very responsive to issues
+   - although Halland transportation decided not to use them, Susanna thought they were very good and would recommend to use them for SHF
+   - is in Ruby
+   - very new, local
+
+  - when we're ready to review / evaluate, would be good to have a live meeting (Hangout, etc) to establish rapport, ask questions
+
+  - if we use Hips, then would SHF be on their website?  Is that of interest / ok with SHF?
+
+
+  - We need a list of evaluation criteria for Payment system
+    - fees and costs
+    - support criteria
+       - developers
+       - users
+       - SHF as an organization
+    - use SWISH
+      - is the Hips API with SWISH 'more' secure?
+
+
+
+
+
+Next / upcoming client meeting
+  - priorities:
+    - addresses
+    - 
+
+  - Hips payment system feedback
+    
+
+
+
+
+- Building data for tests
+   - creating data for test is getting big and complicated
+   - need to review how we're doing it.  Do we need additional ways?  restructure some? 
+   - ex: data factories / background
+   - Patrick will make PT chore
+
+- Rails 5.1?
+
+adding pagination to other models (users, etc)
+ - something to think about
+
+- CI Semaphore test statistics have changed (lost)
+
+- Bug:  Nav menu: when logged in as a member, link to edit your Company doesn't work 
+  - need to ensure we have a feature test to this
+  - users can't easily update their address
+
+
 ### Thursday June 1, 2017 (sprint 15)  
 
 1. Scrum
