@@ -103,24 +103,14 @@ action_params, @items_count, items_per_page = process_pagination_params('company
 render partial: 'companies_list' if request.xhr?
 
 ```
+#### Call `process_pagination_params`
+
 The first line above uses a shared helper method (actually, a controller concern) to process the action `params` hash and set the 3 variables shown.  The `action_params` var is used for searching (via the Ransack gem).  The `@items_count` is the selected number of items per page (this could be an integer are "All"), and the actual number of items per page (which is always an integer) to be used setting up the pagination call.
 
 
-### Step 2: Enable controller action to respond to XHR request
-The controller action for this particular example view looks like this:
-```
-def index
-    authorize Company
+#### Enable controller action to respond to XHR request
 
-    @search_params = Company.ransack(params[:q])
-    @companies = @search_params.result
-      .includes(:region, :business_categories)
-      .page(params[:page]).per_page(10)
-
-    render partial: 'companies_list' if request.xhr?
-  end
-```
-The last line references the partial (```companies_list```) that contains the paginated table.  The updated content on the view with be rendered and returned as a response to an XHR request.
+The last line in the code above references the partial (```companies_list```) that contains the paginated table.  The updated content on the view with be rendered and returned as a response to an XHR request.
 
 ### Step 3: Add JS to handle the pagination refresh
 In ```applications.js```, add a callback function that looks like this (modified appropriately, of course):
