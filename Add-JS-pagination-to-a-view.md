@@ -34,21 +34,47 @@ In the code snippet above the table is contained in a div with ID == #companies_
 
 We will use that ID later in order to replace the div with a new pagination page.
 
-#### Customize the pagination links
-In the code snippet below, we are:
+#### Render the "application/pagination_footer" partial
+
+```
+= render partial: 'application/paginate_footer',
+           locals: { entities: @companies,
+                     paginate_class: 'companies_pagination',
+                     items_count: @items_count,
+                     url: companies_path }
+```
+
+##### Aside: Pagination Footer Explained
+
+The footer looks like this:
+```
+.row.center-aligned-container
+
+  .col-sm-8.col-sm-offset-2{style: 'text-align: center;'}
+    = will_paginate entities,
+                    renderer: BootstrapPagination::Rails,
+                    link_options: { 'data-remote': true,
+                                    class: paginate_class }
+
+  .col-sm-2{style: 'text-align: right;'}
+    - # override min-width from 'custom.css' - too wide
+    = select_tag(:items_count, paginate_count_options(items_count),
+                 data: { remote: true,
+                         url: url },
+                 style: 'min-width: 50px;',
+                 class: paginate_class )
+
+    %span.glyphicon.glyphicon-info-sign{ title: "#{t('items_per_page_tooltip')}",
+                                       data: {toggle: 'tooltip'} }
+```
+In the code above, we are:
 
 1. Using a renderer provided by the ```will_paginate-bootstrap``` gem,
 2. Specifying ```link_options``` that will result is an XHR request being sent to the controller (read about the ```remote: true``` option for Rails links in the reference cited above), and,
-3. Specifying a class (here, ```.companies_pagination```) that will be applied to all of the pagination links (we'll use that later).  This class should be unique to this particular paginated table on this page (that is, if another paginated table is present on this page also then that table should having _another_ class specified here)
+3. Specifying a class (here, ```.companies_pagination```) that will be applied to all of the pagination links (we'll use that later).  This class should be unique to this particular paginated table on this page (that is, if another paginated table is present on this page also then that table should have _another_ class specified here), and,
+4. Adding s `select` tag that allows the user to select how many items to show on a pagination page.
 
 ```
-.center
-  = will_paginate @companies,
-                  renderer: BootstrapPagination::Rails,
-                  link_options: { 'data-remote': true,
-                                   class: 'companies_pagination' }
-```
-(Note that we are also using a div of class ```.center``` to style the pagination links)
 
 For more information, see those links:
 
