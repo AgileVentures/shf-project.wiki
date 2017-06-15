@@ -26,7 +26,7 @@ other
 
 User feedback:
   - need multiple addresses:  having a **visiting** address (= the address that a website visitor sees when looking at a company), a **billing** address,   a **postal** address
-   - should we adjust our 
+   - should we adjust our priorities
 
 Hips payment system (in Halmstad)
  - Susanna's experience with it in her job (Halland transportation ) 
