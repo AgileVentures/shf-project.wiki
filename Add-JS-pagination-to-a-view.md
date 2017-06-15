@@ -74,13 +74,37 @@ In the code above, we are:
 3. Specifying a class (here, ```.companies_pagination```) that will be applied to all of the pagination links (we'll use that later).  This class should be unique to this particular paginated table on this page (that is, if another paginated table is present on this page also then that table should have _another_ class specified here), and,
 4. Adding s `select` tag that allows the user to select how many items to show on a pagination page.
 
-```
-
 For more information, see those links:
 
 https://gist.github.com/jeroenr/3142686, and
 
 https://github.com/bootstrap-ruby/will_paginate-bootstrap
+
+### Step 2: Enable controller action to manage pagination requests
+
+This includes responding to pagination link invocations as well as selecting number of items to show on the page.  The related controller logic looks like this:
+```
+action_params, @items_count, items_per_page = process_pagination_params('company')
+
+@search_params = Company.ransack(action_params)
+
+@all_companies =  @search_params.result(distinct: true)
+                          .complete
+                          .includes(:business_categories)
+                          .includes(addresses: [ :region, :kommun ])
+                          .joins(addresses: [ :region, :kommun ])
+
+@all_visible_companies = @all_companies.address_visible
+
+@all_visible_companies.each { | co | geocode_if_needed co  }
+
+@companies = @all_companies.page(params[:page]).per_page(items_per_page)
+
+render partial: 'companies_list' if request.xhr?
+
+```
+The first line above uses a shared helper method (actually, a controller concern) to process the action `params` hash and set the 3 variables shown.  The `action_params` var is used for searching (via the Ransack gem).  The `@items_count` is the selected number of items per page (this could be an integer are "All"), and the actual number of items per page (which is always an integer) to be used setting up the pagination call.
+
 
 ### Step 2: Enable controller action to respond to XHR request
 The controller action for this particular example view looks like this:
