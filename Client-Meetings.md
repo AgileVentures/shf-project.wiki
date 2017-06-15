@@ -8,7 +8,10 @@
   
 
 ### 2. Review work-in-process and plan for next sprint (17)
-  - review priorities
+
+  - Review priorities
+     - [need to have a current list of possible priorities here]
+
 
 
 ### 3. Questions for client
