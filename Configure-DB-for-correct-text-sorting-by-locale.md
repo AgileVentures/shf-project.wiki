@@ -1,8 +1,10 @@
-## The problem
+### The problem
 
 The production DB was not sorting text fields correctly with respect to Swedish sorting order.  
 
 In particular, the text values that begin with one of the special Swedish characters - å, ä, and ö - are sorted in standard ASCII sort order, but should be sorted at the end of the standard ASCII sequence (ending in z), and in this order (in ascending sort): å, ä, and ö.
+
+### The solution
 
 See related story: https://www.pivotaltracker.com/story/show/145392305 for:
 
