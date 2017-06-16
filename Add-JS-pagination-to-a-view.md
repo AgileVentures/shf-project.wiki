@@ -9,7 +9,7 @@ Reference material for this includes:
 1. [will_paginate gem](https://github.com/mislav/will_paginate)
 2. [Rails Guide - Working with Javascript in Rails](http://guides.rubyonrails.org/working_with_javascript_in_rails.html)
 
-### Step1: Modify the table view
+### Step 1: Modify the table view
 
 The example code used here can be seen in its entirety at ```app/views/companies/_companies_list.html.haml```
 #### Add standard pagination helpers to the table
@@ -117,6 +117,8 @@ In ```applications.js```, add a callback function that looks like this (modified
 ```
 $('body').on('ajax:success', '.companies_pagination', function (e, data) {
       $('#companies_list').html(data);
+      // In case there is tooltip(s) in rendered element(s):
+      $('[data-toggle="tooltip"]').tooltip();
 });
 ```
 Here, we are adding a callback function for all elements on the page that have class ```.companies_pagination```.  As we saw above, that is the class we gave to the pagination links ("Next", "Previous", etc.).
