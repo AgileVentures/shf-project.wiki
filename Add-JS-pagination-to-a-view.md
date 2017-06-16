@@ -123,7 +123,7 @@ $('body').on('ajax:success', '.companies_pagination', function (e, data) {
 ```
 Here, we are adding a callback function for all elements on the page that have class ```.companies_pagination```.  As we saw above, that is the class we gave to the pagination links ("Next", "Previous", etc.).
 
-The callback fires when an XHR request, initiated by the user clicking on one of the links, completes successfully.  This happens when the controller renders the updated page from the controller action above.
+The callback fires when an XHR request, initiated by the user clicking on one of the links, completes successfully.  This happens when the controller renders the updated DOM elements from the controller action above.
 
 The rendered HTML returned by the controller is represented here in the ```data``` argument to the (anonymous) callback handler function.  That function simply replaces the existing div containing the paginated table with the updated div.
 
