@@ -10,19 +10,20 @@
 ### 2. Review work-in-process and plan for next sprint (17)
 
   - Review and prioritize priorities - list includes (but is not limited to):
-     1. Admin can reset user password (notification to user would occur outside of app)
-     2. User can reset password themselves (via a "Edit Profile" feature, for instance)
-     3. User "Forgot Password" feature (which results in a changed password as well, via email process)
-     4. Notification email to user upon application status change:
-       a. under review
-       b. waiting for applicant
-       c. review for review
-       d. waiting for payment
-       e. waiting for information (pending feature to be added)
-       f. accepted
-       g. rejected
-     5. Link to "Events"
-     6. Supporting memberships
+    1. Admin can reset user password (notification to user would occur outside of app)
+    2. User can reset password themselves (via a "Edit Profile" feature, for instance)
+    3. User "Forgot Password" feature (which results in a changed password as well, via email process)
+    4. Member Address - add "Billing" address
+    4. Notification email to user upon application status change:
+      a. under review
+      b. waiting for applicant
+      c. review for review
+      d. waiting for payment
+      e. waiting for information (pending feature to be added)
+      f. accepted
+      g. rejected
+    5. Link to "Events"
+    6. Supporting memberships
 
 
 ### 3. Questions for client
