@@ -2,7 +2,7 @@
 
 - Next **Client review meeting**: - see date & time on the [[Client Meetings]] page)
  
-  Monday, June 19, 18:00 UTC (= 20:00 Stockholm/CED)
+ _19 June client meeting cancelled._  (The next client meeting date/time will be listed here when we have figured it out.)
 
 ---
 
