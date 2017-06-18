@@ -9,7 +9,8 @@
 
 ### 2. Review work-in-process and plan for next sprint (17)
 
-  - Review and prioritize priorities - list includes (but is not limited to):
+### 3. Review and prioritize priorities - list includes (but is not limited to):
+
   1. Admin can reset user password (notification to user would occur outside of app)
   2. User Account Management
     - User can change password themselves (via a "Edit Account" feature, for instance)
@@ -29,15 +30,15 @@
   6. Supporting memberships
 
 
-### 3. Questions for client
+### 4. Questions for client
 
  
-### 4. Other Questions or Issues?
+### 5. Other Questions or Issues?
 
   - Review Google Analytics
 
   
-### 5. Confirm date and time for next client meeting
+### 6. Confirm date and time for next client meeting
   - *July 3, 2017 18:00 UTC (= 20:00 Stockholm/CED)*
   - Alternative: July 5
 
