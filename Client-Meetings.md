@@ -1,4 +1,4 @@
-### June 19, 2017
+### [Date/time still to be determined]  _(Originally schedule data was June 19, 2017.)_
 
 ### 1. Review of prior Sprint (sprint 16)
    - Work completed during the sprint
