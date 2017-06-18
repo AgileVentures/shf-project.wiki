@@ -15,13 +15,14 @@
   3. User "Forgot Password" feature (which results in a changed password as well, via email process)
   4. Member Address - add "Billing" address
   5. Notification email to user upon application status change:
-    a. under review
-    b. waiting for applicant
-    c. review for review
-    d. waiting for payment
-    e. waiting for information (pending feature to be added)
-    f. accepted
-    g. rejected
+    - under review
+    - waiting for applicant
+    - review for review
+    - waiting for payment
+    - waiting for information (pending feature to be added)
+    - accepted
+    - rejected
+
   6. Link to "Events"
   7. Supporting memberships
 
