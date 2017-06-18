@@ -11,10 +11,13 @@
 
   - Review and prioritize priorities - list includes (but is not limited to):
   1. Admin can reset user password (notification to user would occur outside of app)
-  2. User can reset password themselves (via a "Edit Profile" feature, for instance)
-  3. User "Forgot Password" feature (which results in a changed password as well, via email process)
-  4. Member Address - add "Billing" address
-  5. Notification email to user upon application status change:
+  2. User Account Management
+    - User can change password themselves (via a "Edit Account" feature, for instance)
+    - User can change email associated with their account (via "Edit Account")
+      - Question: **should we move "first_name" and "last_name" to User account (instead of membership application?)**
+    - User "Forgot Password" feature (which results in a changed password as well, via email process)
+  3. Member Address - add "Billing" address
+  4. Notification email to user upon application status change:
     - under review
     - waiting for applicant
     - review for review
@@ -22,9 +25,8 @@
     - waiting for information (pending feature to be added)
     - accepted
     - rejected
-
-  6. Link to "Events"
-  7. Supporting memberships
+  5. Link to "Events"
+  6. Supporting memberships
 
 
 ### 3. Questions for client
