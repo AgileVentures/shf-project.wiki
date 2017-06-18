@@ -34,7 +34,8 @@
 
   
 ### 5. Confirm date and time for next client meeting
-  - * ??? , 18:00 UTC (= 20:00 Stockholm/CED)*
+  - *July 3, 2017 18:00 UTC (= 20:00 Stockholm/CED)*
+  - Alternative: July 5
 
 ---
 
