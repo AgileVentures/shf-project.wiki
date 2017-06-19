@@ -28,8 +28,9 @@ _(Originally scheduled date was June 19, 2017.)_
     - waiting for information (pending feature to be added)
     - accepted
     - rejected
-  5. Link to "Events"
-  6. Supporting memberships
+  5. Link to "Events" (connect with [DinKurs.se](https://dinkurs.se/?set_lang=sv))
+  6. Feedback mechanism for members (site design, desired features, organizational suggestions, etc)
+  7. Revised UI design for ease-of-use, look-and-feel.
 
 
 ### 4. Questions for client
