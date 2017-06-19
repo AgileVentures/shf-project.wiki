@@ -1,3 +1,16 @@
+### Monday June 19, 2017 (sprint 17)
+
+1. Scrum
+
+2. Review finished/delivered stories/chores/bugs
+
+3. Review outstanding stories/chores/bugs in the current sprint
+
+4. Review agenda for [client meeting](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)
+
+5. Prep for demo at client meeting
+  - DO staging environment (?)
+  - Heroku
 
 ### Monday June 12, 2017 (sprint 16)  
 
