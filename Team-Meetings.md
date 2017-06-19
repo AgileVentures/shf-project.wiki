@@ -10,7 +10,7 @@
 
 5. Prep for demo at client meeting
   - DO staging environment (?)
-  - Heroku
+  - Heroku (will need to work around [ephemeral file system](https://devcenter.heroku.com/articles/dynos#ephemeral-filesystem)
 
 ### Monday June 12, 2017 (sprint 16)  
 
