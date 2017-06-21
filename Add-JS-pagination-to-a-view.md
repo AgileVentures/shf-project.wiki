@@ -35,7 +35,7 @@ The example code used here can be seen in its entirety at ```app/views/companies
                       t('activerecord.attributes.address.kommun'), {},
                       { class: 'companies_pagination', remote: true })
 ```
-Note that the last hash argument to sort_link is explained [here:](https://github.com/activerecord-hackery/ransack/issues/124)
+Note that the last hash argument to sort_link is explained [here](https://github.com/activerecord-hackery/ransack/issues/124).
 
 #### Embed the table in a div with an ID
 In the code snippet above the table is contained in a div with ID == #companies_list.
