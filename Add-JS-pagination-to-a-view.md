@@ -20,14 +20,22 @@ The example code used here can be seen in its entirety at ```app/views/companies
 #companies_list
   %table.table.table-hover
     %thead
-      %tr
+      %th
+          = t('activerecord.models.business_category.one')
         %th
-          = sort_link(@search_params, :business_categories_name, t('.category'))
+          = sort_link(@search_params, :name,
+                      t('activerecord.attributes.company.name'), {},
+                      { class: 'companies_pagination', remote: true })
         %th
-          = sort_link(@search_params, :name, t('.name'))
+          = sort_link(@search_params, :addresses_region_name,
+                      t('activerecord.attributes.address.region'), {},
+                      { class: 'companies_pagination', remote: true })
         %th
-          = sort_link(@search_params, :region_name, t('.region_land'))
+          = sort_link(@search_params, :addresses_kommun_id,
+                      t('activerecord.attributes.address.kommun'), {},
+                      { class: 'companies_pagination', remote: true })
 ```
+Note that the last hash argument to sort_link is explained [here:](https://github.com/activerecord-hackery/ransack/issues/124)
 
 #### Embed the table in a div with an ID
 In the code snippet above the table is contained in a div with ID == #companies_list.
