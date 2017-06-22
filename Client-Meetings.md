@@ -9,6 +9,10 @@
 
 ### 2. Review work-in-process and plan for next sprint (17)
 
+- Membership Application: Setting the _Waiting for..._ reason:  (Ashley - demo)
+
+  If the admin has entered text for a 'custom' reason, then changes the reason (selects a 'standard' reason), then changes _back_ to the _custom/other_ reason, should that entered text still be there?  or should it be blank?
+
 ### 3. Review and prioritize priorities - list includes (but is not limited to):
 
   1. Admin can reset user password (notification to user would occur outside of app)
