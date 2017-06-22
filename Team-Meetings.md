@@ -1,3 +1,7 @@
+### Thursday, June 22, 2017 
+
+Question for Susanna - ship "waiting for info" as-is, or wait until custom reasons are added to DB.
+
 ### Monday June 19, 2017 (sprint 17)
 
 1. Scrum
