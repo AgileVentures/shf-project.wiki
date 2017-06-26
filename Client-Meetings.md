@@ -1,6 +1,6 @@
 ### June 26, 2017
 
-### 1. Review of prior Sprint (sprint 16)
+### 1. Review of prior Sprint (sprint 17)
    - Work completed during the sprint
   
 ### 2. Review "new" client experiences, issues discovered, etc.
