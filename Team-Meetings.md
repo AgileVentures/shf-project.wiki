@@ -1,3 +1,42 @@
+
+
+
+
+### Thursday, July 6 2017
+
+Patrick, Robert, Ashley.  Susanna was able to join for the later part of the meeting.
+
+1. Scrum (Patrick, Robert, Ashley)  [US holiday happened.]
+
+2. Review finished/delivered stories/chores/bugs
+   - Robert investigated why we had such trouble with Javascript testing.  See his notes in [the PT chore](https://www.pivotaltracker.com/story/show/148090221).   He'll continue to investigate the specific problem(s) that remain with Javascript & testing  (ex: random failures seen when running tests _x_ times)
+
+3. Review outstanding stories/chores/bugs in the current sprint
+   - lots moved to the  next sprint [19] since the US holiday meant less work than 'usual'
+   - Ashley: getting mail working with Mailgun looks easier than first thought.  Ashley will 
+
+
+4. Review agenda for [client meeting](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)
+   - Upcoming client meeting is confirmed with both Susannas  for July 10, 2017 18:00 UTC (= 20:00 Stockholm/CED)
+   - demos:
+     - Admin enters reason for "waiting for info from user"
+     - Show both contact email and user login email on the 'user details' (#show) page
+
+5. Other:
+   - With new people joining the project (yay!), we have feedback and information about what we need to do to _better document our processes and info for our project._  Ashley will spend some time to improve our documentation and project info.  
+
+   - Ashley will spend some time doing some user story grooming in PT and  making a pass to improve 
+
+
+   - Noted in general: We haven't been doing retrospectives. In PivotalTracker, if something is in a previous sprint, we don't typically go back to discuss it as a team.
+
+ 
+Next team meeting:  Monday, 10 July at 16:30 UTC (before the client meeting)
+
+
+
+---
+
 ### Thursday, June 22, 2017 
 
 Question for Susanna - ship "waiting for info" as-is, or wait until custom reasons are added to DB.
@@ -15,6 +54,8 @@ Question for Susanna - ship "waiting for info" as-is, or wait until custom reaso
 5. Prep for demo at client meeting
   - DO staging environment (?)
   - Heroku (will need to work around [ephemeral file system](https://devcenter.heroku.com/articles/dynos#ephemeral-filesystem))
+
+---
 
 ### Monday June 12, 2017 (sprint 16)  
 
