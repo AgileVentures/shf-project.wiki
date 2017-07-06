@@ -1,8 +1,6 @@
 ### Important Upcoming Events:
 
-- Next **Client review meeting**: - see date & time on the [[Client Meetings]] page)
- 
- _19 June client meeting cancelled._  (The next client meeting date/time will be listed here when we have figured it out.)
+- Next **Client review meeting**:  _10 July at 1800 UTC_
 
 ---
 
