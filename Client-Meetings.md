@@ -1,3 +1,38 @@
+### July 10, 2017
+
+### 1. Review of prior Sprint (sprint 18)
+   - Work completed during the sprint
+     - demo: Admin enters reason for "waiting for info from user"
+  
+### 2. Review "new" client experiences, issues discovered, etc.
+
+### 3. Review and prioritize features - list includes (but is not limited to):
+
+  1. User Account Management
+    - User can change password themselves (via a "Edit Account" feature, for instance)
+    - User can change email associated with their account (via "Edit Account")
+      - Question: **should we move "first_name" and "last_name" to User account (instead of membership application?)**
+    - User "Forgot Password" feature (which results in a changed password as well, via email process)
+  2. Member Address - add "Billing" address
+  3. Notification email to user upon application status change:
+    - under review
+    - waiting for applicant
+    - review for review
+    - waiting for payment
+    - waiting for information (pending feature to be added)
+    - accepted
+    - rejected
+  4. Link to "Events" (connect with [DinKurs.se](https://dinkurs.se/?set_lang=sv))
+  5. Feedback mechanism for members (site design, desired features, organizational suggestions, etc)
+  6. Revised UI design for ease-of-use, look-and-feel.
+  7. Client feedback
+
+
+### 4. Confirm date and time for next client meeting
+  - *July 24, 2017 18:00 UTC (= 20:00 Stockholm/CED)*
+
+---
+
 ### June 26, 2017
 
 ### 1. Review of prior Sprint (sprint 17)
