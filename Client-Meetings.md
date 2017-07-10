@@ -7,9 +7,13 @@
       Admin enters reason for "waiting for info from user"
 
 ### 2. Review work-in-process and plan for next sprint (19)
+  - Development team is talking about and thinking about what to do if a company is not being mapped in the correctly location (discussion at last client meeting).  (There are tasks in Pivotal Tracker.)
 
 
 ### 3. Review "new" client experiences, issues discovered, etc.
+  
+   - Member only documents: additional Swedish characters in titles weren't there.  Patrick showed that (now that the titles can be changed), admins just need to edit the documents to update the titles
+
 
 
 ### 4. Confirm date and time for next client meeting
