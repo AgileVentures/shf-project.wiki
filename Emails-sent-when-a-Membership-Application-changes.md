@@ -1,21 +1,63 @@
-# When a MembershipApplication is changed, what email is sent?
+## When a MembershipApplication is changed, what email is sent?
 
-When the state of a MembershipApplication is changed, when does the system send out an email, to whom, and why?
+When the state of a MembershipApplication is changed (= an `event`), when does the system send out an email, to whom, and why?
 
 See [the PivotalTracker chore](https://www.pivotaltracker.com/story/show/147871355)
 
 **_The following table is INCOMPLETE.  Needs to be completed with all states and emails that might be sent_**
 
+_There may be more than 1 email sent for some events.  There may be no emails sent for some events._
 
-
-| State | sent to | reason for email | email content sample |
+| Event | sent to | reason for email | email content sample |
 |-------|---------|------------------|----------------------|
 | new | admin | let admin know there's a new application to review | "A new application has been created..."  | 
 | new | user (applicant) | acknowledge their application was received | "Thanks for applying. Here's the process/what you can expect..." |
-| accepted | user (applicant) | | |
-| rejected | user (applicant) | | |
+| start review | | | |
+| ask applicant for info | user (applicant) | let the user know SHF needs information | |
+| cancel ask applicant for info | | | |
+| is_ready_for_review | admin ? | | |
+| ask_for_payment | user (applicant) | | |
+| cancel_waiting_for_payment  | | | |
+| received_payment | | | |
+| accepted | user (applicant) | let the user know they have been accepted | |
+| rejected | user (applicant) | let the user know they have not been accepted (and why?) | |
+
+---
 
 
+### Events (state changes):
+
+_(from the MembershipApplication model)_
+
+    event :start_review do
+   
+    event :ask_applicant_for_info do
+    event :cancel_waiting_for_applicant do
+  
+    event :is_ready_for_review do
+
+    event :ask_for_payment do
+    event :cancel_waiting_for_payment do
+    
+    event :received_payment do
+
+    event :accept do
+
+    event :reject do
+     
+
+
+### States:
+
+_(from the MembershipApplication model)_
+
+    state :new, 
+    state :under_review
+    state :waiting_for_applicant
+    state :ready_for_review
+    state :waiting_for_payment
+    state :accepted
+    state :rejected
 
 
 
