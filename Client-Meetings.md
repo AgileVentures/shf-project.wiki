@@ -1,3 +1,24 @@
+
+### July 24, 2017
+
+### 1. Review of prior Sprint (sprint 19)
+
+
+### 2. Review work-in-process and plan for next sprint (20)
+
+- Review: what is the minimum information needed for someone to apply for membership?
+   - first and last name, email,... ?
+
+
+### 3. Review "new" client experiences, issues discovered, etc.
+
+
+### 4. Confirm date and time for next client meeting
+  - *July 24, 2017 18:00 UTC (= 20:00 Stockholm/CED)*
+
+---
+
+
 ### July 10, 2017
 
 ### 1. Review of prior Sprint (sprint 18)
