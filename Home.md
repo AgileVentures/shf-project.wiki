@@ -35,6 +35,7 @@ We meet with the **client** every other week. (That's as often as her schedule c
 
   - [Addresses that SHF needs and defaults for the UI](https://github.com/AgileVentures/shf-project/wiki/Addresses-SHF-must-track)
 
+  - [Emails Sent When a Membership Application changes](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes)
 
 ### Production configuration
   - [Production server configuration](https://github.com/AgileVentures/shf-project/wiki/Production-server)
