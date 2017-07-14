@@ -46,6 +46,7 @@ We meet with the **client** every other week. (That's as often as her schedule c
   - [Notes on looking at DB info on Heroku](https://github.com/AgileVentures/shf-project/wiki/Notes-on-looking-at-DB-info-on-Heroku)
   - [Add JS pagination to a view](https://github.com/AgileVentures/shf-project/wiki/Add-JS-pagination-to-a-view)
   - [Configure Postgesql DB for correct text sorting by locale](https://github.com/AgileVentures/shf-project/wiki/Configure-DB-for-correct-text-sorting-by-locale)
+  - [Seed the DB on Heroku](https://github.com/AgileVentures/shf-project/wiki/Seed-the-DB-on-Heroku)
 
 ### Resources:
  - [[Mapping and Geolocating | Mapping-and-Geolocation-in-Ruby-on-Rails]]
