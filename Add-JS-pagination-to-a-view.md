@@ -1,4 +1,10 @@
-This article is about adding pagination to a table in a view.  The pagination uses the `will_paginate` gem, but also includes some JavaScript scaffolding to enable an update to a paginated table by updating the DOM element that contains the table as opposed to a complete page load.  This prevents the page from being repositioned at the top of the page when a pagination link is clicked by the user.
+This article is about adding pagination to a table in a view.  By that, we mean:
+
+  - Show portions of a collection of objects in separate pages,
+  - Provide sort-by-column (ascending and descending), and,
+  - Allow the user to select the number of items to appear on a page.
+
+The pagination uses the `will_paginate` and `ransack` gems, but also includes some JavaScript scaffolding to enable an update to a paginated table by updating the DOM element that contains the table as opposed to a complete page load.  This prevents the page from being repositioned at the top of the page when a pagination link is clicked by the user.
 
 This results in a much better user experience than just using "vanilla" `will_paginate` functionality.
 
