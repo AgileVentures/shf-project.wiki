@@ -117,6 +117,12 @@ action_params, @items_count, items_per_page = process_pagination_params('company
 render partial: 'companies_list' if request.xhr?
 
 ```
+#### Include this helper (concern) module at the top of the controller file:
+
+```
+include PaginationUtility
+```
+
 #### Call `process_pagination_params`
 
 The first line above uses a shared helper method (actually, a controller concern) to process the action `params` hash and set the 3 variables shown.  The `action_params` var is used for searching (via the Ransack gem).  The `@items_count` is the selected number of items per page (this could be an integer are "All"), and the actual number of items per page (which is always an integer) to be used setting up the pagination call.
