@@ -14,11 +14,11 @@ _There may be more than 1 email sent for some events.  There may be no emails se
 | new | user (applicant) | acknowledge their application was received | "Thanks for applying. Here's the process/what you can expect..." |
 | start review | | | |
 | ask applicant for info | user (applicant) | let the user know SHF needs information | |
-| cancel ask applicant for info | | | |
-| is_ready_for_review | admin ? | | |
-| ask_for_payment | user (applicant) | | |
-| cancel_waiting_for_payment  | | | |
-| received_payment | | | |
+| cancel ask applicant for info | ? | | |
+| is_ready_for_review | admin ? | the application is ready and needs to be reviewed  | |
+| ask_for_payment | user (applicant) | ? | |
+| cancel_waiting_for_payment  | ? | | |
+| received_payment |user (applicant) | let user know the payment was received | |
 | accepted | user (applicant) | let the user know they have been accepted | |
 | rejected | user (applicant) | let the user know they have not been accepted (and why?) | |
 
