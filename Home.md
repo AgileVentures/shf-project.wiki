@@ -1,6 +1,6 @@
 ### Important Upcoming Events:
 
-- Next **Client review meeting**:  _10 July at 1800 UTC_
+- Next **Client review meeting**:  _24 July at 1800 UTC_
 
 
 #### Current Sprint: _Sprint 19_
