@@ -14,7 +14,7 @@
 
 
 ### 4. Confirm date and time for next client meeting
-  - *July 24, 2017 18:00 UTC (= 20:00 Stockholm/CED)*
+  - *August 7, 2017 18:00 UTC (= 20:00 Stockholm/CED)*
 
 ---
 
