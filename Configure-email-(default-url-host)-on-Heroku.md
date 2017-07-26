@@ -8,7 +8,7 @@ An email link in a view needs to have a full URL specified (as opposed to a rela
   config.action_mailer.default_url_options = { :host => ENV['DEFAULT_HOST'] ||
                                                         'hitta.sverigeshundforetagare.se'}
 ```
-Since Heroku runs as a "production" environment, this statement determines the `host` portion of the URL that is constructed for email links.  For example, this statement in `views/devise/mailer/reset_password_instructions.html.haml`:
+Since Heroku runs as a "production" environment, the setting above determines the `host` portion of the URL that is constructed for email links.  For example, this statement in `views/devise/mailer/reset_password_instructions.html.haml`:
 ```
 %p= link_to t('devise.mailer.reset_password_instructions.change_password'),
             edit_password_url(@resource, reset_password_token: @token)
