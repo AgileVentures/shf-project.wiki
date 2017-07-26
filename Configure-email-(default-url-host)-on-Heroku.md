@@ -13,7 +13,7 @@ Since Heroku runs as a "production" environment, this statement determines the `
 %p= link_to t('devise.mailer.reset_password_instructions.change_password'),
             edit_password_url(@resource, reset_password_token: @token)
 ```
-To make this work in Heroku, we need to add the variable DEFAULT_HOST to "Config Vars" in the settings for a Heroku app.  This should be the top-level-domain for the app.   
+To make this work in Heroku, we need to add the variable DEFAULT_HOST to "Config Vars" in the settings for a Heroku app.  This should be set to the top-level-domain for the app.   
 
 For instance, our current "staging" Heroku app is called `shf-project`, hence this var should be defined as: `shf-project.herokuapp.com`.
 
