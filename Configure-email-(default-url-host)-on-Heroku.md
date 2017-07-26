@@ -1,4 +1,4 @@
-An email link in a view needs to have a full URL specified (as opposed to a relative URL).  This is explained by the comment in this snippet of code from `config/environments/production.rb`:
+An email link in a mail template needs to have a full URL specified (as opposed to a relative URL).  This is explained by the comment in this snippet of code from `config/environments/production.rb`:
 ```
   # Mail templates will need to use "_url" helpers rather than "_path" helpers
   # since the template will not have the context of a request
