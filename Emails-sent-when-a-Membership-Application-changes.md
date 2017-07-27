@@ -10,8 +10,8 @@ _There may be more than 1 email sent for some events.  There may be no emails se
 
 | Event | sent to | reason for email | email content sample |
 |-------|---------|------------------|----------------------|
-| new | admin | let admin know there's a new application to review | "A new application has been created..."  | 
-| new | user (applicant) | acknowledge their application was received | "Thanks for applying. Here's the process/what you can expect..." |
+| new | admin | let admin know there's a new application to review | "A new application has been created..." (be sure to include a link to the MA for editing/management) | 
+| new | user (applicant) | acknowledge their application was received | "Thanks for applying. Here's the process/what you can expect..." (include a link to SHF to login and go to MA view)|
 | start review | | | |
 | ask applicant for info | user (applicant) | let the user know SHF needs information | |
 | cancel ask applicant for info | ? | | |
