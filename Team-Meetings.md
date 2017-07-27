@@ -1,5 +1,24 @@
 
 
+### July 27, 2017 (sprint 20)  
+
+1. Scrum
+
+2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+
+3. Review outstanding stories/chores/bugs in the current sprint
+
+   Any BLOCKERs?
+
+4. Current Sprint Work
+   This sprint will still 2 weeks long (our usual length for a sprint), even though we won't be able to review it with the client until a bit later (due to schedules).
+
+5. Other items
+    - Note that next client meeting is pushed back a week from when it usually would be, _and_ will be on a _Thursday_   August 10, 2017 18:00 UTC (= 20:00 Stockholm/CED)
+    - Patrick will be on vacation next week.  He'll be back on Monday, 7 Aug.
+
+---
+
 
 
 ### Thursday, July 6 2017
