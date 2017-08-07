@@ -4,14 +4,14 @@
 
 ### 1. Review of prior Sprint (sprint 20)
 
-
-### 2. Review work-in-process and plan for next sprint (21)
-
 #### Demos:
    - Emails: Wording in the emails and the SHF email address for people to use (greeting, sign-off, footer)
    - We will not allow the user to change the language if they need to fix an error
    - Bug fix:  If a membership application has files associated/attached with it, and the membership application is deleted, those attached files are now deleted correctly.
    - Menus have been revised a bit.  Feedback?
+
+
+### 2. Review work-in-process and plan for next sprint (21)
 
 #### Upcoming work:
    - Focus on emails, some user interaction/user interface work (clean up, make flow smoother)
