@@ -7,10 +7,11 @@
 
 ### 2. Review work-in-process and plan for next sprint (20)
 
-Demos:
+#### Demos:
    - Emails: Wording in the emails and the SHF email address for people to use (greeting, sign-off, footer)
    - We will not allow the user to change the language if they need to fix an error
    - Bug fix:  If a membership application has files associated/attached with it, and the membership application is deleted, those attached files are now deleted correctly.
+   - Menus have been revised a bit.  Feedback?
 
 
 ### 3. Review "new" client experiences, issues discovered, etc.
