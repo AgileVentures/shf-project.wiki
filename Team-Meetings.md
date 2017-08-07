@@ -9,6 +9,11 @@
 3. Review outstanding stories/chores/bugs in the current sprint
 
    Any BLOCKERs?
+     - social links:  need info from Susanna
+     - email: need content reviewed
+     - email wiki:  Need Susanna (& client?) to review
+
+
 
 4. Current Sprint Work
    This sprint will still 2 weeks long (our usual length for a sprint), even though we won't be able to review it with the client until a bit later (due to schedules).
