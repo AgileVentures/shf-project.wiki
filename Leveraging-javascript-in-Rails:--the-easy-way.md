@@ -229,8 +229,55 @@ data: { remote: true,
         url: membership_application_path(@membership_application),
         method: 'put' } 
 ```
-   As explained [here](http://guides.rubyonrails.org/working_with_javascript_in_rails.html#customize-remote-elements), these added `data` attributes cause an AJAX call to the specified URL, using the PUT HTTP method, when the field changes value (for the select field, when a selection is made, and for the text-entry field, when the focus exits the field - these both create on "onchange" event, thus triggering the AJAX call mechanism.
+As explained [here](http://guides.rubyonrails.org/working_with_javascript_in_rails.html#customize-remote-elements), these added `data` attributes cause an AJAX call to the specified URL, using the PUT HTTP method, when the field changes value (for the select field, when a selection is made, and for the text-entry field, when the focus exits the field - these both create on "onchange" event, thus triggering the AJAX call mechanism.
 
-   Note that the value of specific input field is included in the standard `params` hash that is available to the controller action.
+Note that the value of specific input field is included in the standard `params` hash that is available to the controller action.
 
-2. There is some residual embedded javascript remaining in the view file.  This is triggered by the "ajax:success" event, and simply toggles the visibility of the custom-waiting text, as appropriate.  
+2. There is some residual embedded javascript remaining in the view file.  This is triggered by the "ajax:success" event, and simply toggles the visibility of the custom-waiting text, as appropriate.  In general, it is preferred to not have any javascript included in a view file.  However, in this case, it is appropriate because the JS logic here is using a controller instance variable.
+
+#### Controller (`membership_applications_controller.rb`, action `update`)
+
+The revised controller action now looks like this:
+```
+def update
+  if request.xhr?
+
+    if params[:member_app_waiting_reasons] && params[:member_app_waiting_reasons] != 
+                                              "#{@other_waiting_reason_value}"
+      @membership_application.update(member_app_waiting_reasons_id: params[:member_app_waiting_reasons],
+                                     custom_reason_text: nil)
+      head :ok
+    else
+      render plain: "#{@other_waiting_reason_value}"
+    end
+
+    if params[:custom_reason_text]
+      @membership_application.update(custom_reason_text: params[:custom_reason_text],
+                                     member_app_waiting_reasons_id: nil)
+      head :ok
+    end
+
+  elsif @membership_application.update(membership_application_params)
+
+    if new_file_uploaded params
+
+      check_and_mark_if_ready_for_review params['membership_application'] if    
+         params.fetch('membership_application', false)
+
+      respond_to do |format|
+        format.js do
+          head :ok   # just let the receiver know everything is OK. no need to render anything
+        end
+        format.html do
+          helpers.flash_message(:notice, t('.success'))
+          render :show
+        end
+      end
+    else
+      update_error(t('.error'))
+    end
+  else
+    update_error(t('.error'))
+  end
+end
+```
