@@ -21,28 +21,33 @@ We will first look at the "before" code, where the javascript-to-server integrat
 #### View (partial `/views/membership_applications/_reason_waiting.html.haml`)
 
 ```
--# Submit the changed reason via javascript when a member_app_waiting_reasons_id is selected from the list or custom_reason_text is changed.
-  Do not make user press a "save" or "submit" button for these changes. (use AJAX)
-
-
 .row
   .container
     .reason-waiting-information
-      = label_tag :member_app_waiting_reasons, t('membership_applications.need_info.reason_title')
+      = label_tag :member_app_waiting_reasons,
+                  t('membership_applications.need_info.reason_title')
+
       - collection = AdminOnly::MemberAppWaitingReason.all.to_a
-      - collection << AdminOnly::MemberAppWaitingReason.new(id: -1, "name_#{I18n.locale.to_s}": "#{@other_waiting_reason_text}")
-      - selected = ! @membership_application.custom_reason_text.blank? ? -1 : @membership_application.member_app_waiting_reasons_id
+      - collection << AdminOnly::MemberAppWaitingReason
+                      .new(id: -1,
+                      "name_#{I18n.locale.to_s}": "#{@other_waiting_reason_text}")
+
+      - selected = ! @membership_application.custom_reason_text.blank? ? -1 :
+                     @membership_application.member_app_waiting_reasons_id
       = select_tag(:member_app_waiting_reasons,
-                   options_from_collection_for_select(collection, :id, reason_name_method,
-                                      selected),
+                   options_from_collection_for_select(collection,
+                                                      :id, reason_name_method,
+                                                      selected),
                    { include_blank: t('membership_applications.need_info.select_a_reason'),
                      class: 'reason-waiting-list' })
 
 .row
   .container
     #other-text-field
-      = label_tag :custom_reason_text, t('membership_applications.need_info.other_reason_label')
-      = text_field_tag :custom_reason_text, @membership_application.custom_reason_text
+      = label_tag :custom_reason_text,
+                  t('membership_applications.need_info.other_reason_label')
+      = text_field_tag :custom_reason_text,
+                       @membership_application.custom_reason_text
 
 
 :javascript
@@ -51,7 +56,8 @@ We will first look at the "before" code, where the javascript-to-server integrat
   var custom_text_info = $('#other-text-field');
   var custom_text_field = $('#custom_reason_text');
 
-  // this option is added to the list of reasons and is only used so we can show/hide the custom reason text field
+  // this option is added to the list of reasons and is only used so we can
+  // show/hide the custom reason text field
   var other_reason_text = "#{@other_waiting_reason_text}";
   var other_reason_option = document.createElement("option");
   other_reason_option.text = other_reason_text;
@@ -66,12 +72,14 @@ We will first look at the "before" code, where the javascript-to-server integrat
 
   // send the reason selected to the server unless the 'custom/other' was selected
   function changed_reason() {
-     // do not send a request if the reason selected is the "Other/custom... enter text" reason
-     //  wait until the text field with the custom reason is entered to send that data
+     // do not send a request if the reason selected is the
+     // "Other/custom... enter text" reason.   Wait until the text field
+     // with the custom reason is entered to send that data
 
     if (!selected_is_customOtherReason()) {
       custom_text_field.val('');
-      send_updated_reason( #{@membership_application.id}, $('#member_app_waiting_reasons').find('option:selected').val() , null );
+      send_updated_reason( #{@membership_application.id},
+        $('#member_app_waiting_reasons').find('option:selected').val() , null );
     }
     hideOrShowCustomReasonElements();
 
@@ -80,14 +88,15 @@ We will first look at the "before" code, where the javascript-to-server integrat
 
   // Set the waiting_reason to nil because we instead have the info in the custom text field
   function changed_custom_text() {
-    send_updated_reason( #{@membership_application.id}, null , custom_text_field.val() );
+    send_updated_reason( #{@membership_application.id},
+                         null , custom_text_field.val() );
     custom_text_info.show();
    }
 
 
   var hideOrShowCustomReasonElements = function() {
 
-    if (  custom_text_field.val() || selected_is_customOtherReason()) {
+    if ( custom_text_field.val() || selected_is_customOtherReason()) {
       custom_text_info.show();
       reasons_list.value = other_reason_option.value; // make sure this option is selected; important when first displaying the view
     }
@@ -111,7 +120,8 @@ We will first look at the "before" code, where the javascript-to-server integrat
         custom_reason_text: custom_text },
         id: app_id }
     }).fail(function(evt, xhr, status, err) {
-      alert( "#{I18n.t('membership_applications.update.error')}: " + 'Status: ' + evt.statusText );
+      alert( "#{I18n.t('membership_applications.update.error')}: " +
+             'Status: ' + evt.statusText );
     });
 
   };
