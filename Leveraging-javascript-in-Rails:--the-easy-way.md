@@ -136,7 +136,7 @@ We will first look at the "before" code, where the javascript-to-server integrat
 
   $(document).ready(initialize);
 ```
-The first section of this code (before `javascript:`) sets up a select field and a text-entry field - the former for selecting the description type of information we are waiting for, and the latter for entering custom description text if a pre-defined description is not appropriate for this particular application.
+The first section of this code (before `javascript:`) sets up a select field and a text-entry field - the former for selecting the _reason-for-waiting_, and the latter for entering _custom-waiting-reason_.
 
 So, what's going on here?  At a high level:
 
