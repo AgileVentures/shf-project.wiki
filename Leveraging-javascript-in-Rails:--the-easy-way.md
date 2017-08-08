@@ -176,3 +176,5 @@ def update
   end
 end
 ```
+This is relatively simple - which is not surprising, since most of the "heavy lifting" is being done by the embedded javascript.
+
