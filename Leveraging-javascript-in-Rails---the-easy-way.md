@@ -136,4 +136,10 @@ We will first look at the "before" code, where the javascript-to-server integrat
 
   $(document).ready(initialize);
 ```
-The first section of this code (before `javascript:`) sets up two select fields - one for selecting the description type of information we are waiting for, and one for entering custom text if a pre-defined description is not appropriate for this particular application.
+The first section of this code (before `javascript:`) sets up a select field and a text-entry field - the former for selecting the description type of information we are waiting for, and the latter for entering custom description text if a pre-defined description is not appropriate for this particular application.
+
+So, what's going on here?  At a high level:
+
+1) On page load, callback functions are associated with the two select fields in the view, triggered by the "on change" event.  Also, the custom information description is either hidden or shown, depending on whether a custom description has been assigned to this application.
+
+2) 
