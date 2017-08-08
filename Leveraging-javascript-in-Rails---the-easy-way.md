@@ -1,7 +1,5 @@
 This is a case study of the use of javascript in a rails app, fully exploiting the capabilities provided by Rails helpers and server-side JS processing.  This uses some of the capabilities defined in the rails guide [Working with JavaScript in Rails](http://guides.rubyonrails.org/working_with_javascript_in_rails.html).
 
-We start with the "before" code, where the javascript-to-server integration was _not_ fully leveraging the rails capabilities.  
-
 The "SHF" app has the concept of a _membership application_ ("application"), submitted by a user ("applicant") who wants to become a member of the organization.  An organization Admin then reviews the application.  
 
 In some situations, the Admin may decide that she needs more information added to the application, and moves the application to _ask applicant for info_ status.  As part of the that, the Admin identifies what kind of information is needed - this can be done by selecting a pre-defined description of the required information, or by entering free-form text which describes the required information.
@@ -15,3 +13,117 @@ Then, the Admin selects "Other (enter the reason)".   At that point, a text-entr
 <screenshot 2>
 
 When the Admin leaves the text-entry field, the information is sent to the server.
+
+We will first look at the "before" code, where the javascript-to-server integration was _not_ fully leveraging the rails capabilities, to see how this is implemented.  Then, we'll look at the "after" code - which has been converted to more fully leverage rails capabilities.
+
+### Before Conversion
+
+#### View (partial `/views/membership_applications/_reason_waiting.html.haml`)
+
+```
+-# Submit the changed reason via javascript when a member_app_waiting_reasons_id is selected from the list or custom_reason_text is changed.
+  Do not make user press a "save" or "submit" button for these changes. (use AJAX)
+
+
+.row
+  .container
+    .reason-waiting-information
+      = label_tag :member_app_waiting_reasons, t('membership_applications.need_info.reason_title')
+      - collection = AdminOnly::MemberAppWaitingReason.all.to_a
+      - collection << AdminOnly::MemberAppWaitingReason.new(id: -1, "name_#{I18n.locale.to_s}": "#{@other_waiting_reason_text}")
+      - selected = ! @membership_application.custom_reason_text.blank? ? -1 : @membership_application.member_app_waiting_reasons_id
+      = select_tag(:member_app_waiting_reasons,
+                   options_from_collection_for_select(collection, :id, reason_name_method,
+                                      selected),
+                   { include_blank: t('membership_applications.need_info.select_a_reason'),
+                     class: 'reason-waiting-list' })
+
+.row
+  .container
+    #other-text-field
+      = label_tag :custom_reason_text, t('membership_applications.need_info.other_reason_label')
+      = text_field_tag :custom_reason_text, @membership_application.custom_reason_text
+
+
+:javascript
+
+  var reasons_list = $('#member_app_waiting_reasons');  // the select HTML element (list)
+  var custom_text_info = $('#other-text-field');
+  var custom_text_field = $('#custom_reason_text');
+
+  // this option is added to the list of reasons and is only used so we can show/hide the custom reason text field
+  var other_reason_text = "#{@other_waiting_reason_text}";
+  var other_reason_option = document.createElement("option");
+  other_reason_option.text = other_reason_text;
+  other_reason_option.value = -1;  // some value that will not be in the database or use by Rails
+
+
+
+  function selected_is_customOtherReason() {
+    return $('#member_app_waiting_reasons option:selected').text() === other_reason_option.text;
+  }
+
+
+  // send the reason selected to the server unless the 'custom/other' was selected
+  function changed_reason() {
+     // do not send a request if the reason selected is the "Other/custom... enter text" reason
+     //  wait until the text field with the custom reason is entered to send that data
+
+    if (!selected_is_customOtherReason()) {
+      custom_text_field.val('');
+      send_updated_reason( #{@membership_application.id}, $('#member_app_waiting_reasons').find('option:selected').val() , null );
+    }
+    hideOrShowCustomReasonElements();
+
+   }
+
+
+  // Set the waiting_reason to nil because we instead have the info in the custom text field
+  function changed_custom_text() {
+    send_updated_reason( #{@membership_application.id}, null , custom_text_field.val() );
+    custom_text_info.show();
+   }
+
+
+  var hideOrShowCustomReasonElements = function() {
+
+    if (  custom_text_field.val() || selected_is_customOtherReason()) {
+      custom_text_info.show();
+      reasons_list.value = other_reason_option.value; // make sure this option is selected; important when first displaying the view
+    }
+    else {
+        // clear out any custom reason if the selected reason is not the custom reason
+        $('#custom_reason_text').val("");
+        custom_text_info.hide();
+    }
+
+  };
+
+
+  // Send information to the server
+  //  no need to do anything if it was successful
+  var send_updated_reason = function(app_id, reason_id, custom_text) {
+
+    $.ajax({
+      url: "#{membership_application_path}",
+      type: "PUT",
+      data: { membership_application: { member_app_waiting_reasons_id: reason_id,
+        custom_reason_text: custom_text },
+        id: app_id }
+    }).fail(function(evt, xhr, status, err) {
+      alert( "#{I18n.t('membership_applications.update.error')}: " + 'Status: ' + evt.statusText );
+    });
+
+  };
+
+
+  var initialize = (function() {
+    // reasons_list.options.add(other_reason_option);  // add the other_reason to the list
+    hideOrShowCustomReasonElements();
+    $('#member_app_waiting_reasons').on('change', changed_reason);
+    $('#custom_reason_text').on('change', changed_custom_text)
+  });
+
+  $(document).ready(initialize);
+```
+
