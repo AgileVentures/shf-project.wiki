@@ -136,4 +136,4 @@ We will first look at the "before" code, where the javascript-to-server integrat
 
   $(document).ready(initialize);
 ```
-
+The first section of this code (before `javascript:`) sets up two select fields - one for selecting the description type of information we are waiting for, and one for entering custom text if a pre-defined description is not appropriate for this particular application.
