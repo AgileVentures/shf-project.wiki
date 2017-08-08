@@ -286,5 +286,7 @@ In comparison to the prior version of this method, you'll see that there is some
 ### Conclusion
 The converted code has the following advantages over the original code:
 
-1) The amount of javascript required is a fraction of that for the original code.  
-2) The original javascript was relatively complex.  Some complexity has now been added to the controller action, but this is more straight-forward to handle in Ruby and is a natural extension of the original controller logic.
+1. The amount of javascript required is a fraction of that for the original code.  
+2. The original javascript was relatively complex.  Some complexity has now been added to the controller action, but this is more straight-forward to handle in Ruby and is a natural extension of the original controller logic.
+3. The need to set up and execute an AJAX call within client-side javascript is completed negated by the ability to specify the `data-remote` attribute for UI input elements and forms.  Rails even includes the element's value(s) in the `params` hash that is handed off to the controller.
+4. After the controller logic is completed, we can execute a callback on the "ajax:success" event, in which we can update DOM elements as needed.  (We could also add special handling for failure.)
