@@ -229,7 +229,7 @@ data: { remote: true,
         url: membership_application_path(@membership_application),
         method: 'put' } 
 ```
-As explained [here](http://guides.rubyonrails.org/working_with_javascript_in_rails.html#customize-remote-elements), these added `data` attributes cause an AJAX call to the specified URL, using the PUT HTTP method, when the field changes value (for the select field, when a selection is made, and for the text-entry field, when the focus exits the field - these both create on "onchange" event, thus triggering the AJAX call mechanism.
+As explained [here](http://guides.rubyonrails.org/working_with_javascript_in_rails.html#customize-remote-elements), these added `data` attributes cause an AJAX call to the specified URL, using the PUT HTTP method, when the field changes value (for the select field, when a selection is made, and for the text-entry field, when the focus exits the field - these both create on "onchange" event, thus triggering the AJAX call mechanism).
 
 Note that the value of specific input field is included in the standard `params` hash that is available to the controller action.
 
