@@ -8,7 +8,7 @@ In the screenshot below, the Admin has selected clicked the _ask applicant for i
 
 <screenshot 1>
 
-Then, the Admin selects "Other (enter the reason)".   At that point, a text-entry field (labelled "other reason") appears, and the Admin enter a description of the required information:
+Then, the Admin selects "Other (enter the reason)".   At that point, a text-entry field (labelled "other reason") appears, and the Admin enters a description of the required information:
 
 <screenshot 2>
 
