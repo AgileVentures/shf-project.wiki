@@ -4,10 +4,14 @@ We start with the "before" code, where the javascript-to-server integration was 
 
 The "SHF" app has the concept of a _membership application_ ("application"), submitted by a user ("applicant") who wants to become a member of the organization.  An organization Admin then reviews the application.  
 
-In some situations, the Admin may decide that she needs more information added to the application, and moves the application to _waiting for information_ status.  As part of the that, the Admin identifies what kind of information is needed - this can be done by selecting a pre-defined description of the required information, or by entering free-form text which describes the required information.
+In some situations, the Admin may decide that she needs more information added to the application, and moves the application to _ask applicant for info_ status.  As part of the that, the Admin identifies what kind of information is needed - this can be done by selecting a pre-defined description of the required information, or by entering free-form text which describes the required information.
 
-In the screenshot below, the Admin has selected ""Other - (enter the reason)" as the reason for waiting.  At that point, a text entry field appears where the Admin will enter a description of the required information.
+In the screenshot below, the Admin has selected clicked the _ask applicant for info_ button (moving it to that status).  This results in a POST action to the controller (to set the new state), followed by a rendering of the application-review view, which now displays a subform for specifying the required information:
 
-For the latter, the Admin would 1) select the pre-defined reason for waiting "Other - 
+<screenshot 1>
 
-The feature which this code implements involves the user (an Admin) moving a _membership application_ to the "waiting for information" state.  In this state, the admin is signaling to the applicant that more information needs to be added to 
+Then, the Admin selects "Other (enter the reason)".   At that point, a text-entry field (labelled "other reason") appears, and the Admin enter a description of the required information:
+
+<screenshot 2>
+
+When the Admin leaves the text-entry field, the information is sent to the server.
