@@ -231,7 +231,7 @@ data: { remote: true,
 ```
 As explained [here](http://guides.rubyonrails.org/working_with_javascript_in_rails.html#customize-remote-elements), these added `data` attributes cause an AJAX call to the specified URL, using the PUT HTTP method, when the field changes value (for the select field, when a selection is made, and for the text-entry field, when the focus exits the field - these both create on "onchange" event, thus triggering the AJAX call mechanism).
 
-Note that the value of specific input field is included in the standard `params` hash that is available to the controller action.
+Note that the value of the specific input field is included in the standard `params` hash that is available to the controller action.
 
 2. There is some residual embedded javascript remaining in the view file.  This is triggered by the "ajax:success" event, and simply toggles the visibility of the custom-waiting text, as appropriate.  In general, it is preferred to not have any javascript included in a view file.  However, in this case, it is appropriate because the JS logic here is using a controller instance variable.
 
@@ -281,5 +281,4 @@ def update
   end
 end
 ```
-
 In comparison to the prior version of this method, you'll see that there is some added complexity due to required logic that was previously handled by javascript. Generally, this logic has to determine if the user has selected "Other (enter the reason)" as the reason for waiting, _or_ if the user has entered text in the custom-reason text field, in order to update the DB correctly.
