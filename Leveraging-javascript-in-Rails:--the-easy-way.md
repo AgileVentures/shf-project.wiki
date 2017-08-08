@@ -148,3 +148,31 @@ So, what's going on here?  At a high level:
 
 4) Sending the waiting-reason, and custom text (reason for waiting) is handled by an AJAX call to the server, which puts up an error message if the call fails or times out.
 
+#### Controller (`membership_applications_controller.rb`, action `update`)
+
+The controller action simply saves the updated information (sent via the AJAX call) and returns 'ok' status or an error status and message if there is an exception.  This is the action method:
+
+```
+def update
+  if @membership_application.update(membership_application_params)
+    if new_file_uploaded params
+      check_and_mark_if_ready_for_review params['membership_application'] if 
+                            params.fetch('membership_application', false)
+
+      respond_to do |format|
+        format.js do
+          head :ok   # just let the receiver know everything is OK. no need to render anything
+        end
+        format.html do
+          helpers.flash_message(:notice, t('.success'))
+          render :show
+        end
+      end
+    else
+      update_error(t('.error'))
+    end
+  else
+    update_error(t('.error'))
+  end
+end
+```
