@@ -178,3 +178,47 @@ end
 ```
 This is relatively simple - which is not surprising, since most of the "heavy lifting" is being done by the embedded javascript.
 
+### After Conversion
+
+In order to reduce the amount of javascript code, and corresponding complexity, we have converted the code above to exploit rails' JS integration capabilities.  This is explained by examining the changed code.
+
+#### View (partial `/views/membership_applications/_reason_waiting.html.haml`)
+```
+#reason-waiting
+  .row
+    .container
+      .reason-waiting-information
+        = label_tag :member_app_waiting_reasons, t('membership_applications.need_info.reason_title')
+        - selected = selected_reason_value(@membership_application, @other_waiting_reason_value)
+        = select_tag(:member_app_waiting_reasons,
+                     options_from_collection_for_select(reasons_collection(@other_waiting_reason_value, 
+                                                         @other_waiting_reason_text),
+                                                         :id,
+                                                         reason_name_method,
+                                                         selected),
+                         { include_blank: t('membership_applications.need_info.select_a_reason'),
+                           class: 'reason-waiting-list',
+                           data: { remote: true,
+                                   url: membership_application_path(@membership_application),
+                                   method: 'put' } })
+
+  .row
+    .container
+      #other-text-field{ style: "display: #{selected == @other_waiting_reason_value ? nil : 'none'}" }
+        = label_tag :custom_reason_text, t('membership_applications.need_info.other_reason_label')
+        = text_field_tag :custom_reason_text, @membership_application.custom_reason_text,
+                    { data: { remote: true,
+                              url: membership_application_path(@membership_application),
+                              method: 'put' } }
+
+:javascript
+
+  $('#member_app_waiting_reasons').on('ajax:success', function (e, data) {
+    if (data === "#{@other_waiting_reason_value}") {
+      $('#other-text-field').show();
+    } else {
+      $('#other-text-field').hide();
+    }
+  });
+```
+
