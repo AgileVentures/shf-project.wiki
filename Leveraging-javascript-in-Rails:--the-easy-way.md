@@ -281,3 +281,5 @@ def update
   end
 end
 ```
+
+In comparison to the prior version of this method, you'll see that there is some added complexity due to required logic that was previously handled by javascript. Generally, this logic has to determine if the user has selected "Other (enter the reason)" as the reason for waiting, _or_ if the user has entered text in the custom-reason text field, in order to update the DB correctly.
