@@ -221,4 +221,11 @@ In order to reduce the amount of javascript code, and corresponding complexity, 
     }
   });
 ```
+For our purposes here, there are two changes of note between this converted code and the original code above.
 
+1. The select and text-entry fields have an added hash that looks like this:
+```
+data: { remote: true, 
+        url: membership_application_path(@membership_application),
+        method: 'put' } 
+```
