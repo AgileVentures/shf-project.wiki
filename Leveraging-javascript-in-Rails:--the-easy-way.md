@@ -282,3 +282,9 @@ def update
 end
 ```
 In comparison to the prior version of this method, you'll see that there is some added complexity due to required logic that was previously handled by javascript. Generally, this logic has to determine if the user has selected "Other (enter the reason)" as the _reason-for-waiting_, _or_ if the user has entered text in the _custom-waiting-reason_ text field, in order to update the DB correctly.
+
+### Conclusion
+The converted code has the following advantages over the original code:
+
+1) The amount of javascript required is a fraction of that for the original code.  
+2) The original javascript was relatively complex.  Some complexity has now been added to the controller action, but this is more straight-forward to handle in Ruby and is a natural extension of the original controller logic.
