@@ -146,7 +146,7 @@ So, what's going on here?  At a high level:
 
 3) When the Admin enters the reason for waiting for information, and exists the text-entry field (thereby triggering an "onchange" event), the entered text is sent to the server.
 
-4) Sending the waiting-reason, and custom text (reason for waiting) is handled by an AJAX call to the server, which puts up an error message if the call fails or times out.
+4) Sending the _reason-for-waiting_, and _custom-waiting-reason_ is handled by an AJAX call to the server, which puts up an error message if the call fails or times out.
 
 #### Controller (`membership_applications_controller.rb`, action `update`)
 
