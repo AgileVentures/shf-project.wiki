@@ -22,6 +22,7 @@
    - Payment Processing will be next big 'chunk' of work. 
        - Will need to have list of criteria for possible payment providers
        - What is the timeframe?  When should this be in place?
+       - proposed provider: `hips.com`
 
 
 ### 3. Review "new" client experiences, issues discovered, etc.
