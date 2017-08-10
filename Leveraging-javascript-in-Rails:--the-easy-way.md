@@ -2,9 +2,9 @@ This is a case study of the use of javascript in a rails app, fully exploiting t
 
 The "SHF" app has the concept of a _membership application_ ("application"), submitted by a user ("applicant") who wants to become a member of the organization.  An organization Admin then reviews the application.  
 
-In some situations, the Admin may decide that she needs more information added to the application, and moves the application to _ask applicant for info_ status.  As part of the that, the Admin identifies what kind of information is needed - this can be done by selecting a pre-defined description of the required information (_reason-for-waiting_), or by entering free-form text which describes the required information (_custom-waiting-reason_).
+In some situations, the Admin may decide that she needs more information added to the application, and moves the application to _ask applicant for info_ status.  As part of that, the Admin identifies what kind of information is needed - this can be done by selecting a pre-defined description of the required information (_reason-for-waiting_), or by entering free-form text which describes the required information (_custom-waiting-reason_).
 
-In the screenshot below, the Admin has selected clicked the _ask applicant for info_ button (moving it to that status).  This results in a POST action to the controller (to set the new state), followed by a rendering of the application-review view, which now displays a subform for specifying the required information:
+In the screenshot below, the Admin has clicked the _ask applicant for info_ button (moving it to that status).  This results in a POST action to the controller (to set the new state), followed by a rendering of the application-review view, which now displays a subform for specifying the required information:
 
 <screenshot 1>
 
