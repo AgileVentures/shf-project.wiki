@@ -6,7 +6,7 @@
 
 #### Demos:
    - Emails: Wording in the emails and the SHF email address for people to use (greeting, sign-off, footer)
-      - use only _first name_ for salvation ("Hello \<first name\>")
+      - use only _first name_ for salutation at start of email body ("Hello \<first name\>")
       - client to review all body text
       - client to review footer text and any included links
    - We will not allow the user to change the language if they need to fix an error
