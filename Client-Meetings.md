@@ -6,6 +6,9 @@
 
 #### Demos:
    - Emails: Wording in the emails and the SHF email address for people to use (greeting, sign-off, footer)
+      - use only _first name_ for salvation ("Hello \<first name\>")
+      - client to review all body text
+      - client to review footer text and any included links
    - We will not allow the user to change the language if they need to fix an error
    - Bug fix:  If a membership application has files associated/attached with it, and the membership application is deleted, those attached files are now deleted correctly.
    - Menus have been revised a bit.  Feedback?
