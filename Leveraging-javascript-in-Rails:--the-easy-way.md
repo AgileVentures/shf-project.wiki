@@ -140,11 +140,11 @@ The first section of this code (before `javascript:`) sets up a select field and
 
 So, what's going on here?  At a high level:
 
-1) On page load, callback functions are associated with the select and text-entry fields in the view, triggered by the "onchange" event.  Also, the custom information description is either hidden or shown, depending on whether a custom description has been assigned to this application.
+1) On page load, callback functions are associated with the select and text-entry fields in the view, triggered by the "change" event.  Also, the custom information description is either hidden or shown, depending on whether a custom description has been assigned to this application.
 
 2) When the Admin selects a reason for waiting for information, the selected reason is sent to the server _unless_ it is "Other (enter the reason)", in which case the text-entry field is made visible.
 
-3) When the Admin enters the reason for waiting for information, and exists the text-entry field (thereby triggering an "onchange" event), the entered text is sent to the server.
+3) When the Admin enters the reason for waiting for information, and exists the text-entry field (thereby triggering an "change" event), the entered text is sent to the server.
 
 4) Sending the _reason-for-waiting_, and _custom-waiting-reason_ is handled by an AJAX call to the server, which puts up an error message if the call fails or times out.
 
@@ -229,7 +229,7 @@ data: { remote: true,
         url: membership_application_path(@membership_application),
         method: 'put' } 
 ```
-As explained [here](http://guides.rubyonrails.org/working_with_javascript_in_rails.html#customize-remote-elements), these added `data` attributes cause an AJAX call to the specified URL, using the PUT HTTP method, when the field changes value (for the select field, when a selection is made, and for the text-entry field, when the focus exits the field - these both create on "onchange" event, thus triggering the AJAX call mechanism).
+As explained [here](http://guides.rubyonrails.org/working_with_javascript_in_rails.html#customize-remote-elements), these added `data` attributes cause an AJAX call to the specified URL, using the PUT HTTP method, when the field changes value (for the select field, when a selection is made, and for the text-entry field, when the focus exits the field - these both trigger the "change" event, thus triggering the AJAX call mechanism).
 
 Note that the value of the specific input field is included in the standard `params` hash that is available to the controller action.
 
