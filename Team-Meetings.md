@@ -1,4 +1,35 @@
 
+### August 14, 2017 (sprint 21)  
+
+1. Scrum
+   
+
+2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+
+3. Review outstanding stories/chores/bugs in the current sprint
+
+   Any BLOCKERs?
+     - social links:  need info from Susanna
+     - email: need content reviewed (Ashley @weedySeaDragon) needs to email screenshots
+     - email wiki:  Need Susanna (& client?) to review
+     - Need to talk about Google Analytics with Susanna (@thesuss) 
+
+
+
+4. Current Sprint Work
+  - Matthew needed the `.env` file
+
+
+5. Other items
+   - Upcoming major work is **payment processing.**
+      - evaluation + _how we'd work together_
+ 
+      - need to work on question in wiki prior to our next client meeting
+
+
+---
+
+
 
 ### July 27, 2017 (sprint 20)  
 
