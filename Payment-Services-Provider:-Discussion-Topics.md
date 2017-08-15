@@ -26,10 +26,8 @@ How do we recover TX data post-TX? |
 Please explain the cost structure. |
 
 
-## Technology
-Topic | Discussion Notes
---- | ---
-
 ## Development Support
 Topic | Discussion Notes
 --- | ---
+How do we get access to development docs? |
+^^ Available in English? |
