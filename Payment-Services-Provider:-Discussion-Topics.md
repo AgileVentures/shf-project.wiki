@@ -31,6 +31,7 @@ Topic | Discussion Notes
 --- | ---
 How do we get access to development docs? |
 ^^ Available in English? |
+What language(s) does your API support? |
 What are your support SLA terms? |
 What kind of development support do you provide? |
 For client support, would we be the first tier? |
