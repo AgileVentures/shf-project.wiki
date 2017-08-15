@@ -22,7 +22,7 @@ Why might we want to use _Payment API_? |
 How do you manage security in processing? |
 What customer data do you store, and for how long? |
 ^^ How do you manage stored data security? |
-How do we recover TX data post-TX? |
+How do we access completed transaction data? |
 Please explain the cost structure. |
 
 
