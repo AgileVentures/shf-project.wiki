@@ -11,11 +11,18 @@ How many customers do you have?
 How many employees?  
 ^^ How many in development, customer support, other? |
 
-## Product (and website)
+## Product
 Topic | Discussion Notes
 --- | ---
 Please provide an overview of payment processing. |
 Website refers to "PCI-free" and "PCI-required".  Please explain. |
+What are limitations of "Checkout"? |
+Why might we want to use _HIPS.js_? |
+Why might we want to use _Payment API_? |
+How do you manage security in processing? |
+What customer data do you store, and for how long? |
+^^ How do you manage stored data security? |
+Please explain the cost structure. |
 
 
 ## Technology
@@ -25,4 +32,3 @@ Topic | Discussion Notes
 ## Development Support
 Topic | Discussion Notes
 --- | ---
-
