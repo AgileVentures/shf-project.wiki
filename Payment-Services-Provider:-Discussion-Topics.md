@@ -1,6 +1,6 @@
-### Provider: HIPS AB (hips.com/se)
+## Provider: HIPS AB (hips.com/se)
 
-## Business
+### Business
 Topic | Discussion Notes
 --- | ---
 How long have you been in business? |
@@ -11,7 +11,7 @@ How many customers do you have?
 How many employees?  
 ^^ How many in development, customer support, other? |
 
-## Product
+### Product
 Topic | Discussion Notes
 --- | ---
 Please provide an overview of payment processing. |
@@ -26,7 +26,7 @@ How do we recover TX data post-TX? |
 Please explain the cost structure. |
 
 
-## Development Support
+### Development Support
 Topic | Discussion Notes
 --- | ---
 How do we get access to development docs? |
