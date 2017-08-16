@@ -1,4 +1,4 @@
-## Provider: HIPS AB (hips.com/se)
+## Provider: HIPS AB (hips.com/se;  https://hips.com/se/docs)
 
 ### Business
 Topic | Discussion Notes
