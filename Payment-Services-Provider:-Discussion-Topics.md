@@ -1,3 +1,5 @@
+Useful Link: https://en.wikipedia.org/wiki/List_of_online_payment_service_providers
+
 ## Provider: HIPS AB (hips.com/se;  https://hips.com/se/docs)
 
 ### Business
