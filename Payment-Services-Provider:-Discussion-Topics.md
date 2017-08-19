@@ -17,7 +17,10 @@ How many customers do you have?
 Please provide customer references that we can talk with |
 How many employees?  
 ^^ How many in development, customer support, other? |
-**Support: **|
+
+### Support
+Topic | Discussion Notes
+--- | ---
 What are the ways that support is provided? (e.g. phone, email, etc.) |
 Is there a charge for support?  (If so, what are the costs and limits.) |
 What is the expected response time for acknowledging a support question/request? |
