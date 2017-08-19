@@ -1,6 +1,7 @@
 ## Useful Background Links:
 - https://en.wikipedia.org/wiki/List_of_online_payment_service_providers
 - https://www.ecommercewiki.org/Online_Payments 
+- https://medium.com/@etiennebr/swish-the-secret-swedish-fintech-payment-company-created-by-nordic-banks-and-used-by-50-of-swedes-cfcf06f59d6f
 
 ---
 
