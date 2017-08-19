@@ -1,4 +1,14 @@
-Useful Link: https://en.wikipedia.org/wiki/List_of_online_payment_service_providers
+## Useful Background Links:
+- https://en.wikipedia.org/wiki/List_of_online_payment_service_providers
+- https://www.ecommercewiki.org/Online_Payments 
+
+---
+
+## Questions that SHF Needs to Answer
+- What are the different payment options to offer in priority order ?  (ex: Swish, ....? )
+- Does SHF already have a Merchant Bank?  (A "merchant bank" handles the exchange/reconciliation of funds between the customer's "issuing bank" (e.g. Swish or a credit card) )
+
+---
 
 ## Provider: HIPS AB (hips.com/se)
 
@@ -19,7 +29,9 @@ Please provide customer references that we can talk with |
 How many employees?  
 ^^ How many in development, customer support, other? |
 
+
 ### Support
+
 Topic | Discussion Notes
 --- | ---
 What are the ways that support is provided? (e.g. phone, email, etc.) |
@@ -33,6 +45,7 @@ What is the expected response time for an answer to a support question/request? 
 ### Product
 Topic | Discussion Notes
 --- | ---
+What are all of the current payment options you offer?  (E.g. Swish, Paypal, other on-line/mobile payment services,  bank transfers (which banks?), Credit cards (which cards?), pre-paid cards,  etc.) |
 Please provide an overview of payment processing. |
 Website refers to "PCI-free" and "PCI-required".  Please explain. |
 What are limitations of "Checkout"? |
@@ -47,6 +60,9 @@ How do we access completed transaction data? |
 Please explain the cost structure. |
 Do you handle recurring payments? |
 What other kind of payment schedules or features do you apply other than a single, one-time payment? |
+How are refunds ("chargebacks") handled? |
+Which currencies are accepted? |
+
 
 
 ### Development Support
