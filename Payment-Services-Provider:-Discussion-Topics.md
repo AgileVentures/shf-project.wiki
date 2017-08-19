@@ -39,6 +39,8 @@ What customer data do you store, and for how long? |
 ^^ How do you manage stored data security? |
 How do we access completed transaction data? |
 Please explain the cost structure. |
+Do you handle recurring payments? |
+What other kind of payment schedules or features do you apply other than a single, one-time payment? |
 
 
 ### Development Support
