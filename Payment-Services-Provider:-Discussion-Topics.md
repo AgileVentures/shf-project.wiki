@@ -13,8 +13,9 @@
 ## Provider: HIPS AB (hips.com/se)
 
 ### Useful Links
--  https://hips.com/se/docs
--  https://static.hips.com/doc/api/index.html?shell#introduction
+- https://hips.com/se/docs
+- https://static.hips.com/doc/api/index.html?shell#introduction
+- Usage pricing: https://hips.com/se/pricing
 
 ### Business
 Topic | Discussion Notes
