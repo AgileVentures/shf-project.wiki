@@ -9,6 +9,7 @@ Useful Link: https://en.wikipedia.org/wiki/List_of_online_payment_service_provid
 ### Business
 Topic | Discussion Notes
 --- | ---
+Why should we choose you? |
 How long have you been in business? |
 Are you currently profitable?  
 ^^ If not, when do you project that will occur? |
@@ -38,6 +39,8 @@ What are limitations of "Checkout"? |
 Why might we want to use _HIPS.js_? |
 Why might we want to use _Payment API_? |
 How do you manage security in processing? |
+What are your fraud prevention measures? |
+Do you have a recent security audit you can share? |
 What customer data do you store, and for how long? |
 ^^ How do you manage stored data security? |
 How do we access completed transaction data? |
