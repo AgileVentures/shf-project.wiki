@@ -14,8 +14,17 @@ Are you currently profitable?
 ^^ If not, when do you project that will occur? |
 How many customers do you have?  
 ^^ How many in "test" and "production" phases? |
+Please provide customer references that we can talk with |
 How many employees?  
 ^^ How many in development, customer support, other? |
+**Support: **|
+What are the ways that support is provided? (e.g. phone, email, etc.) |
+Is there a charge for support?  (If so, what are the costs and limits.) |
+What is the expected response time for acknowledging a support question/request? |
+What is the expected response time for an answer to a support question/request? |
+
+
+
 
 ### Product
 Topic | Discussion Notes
@@ -39,4 +48,4 @@ How do we get access to development docs? |
 ^^ Available in English? |
 What language(s) does your API support? |
 What are your support SLA terms? |
-What kind of development support do you provide? |
+What kind of development support do you provide? (free?  cost?) |
