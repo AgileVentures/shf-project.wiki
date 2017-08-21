@@ -1,7 +1,8 @@
 ### August 21, 2017 (sprint 21) 
 
 1. Scrum
-2. Review current sprint stories
+2. Review prior sprint (21)
+3. Review current sprint (22) stories
 3. Prep for client meeting (August 22)
   - Finished stories - what to demo:
   - Outstanding questions for client:
