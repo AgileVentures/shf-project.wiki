@@ -7,7 +7,6 @@
   - Finished stories - what to demo:
     - [New Member: editing their company -address fields not shown](https://www.pivotaltracker.com/story/show/148622121)
     - [Nav menu: User can edit his/her profile info](https://www.pivotaltracker.com/story/show/148847945)
-(https://www.pivotaltracker.com/story/show/148622121)
   - Outstanding questions for client:
     - Wording for SHF email templates (https://www.pivotaltracker.com/story/show/140637017)
     - Wording for user "landing page" (next steps to applying for membership) (https://www.pivotaltracker.com/story/show/147798837)
