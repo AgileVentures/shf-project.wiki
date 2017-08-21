@@ -18,6 +18,7 @@
         - Reduced fee? 
     - We would like to understand the current payment process(es)
       - Overview would be helpful - not all details needed now
+    - We would like to understand the current membership renewal process
 
 
 ### August 14, 2017 (sprint 21)  
