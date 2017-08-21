@@ -1,3 +1,13 @@
+### August 21, 2017 (sprint 21) 
+
+1. Scrum
+2. Review current sprint stories
+3. Prep for client meeting (August 22)
+  - Finished stories - what to demo:
+  - Outstanding questions for client:
+    - Wording for SHF email templates
+    - Wording for user "landing page" (next steps to applying for membership)
+
 
 ### August 14, 2017 (sprint 21)  
 
