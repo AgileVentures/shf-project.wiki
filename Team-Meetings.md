@@ -14,6 +14,8 @@
       - No additional fee required?
       - Full fee required?
       - Reduced fee? 
+    - We would like to understand the current payment process(es)
+      - Overview would be helpful - not all details needed now
 
 
 ### August 14, 2017 (sprint 21)  
