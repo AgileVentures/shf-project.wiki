@@ -6,8 +6,8 @@
 3. Prep for client meeting (August 22)
   - Finished stories - what to demo:
   - Outstanding questions for client:
-    - Wording for SHF email templates
-    - Wording for user "landing page" (next steps to applying for membership)
+    - Wording for SHF email templates (blocker for: https://www.pivotaltracker.com/story/show/140637017)
+    - Wording for user "landing page" (next steps to applying for membership) (https://www.pivotaltracker.com/story/show/147798837)
 
 
 ### August 14, 2017 (sprint 21)  
