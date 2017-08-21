@@ -10,6 +10,10 @@
   - Outstanding questions for client:
     - Wording for SHF email templates (https://www.pivotaltracker.com/story/show/140637017)
     - Wording for user "landing page" (next steps to applying for membership) (https://www.pivotaltracker.com/story/show/147798837)
+    - How to handle payments for existing member who adds a second membership application?
+      - No additional fee required?
+      - Full fee required?
+      - Reduced fee? 
 
 
 ### August 14, 2017 (sprint 21)  
