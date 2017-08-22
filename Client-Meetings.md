@@ -21,7 +21,9 @@
     - Overview would be helpful - not all details needed now
   - We would like to understand the current membership renewal process
 
-  - **NOTE** Bella asked about [this story](https://www.pivotaltracker.com/n/projects/1904891/stories/150148495) during the meeting. See comment in that story.
+**NOTE** Bella asked about [this story](https://www.pivotaltracker.com/n/projects/1904891/stories/150148495) during the meeting. See comment in that story.
+
+**NOTE** Bella is working on these questions and will get back to us as soon as possible.
 
 ### 4. Review "new" client experiences, issues discovered, etc.
 
