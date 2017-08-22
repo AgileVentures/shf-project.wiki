@@ -8,7 +8,7 @@
 
 ### 2. Review work-in-process and plan for next sprint (21)
 
-### Questions for client
+### 3. Questions for client
   - Wording for SHF email templates (https://www.pivotaltracker.com/story/show/140637017)
   - Wording for user "landing page" (next steps to applying for membership) (https://www.pivotaltracker.com/story/show/147798837)
   - Member with two (or more) membership applications:
