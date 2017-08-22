@@ -19,6 +19,11 @@
       - Reduced fee? 
   - We would like to understand the current payment process(es)
     - Overview would be helpful - not all details needed now
+    - Bella: 
+      - In November, all current members are sent a renewal notification (physical mail).  That contains information regarding how to pay the membership fee.  
+      - Payment is by a direct payment to the SHF bank account, from the member's bank account.  
+      - Currently, SHF is not set up to handle credit card payments.  However, they are willing to consider that as an option for online payments.
+    - We told Bella that we will be talking to a payment services provider soon, and will come back with more information as to how this will work - especially the cost structure.
   - We would like to understand the current membership renewal process
 
 **NOTE** Bella asked about [this story](https://www.pivotaltracker.com/n/projects/1904891/stories/150148495) during the meeting. See comment in that story.
