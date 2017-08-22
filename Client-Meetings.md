@@ -13,6 +13,7 @@
   - Wording for user "landing page" (next steps to applying for membership) (https://www.pivotaltracker.com/story/show/147798837)
   - Member with two (or more) membership applications:
     - Do we ever have this situation?
+      - Bella: not sure ... will consult with board and determine if we need to support this or not.
     - How to handle payments for added membership application?
       - No additional fee required?
       - Full fee required?
@@ -25,6 +26,7 @@
       - Currently, SHF is not set up to handle credit card payments.  However, they are willing to consider that as an option for online payments.
     - We told Bella that we will be talking to a payment services provider soon, and will come back with more information as to how this will work - especially the cost structure.
   - We would like to understand the current membership renewal process
+    - See above.
 
 **NOTE** Bella asked about [this story](https://www.pivotaltracker.com/n/projects/1904891/stories/150148495) during the meeting. See comment in that story.
 
