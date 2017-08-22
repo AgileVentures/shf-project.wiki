@@ -24,7 +24,7 @@
 ### 4. Review "new" client experiences, issues discovered, etc.
 
 ### 5. Confirm date and time for next client meeting
-  - *Monday, September 4, 2017 18:00 UTC (= 20:00 Stockholm/CED)*
+  - *Tuesday, September 5, 2017 18:00 UTC (= 20:00 Stockholm/CED)*
 
 ### August 10, 2017
 
