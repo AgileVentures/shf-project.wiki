@@ -1,4 +1,30 @@
+### August 22, 2017
 
+### 1. Review of prior Sprint (sprint 21)
+
+#### Demos:
+  - [New Member: editing their company -address fields not shown](https://www.pivotaltracker.com/story/show/148622121)
+  - [Nav menu: User can edit his/her profile info](https://www.pivotaltracker.com/story/show/148847945)
+
+### 2. Review work-in-process and plan for next sprint (21)
+
+### Questions for client
+  - Wording for SHF email templates (https://www.pivotaltracker.com/story/show/140637017)
+  - Wording for user "landing page" (next steps to applying for membership) (https://www.pivotaltracker.com/story/show/147798837)
+  - Member with two (or more) membership applications:
+    - Do we ever have this situation?
+    - How to handle payments for added membership application?
+      - No additional fee required?
+      - Full fee required?
+      - Reduced fee? 
+  - We would like to understand the current payment process(es)
+    - Overview would be helpful - not all details needed now
+  - We would like to understand the current membership renewal process
+
+### 4. Review "new" client experiences, issues discovered, etc.
+
+### 5. Confirm date and time for next client meeting
+  - *August 22, 2017 18:00 UTC (= 20:00 Stockholm/CED)*
 
 ### August 10, 2017
 
@@ -20,9 +46,6 @@
    - Focus on emails, some user interaction/user interface work (clean up, make flow smoother)
     
    - Payment Processing will be next big 'chunk' of work. 
-       - Will need to have list of criteria for possible payment providers
-       - What is the timeframe?  When should this be in place?
-       - proposed provider: `hips.com`.  (`https://hips.com/se/developers`)
 
 
 ### 3. Review "new" client experiences, issues discovered, etc.
