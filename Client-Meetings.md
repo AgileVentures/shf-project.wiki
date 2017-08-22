@@ -6,7 +6,7 @@
   - [New Member: editing their company -address fields not shown](https://www.pivotaltracker.com/story/show/148622121)
   - [Nav menu: User can edit his/her profile info](https://www.pivotaltracker.com/story/show/148847945)
 
-### 2. Review work-in-process and plan for next sprint (21)
+### 2. Review work-in-process and plan for next sprint (22)
 
 ### 3. Questions for client
   - Wording for SHF email templates (https://www.pivotaltracker.com/story/show/140637017)
@@ -24,7 +24,7 @@
 ### 4. Review "new" client experiences, issues discovered, etc.
 
 ### 5. Confirm date and time for next client meeting
-  - *August 22, 2017 18:00 UTC (= 20:00 Stockholm/CED)*
+  - *Monday, September 4, 2017 18:00 UTC (= 20:00 Stockholm/CED)*
 
 ### August 10, 2017
 
