@@ -144,7 +144,7 @@ So, what's going on here?  At a high level:
 
 2) When the Admin selects a reason for waiting for information, the selected reason is sent to the server _unless_ it is "Other (enter the reason)", in which case the text-entry field is made visible.
 
-3) When the Admin enters the reason for waiting for information, and exists the text-entry field (thereby triggering an "change" event), the entered text is sent to the server.
+3) When the Admin enters the _custom-waiting-reason_, and exits the text-entry field (thereby triggering an "change" event), the entered text is sent to the server.
 
 4) Sending the _reason-for-waiting_, and _custom-waiting-reason_ is handled by an AJAX call to the server, which puts up an error message if the call fails or times out.
 
