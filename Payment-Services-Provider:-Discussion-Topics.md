@@ -21,25 +21,25 @@
 ### Business
 Topic | Discussion Notes
 --- | ---
-Why should we choose you? |
-How long have you been in business? |
-Are you currently profitable?  
-^^ If not, when do you project that will occur? |
+Why should we choose you? |  Fast moving, all clients treated the same, 24/7/365 support, cause they small company they are able to charge less on fees
+How long have you been in business? | Start up, in a piolet phase, but are reliable and ready to board clients,
+Are you currently profitable? They have capital from the sale of old Sand Port
+^^ If not, when do you project that will occur? |  In 2 weeks they transform out of piolet phase
 How many customers do you have?  
 ^^ How many in "test" and "production" phases? |
 Please provide customer references that we can talk with |
-How many employees?  
-^^ How many in development, customer support, other? |
+How many employees?  9
+^^ How many in development, customer support, other? |  2 Full-Time, Dev & 3 Outsourced Dev, 2 Finance CFO & Controler, Sales 3 guys
 
 
 ### Support
 
 Topic | Discussion Notes
 --- | ---
-What are the ways that support is provided? (e.g. phone, email, etc.) |
-Is there a charge for support?  (If so, what are the costs and limits.) |
-What is the expected response time for acknowledging a support question/request? |
-What is the expected response time for an answer to a support question/request? |
+What are the ways that support is provided? (e.g. phone, email, etc.) | Email, Facebook, Support Channel & Phone is dedicated support time in SV time
+Is there a charge for support?  (If so, what are the costs and limits.) | No Charge
+What is the expected response time for acknowledging a support question/request? | with in 24 hours
+What is the expected response time for an answer to a support question/request? | It depends on the question
 
 
 
