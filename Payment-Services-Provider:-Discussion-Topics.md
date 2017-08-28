@@ -13,23 +13,44 @@
 
 ## Provider: HIPS AB (hips.com/se)
 
+**Meeting with John and Martin @ HIPS Monday, 28 August** with an `appear.in` online video meeting
+ - Patrick B
+ - Susanna L
+ - Lara T (*)
+ - Ashley E (*)
+ - ?
+
+_* took notes_
+
+
+John gave an overview of HIPS (they're a young, small country getting started).  Generally went through the questions below:
+
+
 ### Useful Links
 - https://hips.com/se/docs
 - https://static.hips.com/doc/api/index.html?shell#introduction
 - Usage pricing: https://hips.com/se/pricing
 
+---
+
 ### Business
 Topic | Discussion Notes
 --- | ---
 Why should we choose you? |  Fast moving, all clients treated the same, 24/7/365 support, cause they small company they are able to charge less on fees
-How long have you been in business? | Start up, in a piolet phase, but are reliable and ready to board clients,
+How long have you been in business? | Start up, in a pilot phase, but are reliable and ready to board clients,
 Are you currently profitable? They have capital from the sale of old Sand Port
-^^ If not, when do you project that will occur? |  In 2 weeks they transform out of piolet phase
-How many customers do you have?  a few clients that are paying but helping in the 
+^^ If not, when do you project that will occur? |  In 2 weeks they transform out of pilot phase
+How many customers do you have?  a few clients that are paying but helping in the  pilot phase
 ^^ How many in "test" and "production" phases? |
 Please provide customer references that we can talk with |
 How many employees?  9
 ^^ How many in development, customer support, other? |  2 Full-Time, Dev & 3 Outsourced Dev, 2 Finance CFO & Controler, Sales 3 guys
+
+How can they charge so little?  (much less than others)  
+- because they are small and so have less costs
+- because they want to gain market share
+
+---
 
 
 ### Support
@@ -41,7 +62,15 @@ Is there a charge for support?  (If so, what are the costs and limits.) | No Cha
 What is the expected response time for acknowledging a support question/request? | with in 24 hours
 What is the expected response time for an answer to a support question/request? | It depends on the question or kind of support needed
 
+- email, phone, FB, support website
+- will aim for around the clock 
+- dedicated support = Swedish business hours
+- FREE
+- expected response time within 24 hours (goal = within a few hours when during business hours)
 
+- both the organization (SHF) and the developers are ‘customers’ and can contact support
+
+---
 
 
 ### Product
@@ -66,6 +95,161 @@ How are refunds ("chargebacks") handled? |
 Which currencies are accepted? |
 
 
+payment options
+ - debit/credit card (visa, Amex, etc.  all cards in Sweden)
+ - invoice (pay later) [user applies for credit background to HIPS, but SHF gets funds directly from HIPS]
+    - this is the common bank transfer in Europe (US doesn't have an exact equivalent)
+ - variations = partial pay, etc.
+
+relays
+ - works as a technical platform
+- will need a merchant agreement with payment platform (e.g. PayPal)
+  - handles Swish, PayPal, etc. Trustly
+
+Does SHF have an organizational account?
+  nope.  Susanna says they’re working on getting a Swish account
+  (must be sure to enable SwishHandel = online)
+  - don’t need a merchant account for Swish (e.g. for credit cards); that is included in the Swish contract
+
+
+
+3 options for working with HIPS:
+
+1. API
+  must be PCI certified (“easy” for a non-profit organization)  send a card number, HIPS send OK/NOT OK back
+  - PCI required if we transmit or store.  In this case we’re transmitting it, so PCI certification needed
+
+2. HIPS JS with the form - HIPS handles the card number. No PCI cert. needed
+  - connect it to a form.  when a customer enters a creditcard number, SHF-projects the card number to the HIPS server, HIPS returns a token.  SHF never saves the card number!  (SHF saves the token saved by HIPS.  and will send the token to HIPS when needed
+ - works like an iframe
+
+3. HIPS JS at the checkout [recommended]
+ - totally hosted on HIPS server
+ - works like an iframe
+(martin example with Zerpico glasses)
+ex: at checkout, is redirected to hips server
+
+Q: can we decorate it?
+ - fonts and colors
+ - within an Iframe
+- so as long as we handle CSS?  
+(not really clear from them.  they kept repeating the iframe thing.  
+I wonder if they have )
+
+
+1. End user logs in to HIPS. (ex: like logging in to Paypal.  end user needs to get a 2-factor etc.)
+    1. verified by the person-number and their postal code
+    2. if they chose not to enter it, then the invoice option is not available
+        1. Invoice: will need to enter their BankID (like a 2 factor authorization)
+
+Suss Q: works for an organization?
+
+Q: SHF does bank transfer.  can this be done?: handled via “invoice"
+  - (is more like ACH transfers; or a little bit like setting up approval for your utility company to take funds (or even put funds) directly into an account
+
+
+Q: recurring payments?
+ - do an API request to HIPS 
+
+first transaction:
+   use unqiue ID for the customer, send info to HIPS so that we can query HIPS later about the status.
+   - cannot do with PayPal and Swish (because PayPal and Swish require extra steps from the end user)
+ 
+
+PayPal: 
+  SHF -> HIPS -> PayPal -> SHF (url sent)
+
+
+
+Q: why are the 2 JS methods recommended over API?
+ “least work for SHF, more control for HIPS”
+HIPS can do more verfication of the user.  HIPS has more control of info (ex: fraud protection )  
+- HIPS has more control over the customer experience (they have more/better experience with it)
+
+
+Q: 
+
+HIPS is  PCI level 1 certified
+  - annual on-site audit, quarterly test (as required by Visa, M/Card)
+
+data stored 10 years (required by regulations)
+
+We’d like to see the attestation (certificate) of PCI compliancce
+
+
+Cost structure:
+ - no monthly or fixed fees
+
+1.8% + 1.8 K
+  for every successful transaction
+
+
+credit, debit, invoice
+  - all included 
+
+
+paypal & swish:  currently free
+  (but PayPal and Swish also have 
+
+
+What
+Euro, US dollar, swedish KR
+
+invoices (only KR right now)
+
+Norway, Denmark, UK, soon
+
+credit card authorization (all currencies)
+
+
+
+refund 
+  free (no charge for this transaction)
+
+SHF project system would work with their interaction API (this is not the same as the API level above)
+ - so SHF would essentially do an invoice (payment refund) back to a member
+
+demo:
+ log into HIPS
+ can see all transactions
+    - can click on a customer and view a specific order and view the payment(s) made
+ - can click on “refund payment” (in full or in part, etc.)
+
+ - can add a note, print out things, etc.
+
+
+Development Support
+
+Q: is there a sandbox for development?  
+yes - can set the account (domain) to LIVE or Test mode
+
+when domain is registered in HIPS
+will get API keys
+
+development docs?
+ - susanna has the API docs (link)
+
+ex:  there is 1 API call that requires PCI certification (because it sends the CCard number (Payment API: POST)
+
+
+HIPS JS 
+
+= the “tokenization feature” of HIPS (so that we can use the token instead of the ccard number)
+
+checkout
+  payment API can use either the token or the actual ccard (this requies
+
+Checkout: 
+Order API
+1. create an Order.  -> HIPS  -> we get a token back (like an ‘order number’)
+
+
+refund:
+  - refund can be done either via logging in to the HIPS admin system and going thru the HIPS UI, but
+
+
+---
+
 
 ### Development Support
 Topic | Discussion Notes
@@ -75,3 +259,4 @@ How do we get access to development docs? |
 What language(s) does your API support? |
 What are your support SLA terms? |
 What kind of development support do you provide? (free?  cost?) |
+
