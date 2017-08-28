@@ -21,7 +21,7 @@
 ### Business
 Topic | Discussion Notes
 --- | ---
-Why should we choose you? | their answer ......
+Why should we choose you? |
 How long have you been in business? |
 Are you currently profitable?  
 ^^ If not, when do you project that will occur? |
