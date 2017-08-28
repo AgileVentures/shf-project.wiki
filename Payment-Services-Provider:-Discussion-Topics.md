@@ -260,3 +260,33 @@ What language(s) does your API support? |
 What are your support SLA terms? |
 What kind of development support do you provide? (free?  cost?) |
 
+
+
+
+they work in Ruby, but most clients using PHP. 
+  - working with WooCommerce, Magneto, etc. 
+
+
+Q:  Patrick: how does it work if we’re stuck?
+ - normal support ways (phone, website: (support.hips.com.  have a support ticket tracking etc.)).  could do a slack channel, etc.
+
+- can use the #hips-support Slack channel
+
+
+John & Martin:
+will send us a doc showing how a transaction would work in Ruby 
+
+
+Membership Fees = “high risk transaction”
+  - because they have high levels of ‘chargebacks’ 
+ -  thus typically have a 14 day delay after the payout cycle ends (payment cycles end on Monday)
+     - 
+
+
+Membership fee 2 parts
+ - branding fee (deductible)
+ - membership fee (not deductible)
+
+ex:  a company will pay the branding fee, but wants each member to pay his/her own membership fee
+
+= HIPS each trx is tied to whomever is PAYING (so if an organization owner pays, HIPS tracks that, and SHF would need to organize, present the info as we want)
