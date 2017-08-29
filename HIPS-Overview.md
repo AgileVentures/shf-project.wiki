@@ -5,7 +5,7 @@
 
 ### Note about comments below:
 
-The term "Client" refers to SHF.  The term "Customer" refers to anyone interacting with the SHF website to pay SHF - typically, this means a member, who is paying a membership fee and/or "branding" fee.  (in the future, a customer might be a SHF-associated _company_, which might be paying fees on behalf of itself and/or its associated members or employees).
+The term "Client" refers to SHF.  The term "Customer" refers to anyone interacting with the SHF website to pay SHF - typically, this means a member, who is paying a membership fee and/or "branding" fee.
 
 ---
 
@@ -113,6 +113,8 @@ Notes re customer interaction with HIPS:
   - HIPS does credit check in real-time
   - 2-factor authorization is used (code sent to mobile)
 2. If customer declines the account, then the invoice-payment option is not offered (assuming it had been enabled for the client account).
+3. Each transaction is associated with both the client as well as the customer.
+  - From our POV, the customer will most likely be limited to an SHF member _initially_.  In the future, a customer might be a SHF-associated _company_, which might be paying fees on behalf of itself and/or its associated members or employees.
 
 Other notes:
 
@@ -122,52 +124,8 @@ Other notes:
 
 1. There is a "sandbox" for development - simply set the account to "test" mode, then switch to "LIVE" later.
 2. When our domain is registered in HIPS will get API keys
-3. Development docs: 
-
-development docs?
- - susanna has the API docs (link)
-
-ex:  there is 1 API call that requires PCI certification (because it sends the CCard number (Payment API: POST)
-
-
-HIPS JS 
-
-= the “tokenization feature” of HIPS (so that we can use the token instead of the ccard number)
-
-checkout
-  payment API can use either the token or the actual ccard (this requies
-
-Checkout: 
-Order API
-1. create an Order.  -> HIPS  -> we get a token back (like an ‘order number’)
-
-
----
-
-
-### Development Support
-Topic | Discussion Notes
---- | ---
-How do we get access to development docs? |
-^^ Available in English? |
-What language(s) does your API support? |
-What are your support SLA terms? |
-What kind of development support do you provide? (free?  cost?) |
-
-
-
-
-they work in Ruby, but most clients using PHP. 
-  - working with WooCommerce, Magneto, etc. 
-
-
-Q:  Patrick: how does it work if we’re stuck?
- - normal support ways (phone, website: (support.hips.com.  have a support ticket tracking etc.)).  could do a slack channel, etc.
-
-- can use the #hips-support Slack channel
-
-
-John & Martin:
-will send us a doc showing how a transaction would work in Ruby 
-
-= HIPS each trx is tied to whomever is PAYING (so if an organization owner pays, HIPS tracks that, and SHF would need to organize, present the info as we want)
+3. Development docs: https://static.hips.com/doc/api/index.html?shell#introduction
+4. API supports Ruby (HIPS is very experienced in Ruby and RoR)
+  - They work in Ruby, but most current clients are using PHP. 
+  - Currently working with WooCommerce, Magneto, etc.
+5. Follow-up action item: John & Martin will send us a doc showing how a transaction would work in Ruby (using the "Checkout API".
