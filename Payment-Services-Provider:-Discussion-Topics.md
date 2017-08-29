@@ -96,10 +96,17 @@ Which currencies are accepted? |
 
 
 payment options
- - debit/credit card (visa, Amex, etc.  all cards in Sweden)
- - invoice (pay later) [user applies for credit background to HIPS, but SHF gets funds directly from HIPS]
+  - debit/credit card (Visa, MasterCard, Amex, etc.  all cards in Sweden)
+  - invoice (pay later) 
+    - Customer supplies information necessary to identify themselves
+    - HIPS performs credit check in real-time
+    - Transaction goes through, revenue if created to client (SHF gets funds directly from HIPS)
+    - HIPS gets paid by customer (invoice is dent to customer, who has 14 days to pay)
+  - Swish - the client has to enable Swish payments for their account
+    - NOTE: "Swish Hamdel" (online) to be enabled
+  - Paypal - the client has to enable PayPal payments for their account
     - this is the common bank transfer in Europe (US doesn't have an exact equivalent)
- - variations = partial pay, etc.
+  - variations/options supported = partial pay, etc.
 
 relays
  - works as a technical platform
