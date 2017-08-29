@@ -23,6 +23,7 @@ HIPS strategy is to provide equal or better processing capabilities at a lower c
 
 ## Payment Processing Options
 
+### Client Options
 1. Debit and Credit Cards
     - All cards used in Sweden (Visa, MC, Amex, etc.)
     - Do not need a Merchant account
@@ -38,7 +39,18 @@ HIPS strategy is to provide equal or better processing capabilities at a lower c
 4. Paypal - the client has to enable PayPal payments for their account
     - Do not need a Merchant account
 
-## Cost Structure
+### Customer Options
+1. Credit and Debit Cards
+    - Payment Authorization: all currencies supported
+    - Payment Settlement: Krona, Euro, USD (Norway, Denmark, UK coming soon)
+2. Invoice: Krona _only_
+
+## Cost Structure and Payment Management
+
+1. No fixed, recurring or initiation fees
+2. Credit cards, debit cards, invoice payments: **1.8% plus 1.8 krona / transaction**
+3. Swish: Has own cost structure
+4. Paypal: has own cost structure
 
 ## PCI and Security
 
