@@ -31,15 +31,19 @@ HIPS strategy is to provide equal or better processing capabilities at a lower c
 1. Debit and Credit Cards
     - All cards used in Sweden (Visa, MC, Amex, etc.)
     - Do not need a Merchant account
+
 2. Invoice (pay later) 
     - Customer supplies information necessary to identify themselves
     - HIPS performs credit check in real-time
     - Transaction goes through, revenue is credited to client (SHF gets funds directly from HIPS)
     - HIPS gets paid by customer (invoice is dent to customer, who has 14 days to pay)
+> NOTE: Membership Fees are deemed to be “high risk transactions” (because they can have high levels of ‘chargebacks’).  Thus, payment to the client occurs 14 days after the end of the current payment cycle (payment cycle ends on Monday)
+
 3. Swish - the client has to enable Swish payments for their account
     - "Swish Hamdel" (online) to be enabled
     - SHF does _not_ need a merchant account to use Swish (that is covered by HIPS<>Swish contract)
 > NOTE: SHF does not have a Swish account at this time.  Susanna says they’re working on getting one.
+
 4. Paypal - the client has to enable PayPal payments for their account
     - Do not need a Merchant account
 
@@ -55,12 +59,13 @@ HIPS strategy is to provide equal or better processing capabilities at a lower c
 2. Credit cards, debit cards, invoice payments: **1.8% plus 1.8 krona / transaction**
 3. Swish: Has own cost structure
 4. Paypal: has own cost structure
+5. Refund processing incurs no additional fees beyond the initial transaction. (They have an API that can be used for automating this, and they also enable the client to do this themselves via the HIPS account dashboard).
 
 > NOTE: My notes say that PayPal and Swish have fees "on top of" the card fees noted above.   Ashley's notes say that these services are "free" from HIPS point of view - need to resolve.
 
 ## PCI, Security and Data Management
 
-HIPS is PCI compliant.  Among other things, this means that they are certified as compliant with many security requirements, they are tested every 3 months by with white-hat hacking, etc.
+HIPS is level 1 PCI compliant.  Among other things, this means that they are certified as compliant with many security requirements, they are audited every year, tested every 3 months by with white-hat hacking, etc.
 
 They maintain all customer data for at least 10 years.
 
@@ -73,85 +78,16 @@ We (SHF team) decided that we don't need details about all of this, given that t
   - There is no charge for support.
   - Response time for acknowledging a support request: Within 24 hours
   - Response time for resolving a support request: Depends on type of request
+  - Both the organization (SHF) and the development team are ‘customers’ and can contact support
 
 ## Integration Options
 
 ## Development Support
 
 
-### Support
-
-Topic | Discussion Notes
---- | ---
-What are the ways that support is provided? (e.g. phone, email, etc.) | Email, Facebook, Support Channel (support.hips.com) & Phone is dedicated support time in SV time.  John will also create a Slack channel (_hips-support_) and invite us to join that.
-Is there a charge for support?  (If so, what are the costs and limits.) | No Charge
-What is the expected response time for acknowledging a support question/request? | within 24 hours
-What is the expected response time for an answer to a support question/request? | It depends on the question or kind of support needed
-
-- email, phone, FB, support website
-- will aim for around the clock 
-- dedicated support = Swedish business hours
-- FREE
-- expected response time within 24 hours (goal = within a few hours when during business hours)
-
-- both the organization (SHF) and the developers are ‘customers’ and can contact support
-
----
-
-
-### Product
-Topic | Discussion Notes
---- | ---
-What are all of the current payment options you offer?  (E.g. Swish, Paypal, other on-line/mobile payment Debit services,  bank transfers (which banks?), Credit cards (which cards?), pre-paid cards,  etc.) | Every Card that is available in Sweden eg. Visa, MasterCard.   Also offers an Invoice option - here, the customer provides information to identify himself (e.g., SSN), then HIPS does a credit check in realtime.  If OK, the transaction goes through and the client (SHF) will be paid, while HIPS subsequently gets paid by the customer. Use relays for now, PayPal, Swish Hamdel must be activated, no need for a merchant account 
+ 
 Please provide an overview of payment processing. | Option 1: API has to be PCI certified, fewer than 1mil transactions. Options 2: Hips JS connects to a form, sends the card No. directly to Hips server, replaces card No. with a token not seen on the front of the site. Option 3: Hips JS Recommended creating a checkout easy to integrate, if you add payment methods later it will automatically be there, this does not need PCI compliance,
 The website refers to "PCI-free" and "PCI-required".  Please explain. | PCI-required means transmit or store the Card Number, need to be certified.
-What are limitations of "Checkout"? |
-Why might we want to use _HIPS.js_? |
-Why might we want to use _Payment API_? | Recommended using Option 3 as above
-How do you manage security in processing? |
-What are your fraud prevention measures? |
-Do you have a recent security audit you can share? |
-What customer data do you store, and for how long? |
-^^ How do you manage stored data security? |
-How do we access completed transaction data? |
-Please explain the cost structure. |
-Do you handle recurring payments? |
-What other kinds of payment schedules or features do you apply other than a single, one-time payment? |
-How are refunds ("chargebacks") handled? |
-Which currencies are accepted? |
-
-
-## Payment Options
-  - debit/credit card (Visa, MasterCard, Amex, etc.  all cards in Sweden)
-    1. Do not need a Merchant account
-  - invoice (pay later) 
-    - Customer supplies information necessary to identify themselves
-    - HIPS performs credit check in real-time
-    - Transaction goes through, revenue if created to client (SHF gets funds directly from HIPS)
-    - HIPS gets paid by customer (invoice is dent to customer, who has 14 days to pay)
-  - Swish - the client has to enable Swish payments for their account
-    1. "Swish Hamdel" (online) to be enabled
-    2. SHF does _not_ need a merchant account to use Swish (that is covered by HIPS<>Swish contract)
-> NOTE: SHF does not have a Swish account at this time.  Susanna says they’re working on getting one.
-  - Paypal - the client has to enable PayPal payments for their account
-    1. Do not need a Merchant account
-
-
-- this is the common bank transfer in Europe (US doesn't have an exact equivalent)
-- variations/options supported = partial pay, etc.
-
-> NOTE: SHF does not have a Swish account at this time.  Susanna says they’re working on getting one.
-
-relays
- - works as a technical platform
-- will need a merchant agreement with payment platform (e.g. PayPal)
-  - handles Swish, PayPal, etc. Trustly
-
-Does SHF have an organizational account?
-  nope.  Susanna says they’re working on getting a Swish account
-  (must be sure to enable SwishHandel = online)
-  - don’t need a merchant account for Swish (e.g. for credit cards); that is included in the Swish contract
-
 
 
 3 options for working with HIPS:
@@ -208,44 +144,6 @@ HIPS can do more verfication of the user.  HIPS has more control of info (ex: fr
 - HIPS has more control over the customer experience (they have more/better experience with it)
 
 
-Q: 
-
-HIPS is  PCI level 1 certified
-  - annual on-site audit, quarterly test (as required by Visa, M/Card)
-
-data stored 10 years (required by regulations)
-
-We’d like to see the attestation (certificate) of PCI compliancce
-
-
-Cost structure:
- - no monthly or fixed fees
-
-1.8% + 1.8 K
-  for every successful transaction
-
-
-credit, debit, invoice
-  - all included 
-
-
-paypal & swish:  currently free
-  (but PayPal and Swish also have 
-
-
-What
-Euro, US dollar, swedish KR
-
-invoices (only KR right now)
-
-Norway, Denmark, UK, soon
-
-credit card authorization (all currencies)
-
-
-
-refund 
-  free (no charge for this transaction)
 
 SHF project system would work with their interaction API (this is not the same as the API level above)
  - so SHF would essentially do an invoice (payment refund) back to a member
@@ -283,10 +181,6 @@ checkout
 Checkout: 
 Order API
 1. create an Order.  -> HIPS  -> we get a token back (like an ‘order number’)
-
-
-refund:
-  - refund can be done either via logging in to the HIPS admin system and going thru the HIPS UI, but
 
 
 ---
