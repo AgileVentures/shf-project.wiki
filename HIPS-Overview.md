@@ -36,7 +36,7 @@ HIPS strategy is to provide equal or better processing capabilities at a lower c
     - Customer supplies information necessary to identify themselves
     - HIPS performs credit check in real-time
     - Transaction goes through, revenue is credited to client (SHF gets funds directly from HIPS)
-    - HIPS gets paid by customer (invoice is dent to customer, who has 14 days to pay)
+    - HIPS gets paid by customer (invoice is sent to customer, who has 14 days to pay)
 > NOTE: Membership Fees are deemed to be “high risk transactions” (because they can have high levels of ‘chargebacks’).  Thus, payment to the client occurs 14 days after the end of the current payment cycle (payment cycle ends on Monday)
 
 3. Swish - the client has to enable Swish payments for their account
