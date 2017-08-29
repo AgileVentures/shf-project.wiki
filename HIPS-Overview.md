@@ -103,7 +103,8 @@ We (SHF team) decided that we don't need details about all of this, given that t
   - PayPal requires that the customer go to a PayPal page to complete the payment transaction.  PayPal sends the customer back to the SHF form, which in turn then returns the customer back to the SHF page.
   - **HIPS recommends this option**
     - HIPS has more control over the transaction, and thus can do a better job at fraud detection.
-    - It is much less work to integrate into a 3rd party site
+    - HIPS has more control and thus can provide a better customer experience throughout the process (they're the experts here, not us).
+    - It is much less work to integrate into a 3rd party site.
 
 Notes re customer interaction with HIPS:
 
@@ -113,88 +114,15 @@ Notes re customer interaction with HIPS:
   - 2-factor authorization is used (code sent to mobile)
 2. If customer declines the account, then the invoice-payment option is not offered (assuming it had been enabled for the client account).
 
+Other notes:
+
+1. HIPS can manage recurring payments for certain payment types (not for PayPal and Swish because these require extra steps from the end user)
+
 ## Development Support
 
-
- 
-Please provide an overview of payment processing. | Option 1: API has to be PCI certified, fewer than 1mil transactions. Options 2: Hips JS connects to a form, sends the card No. directly to Hips server, replaces card No. with a token not seen on the front of the site. Option 3: Hips JS Recommended creating a checkout easy to integrate, if you add payment methods later it will automatically be there, this does not need PCI compliance,
-The website refers to "PCI-free" and "PCI-required".  Please explain. | PCI-required means transmit or store the Card Number, need to be certified.
-
-
-3 options for working with HIPS:
-
-1. API
-  must be PCI certified (“easy” for a non-profit organization)  send a card number, HIPS send OK/NOT OK back
-  - PCI required if we transmit or store.  In this case we’re transmitting it, so PCI certification needed
-
-2. HIPS JS with the form - HIPS handles the card number. No PCI cert. needed
-  - connect it to a form.  when a customer enters a creditcard number, SHF-projects the card number to the HIPS server, HIPS returns a token.  SHF never saves the card number!  (SHF saves the token saved by HIPS.  and will send the token to HIPS when needed
- - works like an iframe
-
-3. HIPS JS at the checkout [recommended]
- - totally hosted on HIPS server
- - works like an iframe
-(martin example with Zerpico glasses)
-ex: at checkout, is redirected to hips server
-
-Q: can we decorate it?
- - fonts and colors
- - within an Iframe
-- so as long as we handle CSS?  
-(not really clear from them.  they kept repeating the iframe thing.  
-I wonder if they have )
-
-
-1. End user logs in to HIPS. (ex: like logging in to Paypal.  end user needs to get a 2-factor etc.)
-    1. verified by the person-number and their postal code
-    2. if they chose not to enter it, then the invoice option is not available
-        1. Invoice: will need to enter their BankID (like a 2 factor authorization)
-
-Suss Q: works for an organization?
-
-Q: SHF does bank transfer.  can this be done?: handled via “invoice"
-  - (is more like ACH transfers; or a little bit like setting up approval for your utility company to take funds (or even put funds) directly into an account
-
-
-Q: recurring payments?
- - do an API request to HIPS 
-
-first transaction:
-   use unqiue ID for the customer, send info to HIPS so that we can query HIPS later about the status.
-   - cannot do with PayPal and Swish (because PayPal and Swish require extra steps from the end user)
- 
-
-PayPal: 
-  SHF -> HIPS -> PayPal -> SHF (url sent)
-
-
-
-Q: why are the 2 JS methods recommended over API?
- “least work for SHF, more control for HIPS”
-HIPS can do more verfication of the user.  HIPS has more control of info (ex: fraud protection )  
-- HIPS has more control over the customer experience (they have more/better experience with it)
-
-
-
-SHF project system would work with their interaction API (this is not the same as the API level above)
- - so SHF would essentially do an invoice (payment refund) back to a member
-
-demo:
- log into HIPS
- can see all transactions
-    - can click on a customer and view a specific order and view the payment(s) made
- - can click on “refund payment” (in full or in part, etc.)
-
- - can add a note, print out things, etc.
-
-
-Development Support
-
-Q: is there a sandbox for development?  
-yes - can set the account (domain) to LIVE or Test mode
-
-when domain is registered in HIPS
-will get API keys
+1. There is a "sandbox" for development - simply set the account to "test" mode, then switch to "LIVE" later.
+2. When our domain is registered in HIPS will get API keys
+3. Development docs: 
 
 development docs?
  - susanna has the API docs (link)
