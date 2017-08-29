@@ -22,6 +22,9 @@ We meet with the **client** every other week. (That's as often as her schedule c
   - **[Team Meetings](https://github.com/AgileVentures/shf-project/wiki/Team-Meetings)**
   - **[Client Meetings](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)**
 
+### Partners
+
+- [HIPS - Payment Processing Services](https://github.com/AgileVentures/shf-project/wiki/HIPS-Overview)
 ### SHF Business: Goals, Rules, Decisions, Features
 
 - [[Major SHF Areas]] of Functionality 
