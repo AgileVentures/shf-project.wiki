@@ -57,7 +57,7 @@ How can they charge so little?  (much less than others)
 
 Topic | Discussion Notes
 --- | ---
-What are the ways that support is provided? (e.g. phone, email, etc.) | Email, Facebook, Support Channel (support.hips.com) & Phone is dedicated support time in SV time
+What are the ways that support is provided? (e.g. phone, email, etc.) | Email, Facebook, Support Channel (support.hips.com) & Phone is dedicated support time in SV time.  John will also create a Slack channel (_hips-support_) and invite us to join that.
 Is there a charge for support?  (If so, what are the costs and limits.) | No Charge
 What is the expected response time for acknowledging a support question/request? | within 24 hours
 What is the expected response time for an answer to a support question/request? | It depends on the question or kind of support needed
@@ -76,7 +76,11 @@ What is the expected response time for an answer to a support question/request? 
 ### Product
 Topic | Discussion Notes
 --- | ---
-What are all of the current payment options you offer?  (E.g. Swish, Paypal, other on-line/mobile payment Debit services,  bank transfers (which banks?), Credit cards (which cards?), pre-paid cards,  etc.) | Every Card that is available in Sweden eg. Visa, Invoice pay later - credit check on customers pay the customer immediately. Use relays for now, PayPal, Swish Hamdel must be activated, no need for a merchant account 
+What are all of the current payment options you offer?  (E.g. Swish, Paypal, other on-line/mobile payment Debit services,  bank transfers (which banks?), Credit cards (which cards?), pre-paid cards,  etc.) | Every Card that is available in Sweden eg. Visa, MasterCard.  
+
+Also offers an Invoice option - here, the customer provides information to identify himself (e.g., SSN), then HIPS does a credit check in realtime. 
+
+, Invoice (pay later) - credit check on customers pay the customer immediately. Use relays for now, PayPal, Swish Hamdel must be activated, no need for a merchant account 
 Please provide an overview of payment processing. | Option 1: API has to be PCI certified, fewer than 1mil transactions. Options 2: Hips JS connects to a form, sends the card No. directly to Hips server, replaces card No. with a token not seen on the front of the site. Option 3: Hips JS Recommended creating a checkout easy to integrate, if you add payment methods later it will automatically be there, this does not need PCI compliance,
 The website refers to "PCI-free" and "PCI-required".  Please explain. | PCI-required means transmit or store the Card Number, need to be certified.
 What are limitations of "Checkout"? |
