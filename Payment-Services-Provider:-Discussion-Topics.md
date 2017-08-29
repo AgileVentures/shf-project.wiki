@@ -279,8 +279,8 @@ will send us a doc showing how a transaction would work in Ruby
 
 Membership Fees = “high risk transaction”
   - because they have high levels of ‘chargebacks’ 
- -  thus typically have a 14 day delay after the payout cycle ends (payment cycles end on Monday)
-     - 
+  -  thus typically have a **14 day delay** after the payout cycle ends (payment cycles end on Monday)
+    
 
 
 Membership fee 2 parts
