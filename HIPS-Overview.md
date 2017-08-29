@@ -72,13 +72,12 @@ They maintain all customer data for at least 10 years.
 We (SHF team) decided that we don't need details about all of this, given that the PCI criteria would certainly encompass all of our concerns.  We did ask to see their attestation of compliance from the PCI organization.
 
 ## Customer Support
-
-    - Support is provided through multiple channels, including Email, Facebook, Support Portal (support.hips.com) & Phone.  (John will also create a Slack channel for support (_hips-support_)
-    - Support is generally provided during SV business hours.  However, best efforts will apply off-hours.
-    - There is no charge for support.
-    - Response time for acknowledging a support request: Within 24 hours
-    - Response time for resolving a support request: Depends on type of request
-    - Both the organization (SHF) and the development team are ‘customers’ and can contact support
+  1. Support is provided through multiple channels, including Email, Facebook, Support Portal (support.hips.com) & Phone.  (John will also create a Slack channel for support (_hips-support_)
+  2. Support is generally provided during SV business hours.  However, best efforts will apply off-hours.
+  3. There is no charge for support.
+  4. Response time for acknowledging a support request: Within 24 hours
+  5. Response time for resolving a support request: Depends on type of request
+  5. Both the organization (SHF) and the development team are ‘customers’ and can contact support
 
 ## Integration Options
 
