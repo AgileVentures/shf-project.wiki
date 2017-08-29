@@ -24,7 +24,7 @@ HIPS strategy is to provide equal or better processing capabilities at a lower c
 ## Payment Processing Options
 
 1. Debit and Credit Cards
-  - All cards used in Sweden (Visa, MC, Amex, etc.)
+    - All cards used in Sweden (Visa, MC, Amex, etc.)
     1. Do not need a Merchant account
 2. Invoice (pay later) 
     - Customer supplies information necessary to identify themselves
