@@ -52,6 +52,8 @@ HIPS strategy is to provide equal or better processing capabilities at a lower c
 3. Swish: Has own cost structure
 4. Paypal: has own cost structure
 
+> NOTE: My notes say that PayPal and Swish have fees "on top of" the card fees noted above.   Ashley's notes say that these services are "free" from HIPS point of view - need to resolve.
+
 ## PCI and Security
 
 ## Customer Support
