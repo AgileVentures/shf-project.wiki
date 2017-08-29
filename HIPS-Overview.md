@@ -17,6 +17,20 @@ John had previously started and sold another payments-processing company.  He st
 The company which bought John's prior company is an investor in HIPS.  John states that they are well capitalized and can self-fund "as long as we need to".
 
 ### Current Business Profile
+HIPS service has been in use, in pilot phase, since May. All customers are currently in pilot phase.  One or more customers transition to "production" phase in September.
+
+HIPS strategy is to provide equal or better processing capabilities at a lower cost.  They may raise prices when they've achieved adequate market share (John references "a couple of years" for that to occur).
+
+## Payment Processing Options
+
+## PCI and Security
+
+## Cost Structure
+
+## Customer Support
+
+## Development Support
+
 
 
 Topic | Discussion Notes
