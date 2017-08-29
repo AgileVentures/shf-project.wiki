@@ -23,6 +23,21 @@ HIPS strategy is to provide equal or better processing capabilities at a lower c
 
 ## Payment Processing Options
 
+1. Debit and Credit Cards
+  - All cards used in Sweden (Visa, MC, Amex, etc.)
+    1. Do not need a Merchant account
+  - Invoice (pay later) 
+    - Customer supplies information necessary to identify themselves
+    - HIPS performs credit check in real-time
+    - Transaction goes through, revenue is credited to client (SHF gets funds directly from HIPS)
+    - HIPS gets paid by customer (invoice is dent to customer, who has 14 days to pay)
+  - Swish - the client has to enable Swish payments for their account
+    1. "Swish Hamdel" (online) to be enabled
+    2. SHF does _not_ need a merchant account to use Swish (that is covered by HIPS<>Swish contract)
+> NOTE: SHF does not have a Swish account at this time.  Susanna says they’re working on getting one.
+  - Paypal - the client has to enable PayPal payments for their account
+    1. Do not need a Merchant account
+
 ## PCI and Security
 
 ## Cost Structure
