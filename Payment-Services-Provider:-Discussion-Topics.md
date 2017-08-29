@@ -13,7 +13,7 @@
 
 ## Provider: HIPS AB (hips.com/se)
 
-**Meeting with John and Martin @ HIPS Monday, 28 August** with an `appear.in` online video meeting
+**Meeting with John (CEO, Founder) and Martin (Dev. Manager) @ HIPS Monday, 28 August** with an `appear.in` online video meeting
  - Patrick B
  - Susanna L
  - Lara T (*)
