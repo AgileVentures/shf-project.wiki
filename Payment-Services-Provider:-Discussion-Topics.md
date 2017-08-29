@@ -109,8 +109,7 @@ Which currencies are accepted? |
     - this is the common bank transfer in Europe (US doesn't have an exact equivalent)
   - variations/options supported = partial pay, etc.
 
-  - **Aside**: Does SHF have a Swish account?
-> Not at this time.  Susanna says they’re working on getting a Swish account
+> NOTE: SHF does not have a Swish account at this time.  Susanna says they’re working on getting one.
 
 relays
  - works as a technical platform
