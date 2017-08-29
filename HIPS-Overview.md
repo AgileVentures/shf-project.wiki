@@ -9,7 +9,7 @@
 ### Organization
   - John - CEO, Founder
   - Martin - Development Manager
-  - Employees (2 Full-Time Developers, 3 Outsourced Developers, 2 Finance (CFO & Controller), Sales & Support currently 1 but going to 3 in September
+  - Employees - 2 Full-Time Developers, 3 Outsourced Developers, 2 Finance (CFO & Controller), Sales & Support currently 1 but going to 3 in September
 
 Topic | Discussion Notes
 --- | ---
