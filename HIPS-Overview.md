@@ -126,6 +126,6 @@ Other notes:
 2. When our domain is registered in HIPS will get API keys
 3. Development docs: https://static.hips.com/doc/api/index.html?shell#introduction
 4. API supports Ruby (HIPS is very experienced in Ruby and RoR)
-  - They work in Ruby, but most current clients are using PHP. 
-  - Currently working with WooCommerce, Magneto, etc.
+    - They work in Ruby, but most current clients are using PHP. 
+    - Currently working with WooCommerce, Magneto, etc.
 5. Follow-up action item: John & Martin will send us a doc showing how a transaction would work in Ruby (using the "Checkout API".
