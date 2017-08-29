@@ -13,7 +13,7 @@
 
 ## Provider: HIPS AB (hips.com/se)
 
-**Meeting with John (CEO, Founder) and Martin (Dev. Manager) @ HIPS Monday, 28 August** with an `appear.in` online video meeting
+**Meeting with John and Martin @ HIPS Monday, 28 August** with an `appear.in` online video meeting
  - Patrick B
  - Susanna L
  - Lara T (*)
@@ -37,14 +37,14 @@ John gave an overview of HIPS (they're a young, small company getting started). 
 Topic | Discussion Notes
 --- | ---
 Why should we choose you? |  Fast moving, all clients treated the same, 24/7/365 support, cause they small company they are able to charge less on fees
-How long have you been in business? | Start up, in a pilot phase, but are reliable and ready to on-board production clients.  They'ed had "pilot" clients since May, and will have "production" clients beginning in September.
+How long have you been in business? | Start up, in a pilot phase, but are reliable and ready to board clients,
 Are you currently profitable? They have capital from the sale of old Sand Port
 ^^ If not, when do you project that will occur? |  In 2 weeks they transform out of pilot phase
 How many customers do you have?  a few clients that are paying but helping in the  pilot phase
 ^^ How many in "test" and "production" phases? |
 Please provide customer references that we can talk with |
 How many employees?  9
-^^ How many in development, customer support, other? |  2 Full-Time Developers, 3 Outsourced Developers, 2 Finance (CFO & Controller), Sales & Support - currently 1 person with 2 to be added in September
+^^ How many in development, customer support, other? |  2 Full-Time, Dev & 3 Outsourced Dev, 2 Finance CFO & Controler, Sales 3 guys
 
 How can they charge so little?  (much less than others)  
 - because they are small and so have less costs
@@ -57,9 +57,9 @@ How can they charge so little?  (much less than others)
 
 Topic | Discussion Notes
 --- | ---
-What are the ways that support is provided? (e.g. phone, email, etc.) | Email, Facebook, Support Channel (support.hips.com) & Phone is dedicated support time in SV time.  John will also create a Slack channel (_hips-support_) and invite us to join that.
+What are the ways that support is provided? (e.g. phone, email, etc.) | Email, Facebook, Support Channel & Phone is dedicated support time in SV time
 Is there a charge for support?  (If so, what are the costs and limits.) | No Charge
-What is the expected response time for acknowledging a support question/request? | within 24 hours
+What is the expected response time for acknowledging a support question/request? | with in 24 hours
 What is the expected response time for an answer to a support question/request? | It depends on the question or kind of support needed
 
 - email, phone, FB, support website
@@ -76,7 +76,7 @@ What is the expected response time for an answer to a support question/request? 
 ### Product
 Topic | Discussion Notes
 --- | ---
-What are all of the current payment options you offer?  (E.g. Swish, Paypal, other on-line/mobile payment Debit services,  bank transfers (which banks?), Credit cards (which cards?), pre-paid cards,  etc.) | Every Card that is available in Sweden eg. Visa, MasterCard.   Also offers an Invoice option - here, the customer provides information to identify himself (e.g., SSN), then HIPS does a credit check in realtime.  If OK, the transaction goes through and the client (SHF) will be paid, while HIPS subsequently gets paid by the customer. Use relays for now, PayPal, Swish Hamdel must be activated, no need for a merchant account 
+What are all of the current payment options you offer?  (E.g. Swish, Paypal, other on-line/mobile payment Debit services,  bank transfers (which banks?), Credit cards (which cards?), pre-paid cards,  etc.) | Every Card that is available in Sweden eg. Visa, Invoice pay later - credit check on customers pay the customer immediately. Use relays for now, PayPal, Swish Hamdel must be activated, no need for a merchant account 
 Please provide an overview of payment processing. | Option 1: API has to be PCI certified, fewer than 1mil transactions. Options 2: Hips JS connects to a form, sends the card No. directly to Hips server, replaces card No. with a token not seen on the front of the site. Option 3: Hips JS Recommended creating a checkout easy to integrate, if you add payment methods later it will automatically be there, this does not need PCI compliance,
 The website refers to "PCI-free" and "PCI-required".  Please explain. | PCI-required means transmit or store the Card Number, need to be certified.
 What are limitations of "Checkout"? |
@@ -95,26 +95,11 @@ How are refunds ("chargebacks") handled? |
 Which currencies are accepted? |
 
 
-## Payment Options
-  - debit/credit card (Visa, MasterCard, Amex, etc.  all cards in Sweden)
-    1. Do not need a Merchant account
-  - invoice (pay later) 
-    - Customer supplies information necessary to identify themselves
-    - HIPS performs credit check in real-time
-    - Transaction goes through, revenue if created to client (SHF gets funds directly from HIPS)
-    - HIPS gets paid by customer (invoice is dent to customer, who has 14 days to pay)
-  - Swish - the client has to enable Swish payments for their account
-    1. "Swish Hamdel" (online) to be enabled
-    2. SHF does _not_ need a merchant account to use Swish (that is covered by HIPS<>Swish contract)
-> NOTE: SHF does not have a Swish account at this time.  Susanna says they’re working on getting one.
-  - Paypal - the client has to enable PayPal payments for their account
-    1. Do not need a Merchant account
-
-
-- this is the common bank transfer in Europe (US doesn't have an exact equivalent)
-- variations/options supported = partial pay, etc.
-
-> NOTE: SHF does not have a Swish account at this time.  Susanna says they’re working on getting one.
+payment options
+ - debit/credit card (visa, Amex, etc.  all cards in Sweden)
+ - invoice (pay later) [user applies for credit background to HIPS, but SHF gets funds directly from HIPS]
+    - this is the common bank transfer in Europe (US doesn't have an exact equivalent)
+ - variations = partial pay, etc.
 
 relays
  - works as a technical platform
