@@ -23,7 +23,7 @@
 _* took notes_
 
 
-John gave an overview of HIPS (they're a young, small country getting started).  Generally went through the questions below:
+John gave an overview of HIPS (they're a young, small company getting started).  Generally went through the questions below:
 
 
 ### Useful Links
