@@ -37,14 +37,14 @@ John gave an overview of HIPS (they're a young, small company getting started). 
 Topic | Discussion Notes
 --- | ---
 Why should we choose you? |  Fast moving, all clients treated the same, 24/7/365 support, cause they small company they are able to charge less on fees
-How long have you been in business? | Start up, in a pilot phase, but are reliable and ready to board clients,
+How long have you been in business? | Start up, in a pilot phase, but are reliable and ready to on-board production clients.  They'ed had "pilot" clients since May, and will have "production" clients beginning in September.
 Are you currently profitable? They have capital from the sale of old Sand Port
 ^^ If not, when do you project that will occur? |  In 2 weeks they transform out of pilot phase
 How many customers do you have?  a few clients that are paying but helping in the  pilot phase
 ^^ How many in "test" and "production" phases? |
 Please provide customer references that we can talk with |
 How many employees?  9
-^^ How many in development, customer support, other? |  2 Full-Time, Dev & 3 Outsourced Dev, 2 Finance CFO & Controler, Sales 3 guys
+^^ How many in development, customer support, other? |  2 Full-Time Developers, 3 Outsourced Developers, 2 Finance (CFO & Controller), Sales & Support - currently 1 person with 2 to be added in September
 
 How can they charge so little?  (much less than others)  
 - because they are small and so have less costs
@@ -57,9 +57,9 @@ How can they charge so little?  (much less than others)
 
 Topic | Discussion Notes
 --- | ---
-What are the ways that support is provided? (e.g. phone, email, etc.) | Email, Facebook, Support Channel & Phone is dedicated support time in SV time
+What are the ways that support is provided? (e.g. phone, email, etc.) | Email, Facebook, Support Channel (support.hips.com) & Phone is dedicated support time in SV time
 Is there a charge for support?  (If so, what are the costs and limits.) | No Charge
-What is the expected response time for acknowledging a support question/request? | with in 24 hours
+What is the expected response time for acknowledging a support question/request? | within 24 hours
 What is the expected response time for an answer to a support question/request? | It depends on the question or kind of support needed
 
 - email, phone, FB, support website
