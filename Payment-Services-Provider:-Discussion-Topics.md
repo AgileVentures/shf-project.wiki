@@ -103,13 +103,14 @@ Which currencies are accepted? |
     - Transaction goes through, revenue if created to client (SHF gets funds directly from HIPS)
     - HIPS gets paid by customer (invoice is dent to customer, who has 14 days to pay)
   - Swish - the client has to enable Swish payments for their account
-    - NOTE: "Swish Hamdel" (online) to be enabled
+    1. "Swish Hamdel" (online) to be enabled
+    2. SHF does _not_ need a merchant account to use Swish (that is covered by HIPS<>Swish contract)
   - Paypal - the client has to enable PayPal payments for their account
     - this is the common bank transfer in Europe (US doesn't have an exact equivalent)
   - variations/options supported = partial pay, etc.
 
-  - Aside
-> ddd
+  - Aside: Does SHF have an organizational account?
+> 
 
 relays
  - works as a technical platform
