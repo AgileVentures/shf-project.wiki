@@ -108,7 +108,8 @@ Which currencies are accepted? |
     - this is the common bank transfer in Europe (US doesn't have an exact equivalent)
   - variations/options supported = partial pay, etc.
 
-  - ### Aside
+  - Aside
+> ddd
 
 relays
  - works as a technical platform
