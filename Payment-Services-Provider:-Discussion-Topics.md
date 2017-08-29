@@ -95,7 +95,7 @@ How are refunds ("chargebacks") handled? |
 Which currencies are accepted? |
 
 
-payment options
+## Payment Options
   - debit/credit card (Visa, MasterCard, Amex, etc.  all cards in Sweden)
   - invoice (pay later) 
     - Customer supplies information necessary to identify themselves
@@ -107,6 +107,8 @@ payment options
   - Paypal - the client has to enable PayPal payments for their account
     - this is the common bank transfer in Europe (US doesn't have an exact equivalent)
   - variations/options supported = partial pay, etc.
+
+  - ### Aside
 
 relays
  - works as a technical platform
