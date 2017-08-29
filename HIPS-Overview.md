@@ -38,9 +38,9 @@ HIPS strategy is to provide equal or better processing capabilities at a lower c
 4. Paypal - the client has to enable PayPal payments for their account
     - Do not need a Merchant account
 
-## PCI and Security
-
 ## Cost Structure
+
+## PCI and Security
 
 ## Customer Support
 
