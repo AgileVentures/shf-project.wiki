@@ -29,6 +29,8 @@ HIPS strategy is to provide equal or better processing capabilities at a lower c
 
 ## Customer Support
 
+## Integration Options
+
 ## Development Support
 
 
