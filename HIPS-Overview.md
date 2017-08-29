@@ -5,7 +5,7 @@
 
 ### Note about comments below:
 
-The term "Client" refers to SHF.  The term "Customer" refers to anyone interacting paying SHF - typically, this means a member, who is paying a membership fee and/or "branding" fee.  (in the future, a customer might be a SHF-associated _company_, which might be paying fees on behalf of itself and/or it's associated members or employees).
+The term "Client" refers to SHF.  The term "Customer" refers to anyone interacting with the SHF website to pay SHF - typically, this means a member, who is paying a membership fee and/or "branding" fee.  (in the future, a customer might be a SHF-associated _company_, which might be paying fees on behalf of itself and/or it's associated members or employees).
 
 ---
 
