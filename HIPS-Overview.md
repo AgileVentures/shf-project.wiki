@@ -54,7 +54,13 @@ HIPS strategy is to provide equal or better processing capabilities at a lower c
 
 > NOTE: My notes say that PayPal and Swish have fees "on top of" the card fees noted above.   Ashley's notes say that these services are "free" from HIPS point of view - need to resolve.
 
-## PCI and Security
+## PCI, Security and Data Management
+
+HIPS is PCI compliant.  Among other things, this means that they are certified as compliant with many security requirements, they are tested every 3 months by with white-hat hacking, etc.
+
+They maintain all customer data for at least 10 years.
+
+We (SHF team) decided that we don't need details about all of this, given that the PCI criteria would certainly encompass all of our concerns.  We did ask to see their attestation of compliance from the PCI organization.
 
 ## Customer Support
 
