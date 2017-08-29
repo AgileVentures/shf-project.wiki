@@ -97,6 +97,7 @@ Which currencies are accepted? |
 
 ## Payment Options
   - debit/credit card (Visa, MasterCard, Amex, etc.  all cards in Sweden)
+    1. Do not need a Merchant account
   - invoice (pay later) 
     - Customer supplies information necessary to identify themselves
     - HIPS performs credit check in real-time
@@ -105,9 +106,13 @@ Which currencies are accepted? |
   - Swish - the client has to enable Swish payments for their account
     1. "Swish Hamdel" (online) to be enabled
     2. SHF does _not_ need a merchant account to use Swish (that is covered by HIPS<>Swish contract)
+> NOTE: SHF does not have a Swish account at this time.  Susanna says they’re working on getting one.
   - Paypal - the client has to enable PayPal payments for their account
-    - this is the common bank transfer in Europe (US doesn't have an exact equivalent)
-  - variations/options supported = partial pay, etc.
+    1. Do not need a Merchant account
+
+
+- this is the common bank transfer in Europe (US doesn't have an exact equivalent)
+- variations/options supported = partial pay, etc.
 
 > NOTE: SHF does not have a Swish account at this time.  Susanna says they’re working on getting one.
 
