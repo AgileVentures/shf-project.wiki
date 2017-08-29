@@ -11,6 +11,14 @@
   - Martin - Development Manager
   - Employees - 2 Full-Time Developers, 3 Outsourced Developers, 2 Finance (CFO & Controller), Sales & Support currently 1 but going to 3 in September
 
+### Background and Funding
+John had previously started and sold another payments-processing company.  He started HIPS after expiration of a non-compete clause associated with that sale.
+
+The company which bought John's prior company is an investor in HIPS.  John states that they are well capitalized and can self-fund "as long as we need to".
+
+### Current Business Profile
+
+
 Topic | Discussion Notes
 --- | ---
 Why should we choose you? |  Fast moving, all clients treated the same, 24/7/365 support, cause they small company they are able to charge less on fees
