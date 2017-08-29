@@ -82,6 +82,21 @@ We (SHF team) decided that we don't need details about all of this, given that t
 
 ## Integration Options
 
+1. "API Only" - Here, we interact with HIPS only via their transaction API (that is, we do not integrate their native payment processing capabilities in our payment workflow).
+  - We send the order, and the customer's card number, to HIPS
+  - HIPS processes the order, returns "OK" and a transaction ID
+  - We can use the transaction ID to query or request additional processing by HIPS later
+  - **NOTE**: Since this option requires SHF to process a customer credit card, SHF would have to be PCI compliant to use this option.
+
+2. "Checkout API" - In this case, we integrate our order form with HIPS via:
+  - Customer enters card number in our form
+  - Data submit triggers an API call to HIPS with order and card details
+  - HIPS processes the order and returns a _token_ number
+  - We can use the transaction ID to query or request additional processing by HIPS later
+  - NOTE: We (SHF website) does not "see" the credit card, so PCI compliance is not required.
+
+3. "HIPS.js" (aka "full integration") - 
+
 ## Development Support
 
 
