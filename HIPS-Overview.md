@@ -5,7 +5,7 @@
 
 ### Note about comments below:
 
-The term "Client" refers to SHF.  The term "Customer" refers to anyone interacting with the SHF website to pay SHF - typically, this means a member, who is paying a membership fee and/or "branding" fee.  (in the future, a customer might be a SHF-associated _company_, which might be paying fees on behalf of itself and/or it's associated members or employees).
+The term "Client" refers to SHF.  The term "Customer" refers to anyone interacting with the SHF website to pay SHF - typically, this means a member, who is paying a membership fee and/or "branding" fee.  (in the future, a customer might be a SHF-associated _company_, which might be paying fees on behalf of itself and/or its associated members or employees).
 
 ---
 
@@ -68,29 +68,15 @@ We (SHF team) decided that we don't need details about all of this, given that t
 
 ## Customer Support
 
+  - Support is provided through multiple channels, including Email, Facebook, Support Portal (support.hips.com) & Phone.  (John will also create a Slack channel for support (_hips-support_)
+  - Support is generally provided during SV business hours.  However, best efforts will apply off-hours.
+  - There is no charge for support.
+  - Response time for acknowledging a support request: Within 24 hours
+  - Response time for resolving a support request: Depends on type of request
+
 ## Integration Options
 
 ## Development Support
-
-
-
-Topic | Discussion Notes
---- | ---
-Why should we choose you? |  Fast moving, all clients treated the same, 24/7/365 support, cause they small company they are able to charge less on fees
-How long have you been in business? | Start up, in a pilot phase, but are reliable and ready to on-board production clients.  They'ed had "pilot" clients since May, and will have "production" clients beginning in September.
-Are you currently profitable? They have capital from the sale of old Sand Port
-^^ If not, when do you project that will occur? |  In 2 weeks they transform out of pilot phase
-How many customers do you have?  a few clients that are paying but helping in the  pilot phase
-^^ How many in "test" and "production" phases? |
-Please provide customer references that we can talk with |
-How many employees?  9
-^^ How many in development, customer support, other? |  2 Full-Time Developers, 3 Outsourced Developers, 2 Finance (CFO & Controller), Sales & Support - currently 1 person with 2 to be added in September
-
-How can they charge so little?  (much less than others)  
-- because they are small and so have less costs
-- because they want to gain market share
-
----
 
 
 ### Support
