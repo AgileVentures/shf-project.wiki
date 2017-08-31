@@ -1,5 +1,7 @@
 _**This is a Work In Progress! **_
 
+NOTE:  This needs to be corrected: **We only press 'FINISH' during a team meeting** after everyone has had a chance to review and talk about the task. 
+
 
 We use PivotalTracker.  [SHF PivotalTracker](https://www.pivotaltracker.com/n/projects/1904891)
 
