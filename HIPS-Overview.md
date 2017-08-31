@@ -63,6 +63,8 @@ HIPS strategy is to provide equal or better processing capabilities at a lower c
 
 > NOTE: My notes say that PayPal and Swish have fees "on top of" the card fees noted above.   Ashley's notes say that these services are "free" from HIPS point of view - need to resolve.
 
+_**OPEN QUESTION:  What is are the costs of PayPal and Swish? Does SHF 'just' have to pay Swish or PayPal?  Not clear between Ashley's and Patrick's notes.**_
+
 ## PCI, Security and Data Management
 
 HIPS is level 1 PCI compliant.  Among other things, this means that they are certified as compliant with many security requirements, they are audited every year, tested every 3 months by with white-hat hacking, etc.
