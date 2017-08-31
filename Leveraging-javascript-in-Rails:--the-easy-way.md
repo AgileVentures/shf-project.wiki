@@ -6,11 +6,11 @@ In some situations, the Admin may decide that she needs more information added t
 
 In the screenshot below, the Admin has clicked the _ask applicant for info_ button (moving it to that status).  This results in a POST action to the controller (to set the new state), followed by a rendering of the application-review view, which now displays a subform for specifying the required information:
 
-<screenshot 1>
+![waiting for applicant](https://github.com/AgileVentures/shf-project/blob/develop/docs/dev/waiting-for-applicant.png)
 
 Then, the Admin selects "Other (enter the reason)" as the _reason-for-waiting_.   At that point, a text-entry field (labeled "other reason") appears, and the Admin enters a description of the required information (_custom-waiting-reason_):
 
-<screenshot 2>
+![custom waiting reason](https://github.com/AgileVentures/shf-project/blob/develop/docs/dev/custom-waiting-reason.png)
 
 When the Admin leaves the text-entry field, the information is sent to the server.
 
