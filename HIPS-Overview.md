@@ -92,7 +92,7 @@ We (SHF team) decided that we don't need details about all of this, given that t
 2. "Payment API" - In this case, we integrate our order form with HIPS via:
     - Customer enters card number in our (?) form.
         -  _**OPEN QUESTION**_
- _ Is the form part of HIPS?  If the form (which includes the credit card field) is "ours" then we _are_ transmitting the credit card number._  
+ _Is the form part of HIPS?  If the form (which includes the credit card field) is "ours" then we _are_ transmitting the credit card number._  
     - Data submit triggers an API call to HIPS with order and card details
     - HIPS processes the order and returns a _token_ number
     - We can use the transaction ID to query or request additional processing by HIPS later
