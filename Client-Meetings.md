@@ -1,3 +1,82 @@
+### 5 Sept, 2017
+  - Susanna L, Bella, and Ashley
+  - Since it was just the 3 of us, we went over the items PivotalTracker quickly, then focused on discussing stories
+
+### 1. Review of prior Sprint (sprint 22)
+
+#### Demos: (none today)
+
+### 2. Review work-in-process and plan for next sprint (23)
+
+### 3. Questions for client
+- Wording for **SHF email** templates (https://www.pivotaltracker.com/story/show/140637017)
+  - Bella and Suss (Susanna L) will work on the email wording and get back to us. (Instead of still waiting for the SHF board, they will propose something so that we can move forward.)
+
+- Wording for **user "landing page"** (next steps to applying for membership) 
+  - As above, Bella and Suss will write something up so we can move forward.
+
+- Adding *gender* info to members for answering queries from journalists, etc.: _** Not needed**_
+  - Not important for *dog owners:*  most will not search only/primarily for expertise based on the gender of the trainer
+  - Information is available to dog owners when they read more in detail about a member, either from the company information page in SHF, or (probably) on the website for a company/person.  Or they can contact the trainer(s) and ask.
+  - If a journalist (or someone else) wants that information from SHF, that can be handled as needed.
+
+
+
+### 4. Review "new" client experiences, issues discovered, etc.
+
+  #### Must show value to the SHF members _so that members will join and renew their memberships_. So:
+  - SHF members will see the value if they get more business from dog owners.  So:
+  - The information displayed for each SHF member needs to make it _enticing and valuable for dog owners searching for SHF certified/branded trainers_ 
+  - This does need to be **a priority**: **Information about SHF members must be clear, well organized, (enticing), easy to search and find.**
+
+
+  #### Total Annual Membership Cost = 2 parts:  _H-branding fee_ and _individual member fee_
+  - H-branding fee is charged to the company because it is tax-deductible by the company
+  - individual member fee is charged to the individual (it is not tax-deductible)
+  - This is already approved by the SHF board. It is not currently being done because some administrative things haven't happened yet
+
+
+#### We talked about a few simple membership payment stories.
+- Bella pointed out the importance of having a _audit trail:_  when are things charged? when are they paid?  cancelled? etc.  How does SHF know that something that something has happened and _what is the audit trail [evidence] for it_?
+
+  #### Simple Membership Payment story:  1 person company pays via an invoice
+  - Person is a simple 1-person company.  Logs in to SHF and chooses to pay by an invoice. (Assume HIPS for now)
+    - payment status =  _payment pending_  (perhaps)
+  - They enter their personal ID number and will get an invoice from HIPS (postal or email)
+  - When they get the invoice, they pay.
+    - payment status = _?_  _processing?_
+  - Money is collected by HIPS.  HIPS then pays SHF.
+    - payment status = _paid_
+
+  #### Membership Payment story:  1 person company pays via invoice, but doesn't pay
+  - Same as above except:
+    - when they get the invoice, they do nothing (don't pay, don't contact SHF)
+      - payment status = _payment pending_
+  - HIPS will track down (send to collection, authorities, etc).  Value to SHF is that HIPS handles this!
+    - does SHF get notification from HIPS that payment is past due?
+      - if so, then payment status = ?
+
+
+  #### Membership Payment story:  1 person company pays via invoice, but then contacts SHF to cancel **_before paying_**
+  - Same as above except:
+    - when they get the invoice, they decide to not pay and _they contact SHF_ (phone or email) to say they don't want to join (cancel their 
+      - payment status is changed from _payment pending_ to  _?_
+  - How is this communicated to HIPS?  SHF admin logs in to HIPS site and goes to the administration page? (we need to understand)
+
+
+
+
+
+
+
+### 5. Confirm date and time for next client meeting
+  - *Tuesday, September 18, 2017 17:00 UTC (= 20:00 Stockholm time)*
+
+
+***
+***
+
+
 ### August 22, 2017
 
 ### 1. Review of prior Sprint (sprint 21)
