@@ -1,6 +1,7 @@
 ### Important Upcoming Events:
 
-- Next **Client review meeting**:  _Tuesday, September 5, 2017 18:00 UTC (= 20:00 Stockholm/CED)_
+- Next **Client review meeting**:   **Tuesday, September 18, 2017 17:00 UTC (= 20:00 Stockholm time)**
+
 
 
 #### Current Sprint: _Sprint 22_
