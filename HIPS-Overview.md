@@ -61,6 +61,10 @@ HIPS strategy is to provide equal or better processing capabilities at a lower c
 4. Paypal: **1.8 kr / transaction**
 5. Refund processing incurs no additional fees beyond the initial transaction. (They have an API that can be used for automating this, and they also enable the client to do this themselves via the HIPS account dashboard).
 
+### Screenshot from HIP website:
+
+![cost structure](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/HIPS_costs.png)
+
 > NOTE: My notes say that PayPal and Swish have fees "on top of" the card fees noted above.   Ashley's notes say that these services are "free" from HIPS point of view - need to resolve.
 
 _**OPEN QUESTION:  What is are the costs of PayPal and Swish? Does SHF 'just' have to pay Swish or PayPal?  Not clear between Ashley's and Patrick's notes.**_
