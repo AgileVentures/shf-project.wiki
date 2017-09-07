@@ -14,8 +14,8 @@
 
   - Follow-up questions re membership payments
     - "Total Annual Membership Cost = 2 parts:  _H-branding fee_ and _individual member fee_" - the notes below say that the H-branding fee is _charged to the company_ and the individual member fee is _charged to the individual_.  The following questions have to do with the situation where a company has more than one member:
-      - Is the h-branding fee is paid only once (annually) for the company, regardless of how many members the company has associated with it?  
-        - If yes, will we need to identify one of the company's members as the representative (for tax purposes) of the company? 
+      - Is the h-branding fee paid only once (annually) for the company, regardless of how many members the company has associated with it?  
+        - If yes, will we need to identify one of the company's members as the representative (for tax purposes) of the company? And, if so, that person will have to pay both fees, but other members (of the same company) will pay only the member fee?
         - If no, does every member pay both fees annually?
 
 ---
