@@ -1,3 +1,25 @@
+### 18 September, 2017
+
+### 1. Review of prior Sprint (sprint 23)
+
+#### Demos: TBD
+
+### 2. Review work-in-process and plan for next sprint (24)
+
+### 3, Questions for Client
+
+  - Status of "wording" requests (see prior meeting notes)
+    - **SHF email** templates (https://www.pivotaltracker.com/story/show/140637017)
+    - **User landing page**
+
+  - Follow-up questions re membership payments
+    - "Total Annual Membership Cost = 2 parts:  _H-branding fee_ and _individual member fee_" - the notes below say that the H-branding fee is _charged to the company_ and the individual member fee is _charged to the individual_.  The following questions have to do with the situation where a company has more than one member:
+      - Is the h-branding fee is paid only once (annually) for the company, regardless of how many members the company has associated with it?  
+        - If yes, will we need to identify one of the company's members as the representative (for tax purposes) of the company? 
+        - If no, does every member pay both fees annually?
+
+---
+
 ### 5 Sept, 2017
   - Susanna L, Bella, and Ashley
   - Since it was just the 3 of us, we went over the items PivotalTracker quickly, then focused on discussing stories
