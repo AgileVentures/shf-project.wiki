@@ -57,8 +57,8 @@ HIPS strategy is to provide equal or better processing capabilities at a lower c
 
 1. No fixed, recurring or initiation fees
 2. Credit cards, debit cards, invoice payments: **1.8% plus 1.8 krona / transaction**
-3. Swish: Has own cost structure
-4. Paypal: has own cost structure
+3. Swish: **1.8 kr / transaction**
+4. Paypal: **1.8 kr / transaction**
 5. Refund processing incurs no additional fees beyond the initial transaction. (They have an API that can be used for automating this, and they also enable the client to do this themselves via the HIPS account dashboard).
 
 > NOTE: My notes say that PayPal and Swish have fees "on top of" the card fees noted above.   Ashley's notes say that these services are "free" from HIPS point of view - need to resolve.
