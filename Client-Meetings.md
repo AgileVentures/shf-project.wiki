@@ -6,7 +6,7 @@
 
 ### 2. Review work-in-process and plan for next sprint (24)
 
-### 3, Questions for Client
+### 3. Questions for Client
 
   - Status of "wording" requests (see prior meeting notes)
     - **SHF email** templates (https://www.pivotaltracker.com/story/show/140637017)
