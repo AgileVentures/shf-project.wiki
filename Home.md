@@ -4,7 +4,7 @@
 
 
 
-#### Current Sprint: _Sprint 23_  _[ends  15 Sept ]_
+#### Current Sprint: _Sprint 23_  _(ends  15 Sept)_
 
 
 ---
