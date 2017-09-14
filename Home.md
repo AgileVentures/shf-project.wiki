@@ -5,6 +5,7 @@
 
 
 #### Current Sprint: _Sprint 23_  _(ends  15 Sept)_
+   _Note that we've been manually labeling and referring to sprints.  But we're going to soon adopt how PivotalTracker identifies sprints. By PivotalTracker's calculations, we're on _sprint 24_.  So there'll be a gap in the sprint numbers. Do not panic._
 
 
 ---
