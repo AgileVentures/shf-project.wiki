@@ -2,25 +2,29 @@
 
 1. Scrum
 
-2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees [prior sprint]
+2. Parking lot items
+    - Icebox review (needed? label)
+    - Question re address(es) for company
 
-3. Current Sprint Work: review current PRs
+3. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees [prior sprint]
+
+4. Current Sprint Work: review current PRs
   - any blockers?  
   - any pair programming needed/helpful?
 
-4. Review outstanding stories/chores/bugs in the current sprint
+5. Review outstanding stories/chores/bugs in the current sprint
   - any blockers?
 
-5. Prep for client meeting
+6. Prep for client meeting
   - review agenda
   - demos?
 
-6. Retrospective
+7. Retrospective
   - What is going well?
   - What could be improved?
   - Action Items
 
-7. Other items
+8. Other items(?)
 
 ### 7 September, 2017 (sprint 23)  
 
