@@ -12,9 +12,15 @@
   - any blockers?
 
 5. Prep for client meeting
+  - review agenda
   - demos?
 
-5. Other items
+6. Retrospective
+  - What is going well?
+  - What could be improved?
+  - Action Items
+
+7. Other items
 
 ### 7 September, 2017 (sprint 23)  
 
