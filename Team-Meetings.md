@@ -5,11 +5,14 @@
 2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees [prior sprint]
 
 3. Current Sprint Work: review current PRs
-- any blockers?  
-- any pair programming needed/helpful?
+  - any blockers?  
+  - any pair programming needed/helpful?
 
 4. Review outstanding stories/chores/bugs in the current sprint
-- any blockers?
+  - any blockers?
+
+5. Prep for client meeting
+  - demos?
 
 5. Other items
 
