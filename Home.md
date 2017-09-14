@@ -1,6 +1,6 @@
 ### Important Upcoming Events:
 
-- Next **Client review meeting**:   **Tuesday, September 18, 2017 17:00 UTC (= 20:00 Stockholm time)**
+- Next **[Client review meeting](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)**:   **Tuesday, September 18, 2017 17:00 UTC (= 20:00 Stockholm time)**
 
 
 
