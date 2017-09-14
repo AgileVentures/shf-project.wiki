@@ -1,3 +1,18 @@
+### 14 September, 2017 (sprint 23)  
+
+1. Scrum
+
+2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees [prior sprint]
+
+3. Current Sprint Work: review current PRs
+- any blockers?  
+- any pair programming needed/helpful?
+
+4. Review outstanding stories/chores/bugs in the current sprint
+- any blockers?
+
+5. Other items
+
 ### 7 September, 2017 (sprint 23)  
 
 1. Scrum
