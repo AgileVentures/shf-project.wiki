@@ -28,6 +28,9 @@
         - Full fee required?
         - Reduced fee?
 
+  - Review HIPS (online) payment structure
+    - https://github.com/AgileVentures/shf-project/wiki/HIPS-Overview#cost-structure-and-payment-management
+
 ---
 
 ### 5 Sept, 2017
