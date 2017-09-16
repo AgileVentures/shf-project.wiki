@@ -6,7 +6,9 @@ NOTE:  This needs to be corrected: **We only press 'FINISH' during a team meetin
 We use PivotalTracker.  [SHF PivotalTracker](https://www.pivotaltracker.com/n/projects/1904891)
 
 
-Here's the basic workflow for a **FEATURE** (draft 1.0):
+## Here's our workflow:
+
+_(It looks complicated, but it's not. The diagram tries to show all possibilities. )_
 
 ![PivotalTracker workflow v 1.0](https://raw.githubusercontent.com/AgileVentures/shf-project/develop/docs/dev-workflow/pivotal_tracker_feature.png)
 
@@ -19,7 +21,7 @@ Here's the basic workflow for a **FEATURE** (draft 1.0):
 ### Labels in PivotalTracker
 
 - We assign a label for the current sprint in the form `sprint XX`  Ex:  _sprint 24_
-- If a task in the icebox (a.k.a "backlog") has been addressed/finished/accomplished by some other task (it's been done because of overlap or duplication), then:
+- If a task in the **Backlog** or **Icebox** (a.k.a "backlog") has been addressed/finished/accomplished by some other task (it's been done because of overlap or duplication), then:
     -  we'll label it with the current or upcoming sprint so that we see it in the list of items we need to talk about in our team meetings (PivotalTracker will put it into the list of items for the sprint, which is what we go through and review in our team meetings), 
    
         _and_
