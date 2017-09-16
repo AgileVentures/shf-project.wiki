@@ -29,5 +29,5 @@ _(It looks complicated, but it's not. The diagram tries to show all possibilitie
 
 ---
 
-How was that diagram made?  This is all represented by a state machine in ruby code.  It is a [PivotalTrackerFeature class](https://github.com/AgileVentures/shf-project/blob/develop/docs/dev-workflow/pivotal_tracker_feature.rb) that `includes AASM` (the gem ).  
-The diagram is generated with the `aasm_statecharts` gem, which reads that class and then uses `ruby-graphviz` to actually generate the `.png` file.
+_How was that diagram made?  This is all represented by a state machine in ruby code.  It's a [PivotalTrackerFeature class](https://github.com/AgileVentures/shf-project/blob/develop/docs/dev-workflow/pivotal_tracker_feature.rb) that `includes AASM` (the gem ).  _
+_The diagram is generated with the `aasm_statecharts` gem, which reads that class and then uses `ruby-graphviz` to actually generate the `.png` file._
