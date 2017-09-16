@@ -1,7 +1,3 @@
-_**This is a Work In Progress! **_
-
-NOTE:  This needs to be corrected: **We only press 'FINISH' during a team meeting** after everyone has had a chance to review and talk about the task. 
-
 
 We use PivotalTracker.  [SHF PivotalTracker](https://www.pivotaltracker.com/n/projects/1904891)
 
@@ -29,3 +25,9 @@ _(It looks complicated, but it's not. The diagram tries to show all possibilitie
     - we'll label it `needed?` to denote that the task may have already been addressed.  
 
    Ex:  the labels for the item (task) in PivotalTracker will be `sprint 24` and `needed?` 
+
+
+---
+
+How was that diagram made?  This is all represented by a state machine in ruby code.  It is a [PivotalTrackerFeature class]([pivotal_tracker_feature.rb]) that `includes AASM` (the gem ).  
+The diagram is generated with the `aasm_statecharts` gem, which reads that class and then uses `ruby-graphviz` to actually generate the `.png` file.
