@@ -7,18 +7,18 @@
 3. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
 
 4. Review current PRs
-  - any blockers?  
-  - any pair programming needed/helpful?
+    - any blockers?  
+    - any pair programming needed/helpful?
 
 5. Use of Pivotal Tracker - revised approach
 
 6. NOTE - client meeting today
-  - **When will we merge accepted stories into Production?**
+    - **When will we merge accepted stories into Production?**
 
 7. Retrospective - deferred
-  - What is going well?
-  - What could be improved?
-  - Action Items
+    - What is going well?
+    - What could be improved?
+    - Action Items
 
 ### 14 September, 2017 (sprint 23)  
 
