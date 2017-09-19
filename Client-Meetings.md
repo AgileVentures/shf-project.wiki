@@ -1,10 +1,11 @@
 ### 18 September, 2017
 
-### 1. Review of prior Sprint (sprint 23)
+### 1. Review of prior Sprint (sprint 24)
+    - New stories (features, bugs) will be moved into production this Thursday (Sep 21)
 
 #### Demos: TBD
 
-### 2. Review work-in-process and plan for next sprint (24)
+### 2. Review work-in-process and plan for next sprint (25)
 
 ### 3. Questions for Client
 
@@ -31,6 +32,8 @@
   - Review HIPS (online) payment structure
     - https://github.com/AgileVentures/shf-project/wiki/HIPS-Overview#cost-structure-and-payment-management
 
+### 4. Confirm date and time for next client meeting
+  - *Tuesday, October 3, 2017 17:00 UTC (= 20:00 Stockholm time)*
 ---
 
 ### 5 Sept, 2017
