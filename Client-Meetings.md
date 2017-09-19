@@ -1,7 +1,8 @@
 ### 18 September, 2017
 
 ### 1. Review of prior Sprint (sprint 24)
-    - New stories (features, bugs) will be moved into production this Thursday (Sep 21)
+
+  - New stories (features, bugs) will be moved into production this Thursday (Sep 21)
 
 #### Demos: TBD
 
