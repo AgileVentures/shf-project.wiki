@@ -1,3 +1,23 @@
+
+### 3 October, 2017
+
+### 1. Review of current Sprint (sprint 25)
+
+#### Demos: TBD
+
+### 2. Review work-in-process and plan for next sprint (26)
+
+### 3. Questions for Client
+
+
+### 4. Review "new" client experiences, issues discovered, etc.
+
+### 5. Confirm date and time for next client meeting
+  - *Tuesday, October ?? , 2017 17:00 UTC (= 20:00 Stockholm time)*
+
+
+---
+
 ### 18 September, 2017
 
 ### 1. Review of prior Sprint (sprint 24)
