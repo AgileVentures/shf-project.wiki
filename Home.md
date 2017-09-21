@@ -1,12 +1,11 @@
 ### Important Upcoming Events:
 
-- Next **[Client review meeting](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)**:   **Tuesday, September 18, 2017 17:00 UTC (= 20:00 Stockholm time)**
+- Next **[Client review meeting](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)**:   
+**Tuesday, October 3, 2017 17:00 UTC (= 20:00 Stockholm time)**
 
 
-
-#### Current Sprint: _Sprint 23_  _(ends  15 Sept)_
-   _Note that we've been manually labeling and referring to sprints.  But we're going to soon adopt how PivotalTracker identifies sprints. By PivotalTracker's calculations, we're on _sprint 24_.  So there'll be a gap in the sprint numbers. Do not panic._
-
+#### Current Sprint: _Sprint 25_  _(ends  29 Sept)_
+   
 
 ---
 
