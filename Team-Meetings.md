@@ -1,3 +1,20 @@
+### 21 September, 2017 (sprint 24)  
+
+1. Scrum
+
+2. Parking lot items
+
+3. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+
+4. Review current PRs
+    - any blockers?  
+    - any pair programming needed/helpful?
+
+5. Use of Pivotal Tracker - revised approach
+
+6. Move accepted stories into Production
+
+
 ### 18 September, 2017 (sprint 24)  
 
 1. Scrum
