@@ -1,4 +1,4 @@
-### 21 September, 2017 (sprint 24)  
+### 21 September, 2017 (sprint 25)  
 
 1. Scrum
 
