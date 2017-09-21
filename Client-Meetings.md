@@ -20,13 +20,21 @@
 
 ### 18 September, 2017
 
+client: Bella, Susanna
+
+SHF dev: Ashley, Patrick, Matthew (later)
+
+
 ### 1. Review of prior Sprint (sprint 24)
 
   - New stories (features, bugs) will be moved into production this Thursday (Sep 21)
 
-#### Demos: TBD
+#### Demos: (none)
+
 
 ### 2. Review work-in-process and plan for next sprint (25)
+
+
 
 ### 3. Questions for Client
 
@@ -37,21 +45,63 @@
   - Follow-up questions re membership payments
     - "Total Annual Membership Cost = 2 parts:  _H-branding fee_ and _individual member fee_" - the notes below say that the H-branding fee is _charged to the company_ and the individual member fee is _charged to the individual_.  The following questions have to do with the situation where a company has more than one member:
       - Is the h-branding fee paid only once (annually) for the company, regardless of how many members the company has associated with it?  
+
+         **Answer:  YES. A company will only be charged the H-branding fee _once per year,_ no matter how many members apply/are associated with it.**
+
+
         - If yes, will we need to identify one of the company's members as the representative (for tax purposes) of the company? And, if so, that person will have to pay both fees, but other members (of the same company) will pay only the member fee?
+
+           **Answer:**  We all have to think more about this.  It is likely that we can and should identify 1 SHF member are the representative / point of contact for the company. 
+
+
         - If no, does every member pay both fees annually?
+
+          (Not applicable)
+
 
   - Follow-up questions re membership applications
     - Member with two (or more) membership applications:
       1. Do we ever have this situation?
         > Bella: not sure ... will consult with board and determine if we need to support this or not.
 
+        **Answer:  Susanna:  Yes this has happened, but it's rare.**  It has been handled manually, just picking one of the charges to one of the companies.
+
+
       2. How to handle payments for added membership application?
         - No additional fee required?
         - Full fee required?
         - Reduced fee?
 
+        **A Member pays their individual membership fee only ONE time per year no matter how many companies they belong to and no matter how many membership applications they submit during the year.**  
+
+        "Year" = the calendar date that they were approved (= paid and membership application approved)
+  
+
   - Review HIPS (online) payment structure
     - https://github.com/AgileVentures/shf-project/wiki/HIPS-Overview#cost-structure-and-payment-management
+
+
+    Bella question:  How long is the agreement/contract with HIPS?
+
+    Answer (Susanna): There is no time period in the agreement.  You just cancel / stop using them.  
+
+    Bella:  We will not enable the PayPal or "partial payment" options.   (PayPal not used as much + adds costs; "partial payment" = adds costs and complexity.)
+
+
+    - After a certain "transition period" [how long?  a year?], will no longer accept _manual payments._  All payment must come through the system (HIPS).  
+        - Must have a transition time so that anyone with automatic payments currently set up has time to change that
+
+
+### Next Steps:
+
+* Susanna will send an email to the HIPS people:  They said they'd send us more info and set up a Slack channel, etc.  status of those things?
+
+* We will deploy to production on Thursday at the end of our team meeting
+ 
+  (Ongoing goal:  After a client meeting, deploy at our team meeting that follows.  Ex:  client meeting on a Monday = we deploy at the end of our team meeting that Thursday
+
+
+
 
 ### 4. Confirm date and time for next client meeting
   - *Tuesday, October 3, 2017 17:00 UTC (= 20:00 Stockholm time)*
