@@ -44,7 +44,18 @@
     - any blockers?  
     - any pair programming needed/helpful?
 
-5. Use of Pivotal Tracker - revised approach
+5. Other
+
+   Found problems in deployment:
+     - membership pages are being over-written each time the system is deployed
+     - admin name is being over-written 
+     - PT bug entered (Ashley is assigned; this may have to do with capistrano deployment)
+
+   Models need to be reviewed to identify any refactoring / better modeling (Patrick & Ashley feel strongly)
+     - this happened b/c originally we were doing the "only put something in a model if the client explicitly expresses a need" + "let models develop organically, don't put things in there ahead of time"
+        - this leads to exactly this problem (and now we have to endlessly chip-away at refactoring)
+     - Patrick and Ashley and whomever else is interested can look at the overall design of the models now and identify refactoring / modeling changes  (PT chore created for this)
+ 
 
 6. Move accepted stories (non client-facing) into Production
 
