@@ -1,18 +1,21 @@
 
 
-### Month dd, 2017 (sprint n)  
+### 2 October, 2017 (sprint 25)  
 
 1. Scrum
 
 2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
 
-3. Review outstanding stories/chores/bugs in the current sprint
+3. Current Sprint Work: Review outstanding stories/chores/bugs 
 
    Any BLOCKERs?
+   - any pair programming that would be helpful?
 
-4. Current Sprint Work
+4. Ready with client demo(s)?
 
 5. Other items
+
+   Patrick:  comments in code
 
 
 
