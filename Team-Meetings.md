@@ -26,6 +26,10 @@
           since we'll be using HIPS for that, will we need billing address?  or just let HIPS handle that?
           - Patrick will do a spike with HIPS to explore
 
+        - address form
+          - remove "all companies" link
+
+
        exporting: will need a mailing address
     
        migrating:  how to handle mailing addresses for members?
