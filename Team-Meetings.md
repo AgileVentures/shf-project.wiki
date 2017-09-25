@@ -1,8 +1,38 @@
 ### 25 September, 2017 (sprint 25)  
 
 1. Scrum
+   Patrick:  working on multiple addresses
+
+   Robert: membership numbers
+
+   Ashley:  mail PR
+
+   Susanna: worked on production 'errors'
+
+
+
 
 2. Parking lot items
+
+    1. Robert: membership numbers - is there a format for them?  Comes regarding _sorting_
+
+       Susanna:  No business constraints to the format.  
+
+    2. Patrick - demo'd current progress on multiple addresses
+
+       `main_address` will need to review where it's used (another PR)
+
+        - billing address 
+          since we'll be using HIPS for that, will we need billing address?  or just let HIPS handle that?
+          - Patrick will do a spike with HIPS to explore
+
+       exporting: will need a mailing address
+    
+       migrating:  how to handle mailing addresses for members?
+          - what work will we ask members to do?
+
+
+
 
 3. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
 
