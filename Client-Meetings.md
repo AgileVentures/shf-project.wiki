@@ -27,6 +27,14 @@
 
 ### 3. Questions for Client
 
+Member addresses:
+- We will need to track an address for People ( Users [new] /Members [renewal] ) when we start collecting money from them for their membership fee.
+- will people have separate mailing and billing addresses?
+   - we don't know yet.  Have to think more and learn more about what the users do.
+
+Related:  how much of this will HIPS (the billing/transaction system) do of this for us?
+
+
 
 
 ### 4. Review "new" client experiences, issues discovered, etc.
