@@ -8,9 +8,9 @@ See [the PivotalTracker chore](https://www.pivotaltracker.com/story/show/1478713
 
 _There may be more than 1 email sent for some events.  There may be no emails sent for some events._
 
-| Event | sent to | reason for email | email content sample |
+| Event | sent to | reason for email | email drafts / content sample |
 |-------|---------|------------------|----------------------|
-| new | admin | let admin know there's a new application to review | "A new application has been created..." (be sure to include a link to the MA for editing/management) | 
+| new | admin | let admin know there's a new application to review | [draft emails below](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes/_edit#event-new-sent-to-admin-new-application-received) | 
 | new | user (applicant) | acknowledge their application was received | "Thanks for applying. Here's the process/what you can expect..." (include a link to SHF to login and go to MA view)|
 | start review | | | |
 | ask applicant for info | user (applicant) | let the user know SHF needs information | |
@@ -21,6 +21,46 @@ _There may be more than 1 email sent for some events.  There may be no emails se
 | received_payment |user (applicant) | let user know the payment was received | |
 | accepted | user (applicant) | let the user know they have been accepted | |
 | rejected | user (applicant) | let the user know they have not been accepted (and why?) | |
+
+---
+
+## Drafts / possibilities:
+
+
+### Event: New, Sent to: Admin, New application received:
+
+scroll down to see all 4 samples of emails (text/html, SV/EN)
+
+
+#### Text, Swedish:
+![Swedish, Text](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/shf-email-to-admin-NewMemberApp-TEXT-SV.png)
+
+_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes/_edit#when-a-membershipapplication-is-changed-what-email-is-sent)_
+
+---
+
+#### Text, English:
+
+![English, text](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/shf-email-to-admin-NewMemberApp-TEXT-EN.png)
+
+_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes/_edit#when-a-membershipapplication-is-changed-what-email-is-sent)_
+
+---
+
+#### HTML, Swedish:
+
+![HTML, Swedish](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/shf-email-to-admin-NewMemberApp-HTML-SV.png)
+_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes/_edit#when-a-membershipapplication-is-changed-what-email-is-sent)_
+
+---
+
+#### HTML, English:
+  ![English, HTML version](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/shf-email-to-admin-NewMemberApp-HTML-EN.png)                  
+
+_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes/_edit#when-a-membershipapplication-is-changed-what-email-is-sent)_
+
+---
+
 
 ---
 
