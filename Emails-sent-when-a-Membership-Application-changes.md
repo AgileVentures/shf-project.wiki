@@ -68,7 +68,7 @@ _scroll down to see all 4 samples of emails (text/html, SV/EN)_
 
 
 #### Text, Swedish:
-![https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/shf-email-to-applicant-AckReceived-TEXT-SV.png)
+![Swedish, text]https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/shf-email-to-applicant-AckReceived-TEXT-SV.png)
 
 _[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes#when-a-membershipapplication-is-changed-what-email-is-sent)_
 
@@ -96,6 +96,41 @@ _[back up to the table listing all emails sent](https://github.com/AgileVentures
 
 ---
 
+
+
+### Event: Accepted, Sent to: Applicant:
+
+_scroll down to see all 4 samples of emails (text/html, SV/EN)_
+
+
+#### Text, Swedish:
+![Swedish, text](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/shf-email-to-applicant-Accepted-TEXT-SV.png)
+
+_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes#when-a-membershipapplication-is-changed-what-email-is-sent)_
+
+---
+
+#### Text, English:
+
+![English, text](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/shf-email-to-applicant-Accepted-TEXT-EN.png)
+
+_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes#when-a-membershipapplication-is-changed-what-email-is-sent)_
+
+---
+
+#### HTML, Swedish:
+
+![HTML, Swedish](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/shf-email-to-applicant-Accepted-HTML-SV.png)
+_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes#when-a-membershipapplication-is-changed-what-email-is-sent)_
+
+---
+
+#### HTML, English:
+  ![English, HTML version](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/shf-email-to-applicant-Accepted-HTML-EN.png)                  
+
+_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes#when-a-membershipapplication-is-changed-what-email-is-sent)_
+
+---
 
 ---
 
