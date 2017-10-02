@@ -29,13 +29,13 @@ _There may be more than 1 email sent for some events.  There may be no emails se
 
 ### Event: New, Sent to: Admin, New application received:
 
-scroll down to see all 4 samples of emails (text/html, SV/EN)
+_scroll down to see all 4 samples of emails (text/html, SV/EN)_
 
 
 #### Text, Swedish:
 ![Swedish, Text](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/shf-email-to-admin-NewMemberApp-TEXT-SV.png)
 
-_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes/_edit#when-a-membershipapplication-is-changed-what-email-is-sent)_
+_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes#when-a-membershipapplication-is-changed-what-email-is-sent)_
 
 ---
 
@@ -43,21 +43,21 @@ _[back up to the table listing all emails sent](https://github.com/AgileVentures
 
 ![English, text](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/shf-email-to-admin-NewMemberApp-TEXT-EN.png)
 
-_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes/_edit#when-a-membershipapplication-is-changed-what-email-is-sent)_
+_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes/#when-a-membershipapplication-is-changed-what-email-is-sent)_
 
 ---
 
 #### HTML, Swedish:
 
 ![HTML, Swedish](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/shf-email-to-admin-NewMemberApp-HTML-SV.png)
-_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes/_edit#when-a-membershipapplication-is-changed-what-email-is-sent)_
+_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes/#when-a-membershipapplication-is-changed-what-email-is-sent)_
 
 ---
 
 #### HTML, English:
   ![English, HTML version](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/shf-email-to-admin-NewMemberApp-HTML-EN.png)                  
 
-_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes/_edit#when-a-membershipapplication-is-changed-what-email-is-sent)_
+_[back up to the table listing all emails sent](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes/#when-a-membershipapplication-is-changed-what-email-is-sent)_
 
 ---
 
