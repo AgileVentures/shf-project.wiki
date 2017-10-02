@@ -10,7 +10,7 @@ _There may be more than 1 email sent for some events.  There may be no emails se
 
 | Event | sent to | reason for email | email drafts / content sample |
 |-------|---------|------------------|----------------------|
-| new | admin | let admin know there's a new application to review | [draft emails below](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes#when-a-membershipapplication-is-changed-what-email-is-sent) | 
+| new | admin | let admin know there's a new application to review | [draft emails below](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes#event-new-sent-to-admin-new-application-received) | 
 | new | user (applicant) | acknowledge their application was received | "Thanks for applying. Here's the process/what you can expect..." (include a link to SHF to login and go to MA view)|
 | start review | | | |
 | ask applicant for info | user (applicant) | let the user know SHF needs information | |
