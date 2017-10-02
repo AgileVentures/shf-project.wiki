@@ -9,6 +9,9 @@
 
 ### 3. Questions for Client
 
+- Addresses:
+  - What should happen if a Company has only 1 address and it's set as the _mailing_address, *and* the member deletes that address?
+
 
 ### 4. Review "new" client experiences, issues discovered, etc.
 
