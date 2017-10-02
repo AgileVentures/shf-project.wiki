@@ -19,7 +19,7 @@ _There may be more than 1 email sent for some events.  There may be no emails se
 | ask_for_payment | user (applicant) | ? | |
 | cancel_waiting_for_payment  | ? | | |
 | received_payment |user (applicant) | let user know the payment was received | |
-| accepted | user (applicant) | let the user know they have been accepted | |
+| accepted | user (applicant) | let the user know they have been accepted | [draft emails below](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes#event-accepted-sent-to-applicant)  |
 | rejected | user (applicant) | let the user know they have not been accepted (and why?) | |
 
 ---
