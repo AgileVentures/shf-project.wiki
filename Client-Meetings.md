@@ -3,17 +3,38 @@
 
 ### 1. Review of current Sprint (sprint 25)
 
-#### Demos: TBD
+#### Demos:
+
+- Users:  searching and sorting (Patrick)
+
+- Membership Numbers are now created automatically when a membership is approved (Susanna)
+
+- The membership number is now shown on the list of membership applications (for the admin) (Susanna)
+    - should the membership number also show on the user list?  (question for Susanna by Susanna)
+       Answer:  good idea, but not priority for right now ( = future user story)
+    - and on the user 'show' view? 
+       Answer:  good idea, but not priority for right now ( = future user story)
+
+- Emails sent:  when user requests a new password  (Ashley)
+
+- Company Addresses (so we can ask questions and clarify)  (Patrick)
+   - mailing address
+     - Should we _force_ one address to be a mailing address?
+     - What should happen if a Company has only 1 address and it's set as the _mailing_address_, *and* the member deletes that address?  
+
 
 ### 2. Review work-in-process and plan for next sprint (26)
 
 ### 3. Questions for Client
 
-- Addresses:
-  - What should happen if a Company has only 1 address and it's set as the _mailing_address, *and* the member deletes that address?
 
 
 ### 4. Review "new" client experiences, issues discovered, etc.
+
+**1. Admin needs to be able to edit user information:  _[High priority!  these situations are happening now]_**
+   - Admin needed to change the user email because the email was no longer valid.
+   - Admin needed to change the last name for a user
+
 
 ### 5. Confirm date and time for next client meeting
   - *Tuesday, October ?? , 2017 17:00 UTC (= 20:00 Stockholm time)*
