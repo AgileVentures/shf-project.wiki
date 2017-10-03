@@ -45,7 +45,7 @@ Related:  how much of this will HIPS (the billing/transaction system) do of this
 
 
 ### 5. Confirm date and time for next client meeting
-  - *Tuesday, October ?? , 2017 17:00 UTC (= 20:00 Stockholm time)*
+  - *Wednesday, October 18, 2017 17:00 UTC (= 20:00 Stockholm time)*
 
 
 ---
