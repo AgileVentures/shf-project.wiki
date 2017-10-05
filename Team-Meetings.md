@@ -1,3 +1,53 @@
+### 5 September, 2017 (sprint 26)  
+
+_I've put in my status, etc., since I won't be able to make the meeting - Ashley_
+
+1. Scrum
+
+    _Ashley:_
+      - Emails weren't working on Heroku because I had single quotes surrounding values for the ENV variables in the Heroku Settings. I fixed that and emails _are_ now working on Heroku.  So that PR (#359) is ready to be deployed. (I've set the .env file on the production machine). 
+ 
+      - I also put in PRs for the _content_ and _formatting_ for 3 of the other emails to send out.  I originally just put them into the wiki, but realized that doing them each as a PR would ensure that they are reviewed (even though these particular ones had already been reviewed by Susanna), and so that any discussion and changes would be there for any future work/reference.  (Those are now submitted into the `/docs/...` directory.)
+
+     - Fixed the minor typo found during the client review of the emails.
+     - reviewed Patrick's PR 
+
+     - Thursday should be another sunny, beautiful Fall day here.  It's cool in the mornings but should get up to about 20C (69F).
+     - fun weather factoid to pull out at your cocktail parties this weekend: [So many butterflies are migrating through Denver that they lit up the weather radar yesterday! (link to Denver newspaper article)](http://www.denverpost.com/2017/10/04/unexpected-front-range-weather-blame-butterflies/) _you're welcome_
+
+
+2. Review finished/delivered stories/chores/bugs - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+
+     -  _Ashley:_  ["369,370,371 What emails are sent with MemberApp changes?"](https://www.pivotaltracker.com/story/show/147871355) can be marked as "Accepted" since we now have (1) the wiki updated with that info, and (2) the content and formatting for some of the emails has been reviewed.  As I note in the chore, when we're ready to implement the other emails, we can create a chore for the content and formatting if needed.
+
+
+
+3. Current Sprint Work: Review outstanding stories/chores/bugs 
+
+    - _Ashley:_ I'll be able to get my head back into the Capistrano stuff and focus on the ["add backups to Capistrano deploy scripts"](https://www.pivotaltracker.com/story/show/140546621) chore.
+
+    - _Ashley:_ Frances said he'd be able to (re-)start on ["321 - email admin when a new application received"](https://www.pivotaltracker.com/story/show/149374145)  (yay!)
+
+    - _Ashley:_ Implementing the other emails should be pretty straightforward. 
+
+
+
+   Any BLOCKERs?
+   - any pair programming that would be helpful?
+
+4. Ready with client demo(s)?
+
+
+5. Other items
+
+   - _Ashley:_ reminder about the change we just made with PivotalTracker:  
+
+      We changed the start of iterations to *Tuesday* since we often do accepting and and delivering on Mondays after client reviews.  (The start had been on Saturdays.)  I modified a past iteration so now they should line up pretty well with our real-life schedules.
+
+
+---
+
+
 ### 28 September, 2017 (sprint 25)  
 
 1. Scrum
