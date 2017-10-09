@@ -1,4 +1,32 @@
-### 5 September, 2017 (sprint 26)  
+### 12 October, 2017 (sprint 27)  
+
+
+**1. Scrum**
+
+
+**2. Review finished/delivered stories/chores/bugs** - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+
+- [Ashley]: can we close  [When Admin approves memberApp, do they still need to edit it for the member number?](https://www.pivotaltracker.com/story/show/151274716) ?  Seems that we have this handled for now.  If we want a different UI/view for the admin, can we create a specific _user story_ describing that?  
+
+
+
+**3. Current Sprint Work: Review outstanding stories/chores/bugs**
+
+
+   **Any BLOCKERs?**
+   - any pair programming that would be helpful?
+
+**4. Ready with client demo(s)?**
+
+
+**5. Other items**
+
+ 
+
+---
+
+
+### 5 October, 2017 (sprint 26)  
 
 _I've put in my status, etc., since I won't be able to make the meeting - Ashley_
 
