@@ -4,15 +4,17 @@
 
 ## 1. Scrum
 
+_Note items for discussion and put them in the "parking lot"_
 
+## 2. Parking lot items
 
-## 2. Review finished/delivered stories/chores/bugs** - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+## 3. Review finished/delivered stories/chores/bugs** - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
 
 - [Ashley]: can we close  [When Admin approves memberApp, do they still need to edit it for the member number?](https://www.pivotaltracker.com/story/show/151274716) ?  Seems that we have this handled for now.  If we want a different UI/view for the admin, can we create a specific _user story_ describing that?  
 
 
 
-## 3. Current Sprint Work: Review outstanding stories/chores/bugs
+## 4. Current Sprint Work: Review outstanding stories/chores/bugs
 
 - [Ashley] email stories:  Are some of these stories similar enough to [Send applicant email acknowledging that their application was received](https://www.pivotaltracker.com/story/show/151614904) that we can assign the same points as this one (acknowledgment)?
 
@@ -24,10 +26,10 @@
 ### Any BLOCKERs?
    - any pair programming that would be helpful?
 
-## 4. Ready with client demo(s)?
+## 5. Ready with client demo(s)?
 
 
-## 5. Other items
+## 6. Other items
 
  
 
