@@ -27,6 +27,7 @@ We meet with the **client** every other week. (That's as often as her schedule c
 
 - [HIPS - Payment Processing Services](https://github.com/AgileVentures/shf-project/wiki/HIPS-Overview)
   - [Notes related to payment processing](https://github.com/AgileVentures/shf-project/wiki/Notes-related-to-payment-processing)
+  - [HIPS Example Code - using the "Checkout-API"](https://github.com/AgileVentures/shf-project/wiki/HIPS-example-code---using-the-%22Checkout-API%22)
 
 ### SHF Business: Goals, Rules, Decisions, Features
 
