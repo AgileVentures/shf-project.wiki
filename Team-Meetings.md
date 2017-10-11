@@ -22,11 +22,15 @@ _Note items for discussion and put them in the "parking lot"_
    - ex: [Send applicant 'rejected' notification](https://www.pivotaltracker.com/story/show/133951445)
 
 
+- [Ashley] We should vote on this feature since it is high priority: [Admin must be able to edit user information of all users](https://www.pivotaltracker.com/story/show/151866207)
+
 
 ### Any BLOCKERs?
    - any pair programming that would be helpful?
 
 ## 5. Ready with client demo(s)?
+
+(next client meeting: Wednesday Oct 18)
 
 
 ## 6. Other items
