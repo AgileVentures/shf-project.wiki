@@ -1,5 +1,5 @@
 
-### 18 October, 2017
+**18 October, 2017**
 
 ### 1. Review of current Sprint (sprint 26)
 
