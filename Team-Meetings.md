@@ -1,5 +1,5 @@
 
-### Agenda for 12 October, 2017 (sprint 27)  
+### Agenda for 12 October, 2017 (sprint 26)  
 
 
 ## 1. Scrum
