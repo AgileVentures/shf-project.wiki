@@ -6,6 +6,7 @@
 
 #### Current Sprint: _Sprint 26_  _(ends 16 Oct)_
    
+- Next [Team Meeting](https://github.com/AgileVentures/shf-project/wiki/Team-Meetings) on our regular schedule of every Monday and Thursday at 16:30 UTC
 
 ---
 
