@@ -4,7 +4,7 @@
 **Tuesday, October 18, 2017 17:00 UTC (= 20:00 Stockholm time)**
 
 
-#### Current Sprint: _Sprint 25_  _(ends  29 Sept)_
+#### Current Sprint: _Sprint 26_  _(ends 16 Oct)_
    
 
 ---
