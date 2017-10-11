@@ -24,6 +24,8 @@ _Note items for discussion and put them in the "parking lot"_
 
 - [Ashley] We should vote on this feature since it is high priority: [Admin must be able to edit user information of all users](https://www.pivotaltracker.com/story/show/151866207)
 
+- [Ashley] I can do a quick demo of the Danger gem.  (low priority; could do another day, etc.)
+
 
 ### Any BLOCKERs?
    - any pair programming that would be helpful?
