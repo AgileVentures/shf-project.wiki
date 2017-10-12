@@ -1,31 +1,56 @@
 _(This is the beginning of trying to capture background and stories and info about classes, events, in DinKurs integration.  Any rough thoughts are welcome!  We'll start to organize it as patterns and ideas emerge.)_
 
+Background
+----------
 
-SHF Members and Companies offer classes and events for dog owners.  Some of these are in DinKurs.se, a website for managing and offering events (including getting payments, etc.)  SHF members get a discount with DinKurs.se, so many of them use it.  
+SHF Members and Companies offer classes and events for dog owners.  
 
-SHF members want the SHF website to be the _one site_ where dog owners can come and search for _events_ (in addition to searching for companies and skills offered).  
+Since a few years back DinKurs is giving members a substantial discount to use their event-managing system  (including getting payments, etc.). The board would like to honour this discount by making it super-easy for our members to display the classes listed there on their company page. And later also have them searchable by topic or location. 
 
-Some members and companies use DinKurs.se, but some don't. 
+This also adds great value for the members, it is in itself a reason to want to be member. 
 
-A great value for SHF members!
+The vision
+----------
+
+The SHF website should be the _one site_ where dog owners can come and search for _events_ (in addition to searching for companies and skills offered) held by dog companies ruled by ethics.  
 
 
-since SHF members get a discount with using DinKurs, many use it.  but not all
-
-
-if they have an event in Dinkurs, it shows up on their company page in SHF
 
 visitors can search for them in SHF ex: search for all "nose work" ('tracking') events
 
 
-(DogMap) site tried to do this
+The market
+----------
+hundkartan.se tried to be such a place, but they list many many things. And are funded by advertising.  
+(It seems nobody has listed any classes with them:
+https://hundkartan.se/Hundkurser
+But they have quite a few in the "doggie day care" category:
+https://hundkartan.se/Kronoberg/hunddagis )
+So SHF would be the first place to list ethically good dog businesses and their events. 
 
-If someone does not have a Dinkurs account, they should be able to schedule an event in the SHF system.  
-  - so SHF will need to model "events" - a name, description, location, cost, etc etc.
+The system
+----------
 
-
-Maybe send out email to SHF members telling them that we're starting work on this, and so the first part is understanding what they want:  Ask them to send us their wish lists for this.  
-  - and perhaps we can get a user or 2 willing to work/talk with us on this as we develop user stories and features
+So, the system should pull in and list things from DinKurs xml, but if someone does not have a Dinkurs account, they should be able to schedule an event in the SHF system.  
+Needing to be listed: 
+ - Event Fee 
+ - Start Date: YYYY-MM-DD
+ - Event Infotext: "Text about the event, can be really long, see
+ http://dinkurs.se/appliance/?event_id=48687"  Need to figure out how  to do then..  
+ - Sign up link/button:
+   http://dinkurs.se/appliance/?event_id=48687&action=apply
+ - Location (infered from company or gotten from xml)
+ - Event Type (if it does not already exist, perhaps we can talk to them about adding that?)
+   
+Ask the users
+----------
+Maybe send out email to the members telling them that we're starting work on this, and so the first part is understanding what they want:  Ask them to send us their wish lists for this.  
+ - and perhaps we can get a user or 2 willing to work/talk with us on this as we develop user stories and features. 
  
-
+**What I (thesuss) see as a progression is:** 
+ 1) Set up the event system for manually entered events and listing them on their company page 
+ 2) Let the member hide/show events (toggle button?)
+ 3) Make a field on (for example) edit company page and grab data from din-kurs xml when such a code ("yFKGQJ") is entered. 
+ 4) create a list and search-function for events on a separate page
+ 5) combine the page of find company and find class in an elegant manner. May require mockups.
 
