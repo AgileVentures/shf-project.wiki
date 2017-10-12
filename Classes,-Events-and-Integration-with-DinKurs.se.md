@@ -14,9 +14,10 @@ The vision
 
 The SHF website should be the _one site_ where dog owners can come and search for _events_ (in addition to searching for companies and skills offered) held by dog companies ruled by ethics.  
 
+Visitors can for example search for all 'agility' events in the country, or in their city or even in their neighborhood. Or list all classes within a 5km radius. Or 10k. 
 
+For the Future: Have a setting that is "reachable by public transportation" yes or no. 
 
-visitors can search for them in SHF ex: search for all "nose work" ('tracking') events
 
 
 The market
