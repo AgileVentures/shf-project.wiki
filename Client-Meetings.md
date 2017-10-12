@@ -14,6 +14,9 @@
 
 ### 4. Review "new" client experiences, issues discovered, etc.
 
+user feedback:   Having Dinkurs integration is important!
+
+
 
 ### 5. Confirm date and time for next client meeting
   - *Tuesday, October 31, 2017 17:00 UTC (= 20:00 Stockholm time) ?*
