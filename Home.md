@@ -9,6 +9,18 @@
 - Next [Team Meeting](https://github.com/AgileVentures/shf-project/wiki/Team-Meetings) on our regular schedule of every Monday and Thursday at 16:30 UTC
 
 ---
+Contents:
+
+- [Developing and Contributing](#developing-and-contributing)
+- [Meeting Agendas and Notes](#meeting-agendas-and-notes)
+- [Partners](#partners)
+- []()
+- []()
+- []()
+- []()
+
+---
+
 
 ### Developing and Contributing
 - Working with Git and Github
