@@ -13,6 +13,12 @@ _Note items for discussion and put them in the "parking lot"_
 - [Ashley]: can we close  [When Admin approves memberApp, do they still need to edit it for the member number?](https://www.pivotaltracker.com/story/show/151274716) ?  Seems that we have this handled for now.  If we want a different UI/view for the admin, can we create a specific _user story_ describing that?  
 
 
+- Patrick: talked about what he's learning in HIPS.
+  - how does SHF handle VAT?
+   ans:  Don't think SHF does.  (non -profit).
+
+
+
 
 ## 4. Current Sprint Work: Review outstanding stories/chores/bugs
 
