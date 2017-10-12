@@ -10,6 +10,8 @@
 
 ### 3. Questions for Client
 
+- Do have 'enough' functionality for Membership Applications now?  (so it becomes lower priority now)
+
 
 
 ### 4. Review "new" client experiences, issues discovered, etc.
