@@ -1,4 +1,4 @@
-### Important Upcoming Events:
+## Important Upcoming Events:
 
 - Next **[Client review meeting](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)**:   
 **Tuesday, October 18, 2017 17:00 UTC (= 20:00 Stockholm time)**
@@ -9,16 +9,39 @@
 - Next [Team Meeting](https://github.com/AgileVentures/shf-project/wiki/Team-Meetings) on our regular schedule of every Monday and Thursday at 16:30 UTC
 
 ---
-Contents:
+## Contents 
+
+ _(There are more docs and info in the other wiki pages)_:
 
 - [Developing and Contributing](#developing-and-contributing)
 - [Meeting Agendas and Notes](#meeting-agendas-and-notes)
+  - client and team meeting agendas and notes
 - [Partners](#partners)
-- []()
-- []()
-- []()
-- []()
+  - HIPS
+- [SHF Business Goals, Rules, Decisions, Features](#shf-business-goals-rules-decisions-features)
+  - Major SHF Areas of Functionality
+  - SHF Business Goals, Rules, and Decisions
+  - Payment Services Providers - Discussion Topics
+  - Classes, Events, and Integration with DinKurs.se
+- [Design Considerations - discussions and decisions](#design-considerations---discussions-and-decisions)
+  - Addresses and Geolocation 
+  - MembershipApplication State Diagram and Transition Table
+  - Addresses that SHF needs and defaults for the UI
+  - Emails Sent When a Membership Application changes
+  - etc
+- [Production configuration](#production-configuration)
+- [How-tos:](#how-tos)
+  - I18n and localizing
+  - add JS paienation to a view
+  - working with postgres: on heroku, setting locale (for correct sorting)
+  - heroku
+  - etc.
+- [Resources:](#resources)
+  - mapping and geolocating
+  - security
+  - etc.
 
+---
 ---
 
 
