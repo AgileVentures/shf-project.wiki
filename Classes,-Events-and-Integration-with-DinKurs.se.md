@@ -44,8 +44,7 @@ Needing to be listed:
    
 Ask the users
 ----------
-Maybe send out email to the members telling them that we're starting work on this, and so the first part is understanding what they want:  Ask them to send us their wish lists for this.  
- - and perhaps we can get a user or 2 willing to work/talk with us on this as we develop user stories and features. 
+Maybe send out email to the members telling them that we're starting work on this, and so the first part is understanding what they want:  Ask them to send us their wish lists for this. And perhaps we can get a user or 2 willing to work/talk with us on this as we develop user stories and features. 
  
 **What I (thesuss) see as a progression is:** 
  1) Set up the event system for manually entered events and listing them on their company page 
