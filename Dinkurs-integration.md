@@ -16,3 +16,9 @@ visitors can search for them in SHF ex: search for all "nose work" ('tracking') 
 
 
 (DogMap) site tried to do this
+
+If someone does not have a Dinkurs account, they should be able to schedule an event in the SHF system.  
+  - so SHF will need to model "events" - a name, description, location, cost, etc etc.
+
+
+
