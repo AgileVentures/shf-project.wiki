@@ -49,7 +49,7 @@ Maybe send out email to the members telling them that we're starting work on thi
  
 **What I (thesuss) see as a progression is:** 
  1) Set up the event system for manually entered events and listing them on their company page 
- 2) Let the member hide/show events (toggle button?)
+ 2) Let the member hide/show individual events (toggle button?)
  3) Make a field on (for example) edit company page and grab data from din-kurs xml when such a code ("yFKGQJ") is entered. 
  4) create a list and search-function for events on a separate page
  5) combine the page of find company and find class in an elegant manner. May require mockups.
