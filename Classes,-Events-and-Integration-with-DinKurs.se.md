@@ -33,7 +33,7 @@ The system
 ----------
 
 So, the system should pull in and list things from DinKurs xml, but if someone does not have a Dinkurs account, they should be able to schedule an event in the SHF system.  
-Needing to be listed: 
+Required fields: 
  - Event Fee 
  - Start Date: YYYY-MM-DD
  - Event Infotext: "Text about the event, can be really long, see
@@ -41,7 +41,17 @@ Needing to be listed:
  - Sign up link/button:
    http://dinkurs.se/appliance/?event_id=48687&action=apply
  - Location (infered from company or gotten from xml)
- - Event Type (if it does not already exist, perhaps we can talk to them about adding that?)
+ - Event Type (Possible Choices:)
+   > Föreläsning                                   
+   > Klass                                            
+   > Konferens / Möte 
+   > Seminarie
+   > Teater / Konsert
+   > Tävling / Match 
+   > Undervisning 
+   > Utbildning / Certifiering 
+   > Workshop
+   > Övrigt                                          
 
 User finds their company-key easily on this page:
 https://dinkurs.se/admin/?form=company_info&function=company&action=load
