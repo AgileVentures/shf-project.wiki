@@ -42,6 +42,10 @@ Needing to be listed:
    http://dinkurs.se/appliance/?event_id=48687&action=apply
  - Location (infered from company or gotten from xml)
  - Event Type (if it does not already exist, perhaps we can talk to them about adding that?)
+
+User finds their company-key easily on this page:
+https://dinkurs.se/admin/?form=company_info&function=company&action=load
+One gets there from "settings-wheel" to "Ändra företagsuppgifter"
    
 Ask the users
 ----------
