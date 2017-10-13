@@ -42,16 +42,16 @@ Required fields:
    http://dinkurs.se/appliance/?event_id=48687&action=apply
  - Location (infered from company or gotten from xml)
  - Event Type (Possible Choices:)
-   > Föreläsning                                   
-   > Klass                                            
-   > Konferens / Möte 
-   > Seminarie
-   > Teater / Konsert
-   > Tävling / Match 
-   > Undervisning 
-   > Utbildning / Certifiering 
-   > Workshop
-   > Övrigt                                          
+   - Föreläsning                                   
+   - Klass                                            
+   - Konferens / Möte 
+   - Seminarie
+   - Teater / Konsert
+   - Tävling / Match 
+   - Undervisning 
+   - Utbildning / Certifiering 
+   - Workshop
+   - Övrigt                                          
 
 User finds their company-key easily on this page:
 https://dinkurs.se/admin/?form=company_info&function=company&action=load
