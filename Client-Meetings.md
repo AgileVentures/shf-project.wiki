@@ -10,13 +10,23 @@
 
 ### 3. Questions for Client
 
-- Do have 'enough' functionality for Membership Applications now?  (so it becomes lower priority now)
+- Payment Processing
+
+- DinKurs - Susanna started documenting info
+
 
 - Renewing:
    - current rule:  everyone is renewed at "Annual meeting" time
 
    - we now have the ability to do member renewals on their exact renewal date ( = when they were approved)
       - does SHF, as an organization, want to rethink their renewal bylaws?  ( = better for the members, more complicated, but doable)
+
+
+-  Priorities
+   - Need to review the project priorities since we're getting to the end of the first version of implenting Emails.
+       - Payments are started
+       - DinKurs
+
 
 
 ### 4. Review "new" client experiences, issues discovered, etc.
