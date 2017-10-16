@@ -13,15 +13,19 @@
 - Payment Processing
 
 
--  Priorities
-   - Need to review the project priorities since we're getting to the end of the first version of implenting Emails.
+-  Priorities  
+   - Need to review the project priorities since we seem to have the core of Membership Application submission/approval done and we're getting to the end of the first version of implementing Emails.
+    - our document with the major areas: (Major SHF Functionality in Priority Order)[]https://github.com/AgileVentures/shf-project/wiki/Major-SHF-Functionality-in-Priority-Order
        - Payments are started
-       - DinKurs
+       - members want DinKurs integration  (we had that as a really _low_ priority, but now it seems more important)
 
 
 
 
-- DinKurs - Susanna started documenting info
+
+- DinKurs - Susanna started documenting (Classes, Events, and Integration with Dinkurs)[https://github.com/AgileVentures/shf-project/wiki/Classes,-Events-and-Integration-with-DinKurs.se]
+  - are there other SHF members that could be asked to help develop the ideas/wants/needs and to help test out ideas?
+
 
 
 - Renewing:  
