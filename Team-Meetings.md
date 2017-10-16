@@ -2,29 +2,29 @@
 ### Agenda for 19 October, 2017 (sprint 26)  
 
 
-## 1. Scrum
+### 1. Scrum
 
 _Note items for discussion and put them in the "parking lot"_
 
-## 2. Parking lot items
+### 2. Parking lot items
 
-## 3. Review finished/delivered stories/chores/bugs** - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+### 3. Review finished/delivered stories/chores/bugs** - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
 
 
-## 4. Current Sprint Work: Review outstanding stories/chores/bugs
+### 4. Current Sprint Work: Review outstanding stories/chores/bugs
 
 - [Ashley] quick demo of the Danger gem.  
 
 
-### Any BLOCKERs?
+#### Any BLOCKERs?
    - any pair programming that would be helpful?
 
-## 5. Ready with client demo(s)?
+### 5. Ready with client demo(s)?
 
 (next client meeting: ...)
 
 
-## 6. Other items
+### 6. Other items
 
  
 
@@ -35,16 +35,16 @@ _Note items for discussion and put them in the "parking lot"_
 ### Agenda for 16 October, 2017 (sprint 26)  
 
 
-## 1. Scrum
+### 1. Scrum
 
 _Note items for discussion and put them in the "parking lot"_
 
-## 2. Parking lot items
+### 2. Parking lot items
 
-## 3. Review finished/delivered stories/chores/bugs** - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+### 3. Review finished/delivered stories/chores/bugs** - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
 
 
-## 4. Current Sprint Work: Review outstanding stories/chores/bugs
+### 4. Current Sprint Work: Review outstanding stories/chores/bugs
 
 - Patrick demoed his work with HIPS
 
@@ -57,15 +57,15 @@ _Note items for discussion and put them in the "parking lot"_
 
 
 
-### Any BLOCKERs?
+#### Any BLOCKERs?
    - any pair programming that would be helpful?
 
-## 5. Ready with client demo(s)?
+### 5. Ready with client demo(s)?
 
 (next client meeting: Wednesday Oct 18)
 
 
-## 6. Other items
+### 6. Other items
 
  
 
