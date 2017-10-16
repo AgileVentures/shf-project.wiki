@@ -5,12 +5,15 @@
 
 #### Demos:
 
+- Company email address cannot be deleted (Patrick)
+
+- Payment Processing (Patrick)
+
+
 
 ### 2. Review work-in-process and plan for next sprint (27)
 
 ### 3. Questions for Client
-
-- Payment Processing
 
 
 -  Priorities  
