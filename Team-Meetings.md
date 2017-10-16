@@ -1,4 +1,77 @@
 
+### Agenda for 19 October, 2017 (sprint 26)  
+
+
+## 1. Scrum
+
+_Note items for discussion and put them in the "parking lot"_
+
+## 2. Parking lot items
+
+## 3. Review finished/delivered stories/chores/bugs** - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+
+
+## 4. Current Sprint Work: Review outstanding stories/chores/bugs
+
+- [Ashley] quick demo of the Danger gem.  
+
+
+### Any BLOCKERs?
+   - any pair programming that would be helpful?
+
+## 5. Ready with client demo(s)?
+
+(next client meeting: ...)
+
+
+## 6. Other items
+
+ 
+
+---
+
+
+
+### Agenda for 16 October, 2017 (sprint 26)  
+
+
+## 1. Scrum
+
+_Note items for discussion and put them in the "parking lot"_
+
+## 2. Parking lot items
+
+## 3. Review finished/delivered stories/chores/bugs** - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+
+
+## 4. Current Sprint Work: Review outstanding stories/chores/bugs
+
+- Patrick demoed his work with HIPS
+
+- We'll talk about "should chores and bugs be given points in PivotalTracker?" on Thursday
+
+- we should tag items in PivotalTracker to make it easy for people to jump in find something to work on:
+    - people that have experience with Ruby, Rails, etc. but no knowledge of the domain
+    - people that are novices to Ruby, Rails, etc. and no knowledge of the domain
+
+
+
+
+### Any BLOCKERs?
+   - any pair programming that would be helpful?
+
+## 5. Ready with client demo(s)?
+
+(next client meeting: Wednesday Oct 18)
+
+
+## 6. Other items
+
+ 
+
+---
+
+
 ### Agenda for 12 October, 2017 (sprint 26)  
 
 
