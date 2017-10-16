@@ -3,9 +3,11 @@ _last updated: 17 April 2017_
 # SHF Project Major Areas
 
 
-These are mostly areas covering the main functionality of the SHF system. They are in no particular order.  This is a rough list right now; we'll refine it as we review it.
+These are the areas covering the main functionality of the SHF system. They are priority order (most important at the top, least important at the bottom).  
 
-We should review this list to see if we are missing any major areas.  We can use this to help us organize the user stories in PivotalTracker (we can label/tag/categorize the stories with these areas), and to help us define milestones (major tasks that usually span many weeks) and set priorities.
+We should periodically review this list to see if we are missing any major areas.
+
+  We can use this to help us organize the user stories in PivotalTracker (we can label/tag/categorize the stories with these areas), and to help us define milestones (major tasks that usually span many weeks) and set priorities.
 
 
 ### 1. Managing Membership Status
