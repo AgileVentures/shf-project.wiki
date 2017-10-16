@@ -12,6 +12,11 @@
 
 - Do have 'enough' functionality for Membership Applications now?  (so it becomes lower priority now)
 
+- Renewing:
+   - current rule:  everyone is renewed at "Annual meeting" time
+
+   - we now have the ability to do member renewals on their exact renewal date ( = when they were approved)
+      - does SHF, as an organization, want to rethink their renewal bylaws?  ( = better for the members, more complicated, but doable)
 
 
 ### 4. Review "new" client experiences, issues discovered, etc.
