@@ -8,7 +8,12 @@ _Note items for discussion and put them in the "parking lot"_
 
 ### 2. Parking lot items
 
-### 3. Review finished/delivered stories/chores/bugs** - mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees
+### 3. Review finished/delivered stories/chores/bugs
+
+   **mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees**
+
+
+  - 
 
 
 ### 4. Current Sprint Work: Review outstanding stories/chores/bugs
