@@ -1,0 +1,14 @@
+## Status Transition Table - SHF Payment and HIPS Order
+
+An SHF Payment instance is the counterpart of a HIP Order.  Thus, the status changes of each will be in tandem.
+In fact - other than the initial payment status (`created`) - payment status is _identical_ to the corresponding order status that is visible to us.
+
+The table below is based upon the use of the "Checkout API" integration with HIPS. One result of this is that we should not expect to see HIPS invoke the `user_return_url_on_fail` redirect, based on current HIPS processing (although this might change in the future).
+
+| Current Status | Action | New Status
+--- | --- | ---
+`nil` | User clicks "Pay Membership Fee" link.  A new Payment instance is created, and an order create request is issued to HIPS. | `created`
+`created` | HIPS create returns `success` status and the order. User is presented with the HIPS checkout form. | `pending`
+`pending` | User successfully completes payment, HIPS redirects user to `user_return_url_on_success`. | `success`
+`pending` | User does not complete payment (abandons checkout).  No further payment processing occurs on SHF side. | `pending`
+
