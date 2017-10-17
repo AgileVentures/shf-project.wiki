@@ -13,3 +13,4 @@ The table below is based upon the use of the "Checkout API" integration with HIP
 4 | `pending` | User does not complete payment (abandons checkout). | `pending`
 5 | `pending` | User sees `pending` payment on their account page, clicks link to continue payment.  This time, payment is successful - see step 3. | `success` |
 
+Note that we are _not_ using any HIPS webhooks (`webhook_url`) to be notified of order status changes, since there is no need for that given the simple transition scheme above.  That is, the "Checkout API" presents a simple interface to us that hides complexity (and other order status changes) that we don't need to be concerned with.
