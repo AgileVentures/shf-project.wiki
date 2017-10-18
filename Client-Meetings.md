@@ -11,9 +11,10 @@ Notes from client meeting:
     - Want to accommodate credit card, Swish and invoicing.
     - Agreed that we need an "Account" structure to manage payments, renewals and (very important) explicitly show the user their paid-up status when they come back from the HIPS payment form.
     - Correction on "early" membership fee - this is only for new members, and allows a member who pays on or after October to have the remaining months of the current year for free (that is, they pay for next year, and become a member in the current year).
----
 
 3. Bella agree that the two leading priorities right now are 1) payments and 2) Dinkurs integration.
+
+---
 
 ### 1. Review of current Sprint (sprint 26)
 
