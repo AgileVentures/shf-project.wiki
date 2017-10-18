@@ -1,6 +1,20 @@
 
 **18 October, 2017**
 
+---
+Notes from client meeting:
+
+1. Bella accepted this story: https://www.pivotaltracker.com/story/show/151803266
+
+2. Payments Processing
+    - Bella agreed with moving forward on this with the goal of putting it in place by end of year.  
+    - Want to accommodate credit card, Swish and invoicing.
+    - Agreed that we need an "Account" structure to manage payments, renewals and (very important) explicitly show the user their paid-up status when they come back from the HIPS payment form.
+    - Correction on "early" membership fee - this is only for new members, and allows a member who pays on or after October to have the remaining months of the current year for free (that is, they pay for next year, and become a member in the current year).
+---
+
+3. Bella agree that the two leading priorities right now are 1) payments and 2) Dinkurs integration.
+
 ### 1. Review of current Sprint (sprint 26)
 
 #### Demos:
