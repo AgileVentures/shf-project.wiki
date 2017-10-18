@@ -1,5 +1,3 @@
-_(This is the beginning of trying to capture background and stories and info about classes, events, in DinKurs integration.  Any rough thoughts are welcome!  We'll start to organize it as patterns and ideas emerge.)_
-
 Background
 ----------
 
