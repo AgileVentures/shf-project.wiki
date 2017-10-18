@@ -1,5 +1,5 @@
 
-### Agenda for 19 October, 2017 (sprint 26)  
+### Agenda for 19 October, 2017 (sprint 27)  
 
 
 ### 1. Scrum
@@ -7,6 +7,10 @@
 _Note items for discussion and put them in the "parking lot"_
 
 ### 2. Parking lot items
+
+  - [Ashley] We now  have enough important functionality that we need a way to _notify the main SHF administrator (owner?) and developers if something goes wrong._  We can do this with the ExceptionNotification gem.  We have to decide _what ways should the main SHF admin and developers be notified?_ and set those up.  (Email, Slack, ... ?)
+
+
 
 ### 3. Review finished/delivered stories/chores/bugs
 
