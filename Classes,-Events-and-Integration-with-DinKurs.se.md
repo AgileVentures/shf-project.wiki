@@ -6,6 +6,8 @@
 - [Vision](#the-vision)
 - [Market / Opportunity](#the-market)
 - [The System (description)](#the-system)
+- [Possible Path](#possible-path-thesuss)
+- [Ask the users to be involved](#ask-the-users-to-be-involved)
 
 
 **User Stories**
@@ -98,12 +100,13 @@ Maybe send out email to the members telling them that we're starting work on thi
  
 
 ---
+---
 
 ## User Stories
 
 These are possible user stories.  These are here so that conversations can be had, and then so these can be changed and added to and deleted.
 
-
+---
 
 ### SHF is the major place where dog owners come to search for dog events by ethical dog companies
 
