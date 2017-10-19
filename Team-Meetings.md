@@ -9,7 +9,15 @@ _Note items for discussion and put them in the "parking lot"_
 ### 2. Parking lot items
 
   - [Ashley] We now  have enough important functionality that we need a way to _notify the main SHF administrator (owner?) and developers if something goes wrong._  We can do this with the ExceptionNotification gem.  We have to decide _what ways should the main SHF admin and developers be notified?_ and set those up.  (Email, Slack, ... ?)
+    - Ashley will talk with Susanna (thesuss) about what email address(es) to use, maybe setting up Slack for SHF, etc.
 
+ - [Patrick] Working on Payment Processing and HIPS: will close the current Spike PR since that learning/investigation is 'done'.  Will open PRs and mark them as WIP as needed.  This is the start of a major piece of functionality.  May deploy some foundation pieces might not have a way to be 'used' and then build on them as models, etc., are developed.
+
+- [Robert] Need to clarify the business rules and models for a Membership Application, Company, and Person.  (Grew out of thinking more deeply about MembershipApplications and Companies and pushing beyond the simple way of modeling things we've had with MembershipApplication.)
+   - What is the relationship between a single MembershipApplication and a Company?  
+   - Is the missing piece an "Employee" model?  (a User can be an Employee for many Companies and thus have many and different "BusinessCategories" (skills) for each different company?  And thus a User can have one MembershipApplication (to SHF) and yet still be involved with many different Companies via their Employee role?  
+
+- We'll discuss assigning points to chores and bugs in PivotalTracker
 
 
 ### 3. Review finished/delivered stories/chores/bugs
@@ -17,12 +25,15 @@ _Note items for discussion and put them in the "parking lot"_
    **mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees**
 
 
-  - 
+  - Ashley will deploy to production immediately after this meeting so the Patricks Hotfix PR #387 _(In address "edit" view, hide tooltip if address != mail)_ can go live 
 
 
 ### 4. Current Sprint Work: Review outstanding stories/chores/bugs
 
-- [Ashley] quick demo of the Danger gem.  
+- [Ashley] quick demo of the Danger gem.  Anyone interested in seeing how the Danger gem can work and how to set it up can talk with Ashley and set up a time to do a HangOut/pair programming.
+
+- Ashley wrote up some possible User Stories on the [Classes, Events, and Integration with Dinkurs](https://github.com/AgileVentures/shf-project/wiki/Classes,-Events-and-Integration-with-DinKurs.se) wiki page so that we can start talking about them.
+
 
 
 #### Any BLOCKERs?
@@ -35,7 +46,24 @@ _Note items for discussion and put them in the "parking lot"_
 
 ### 6. Other items
 
- 
+### PivotalTracker:  Shall we Assign Bugs and Chores Points?
+
+We decided that **we _will assign points to bugs and chores in PivotalTracker._**
+
+  This is a bigger issue because once you change this setting in PivotalTracker, there is no way to go back to _not_ assigning points to chores and bugs.  (You cannot revert or 'unset' this.)
+
+- **We will use PivotalTrackers Automatic Planning** and watch and learn how it does Velocity (capacity) planning. 
+
+- We now must vote on a lot more things!  We will learn how this affects us as a team (is it a giant bottleneck or not such a big deal?) and adjust
+
+- We will **use the AsyncVoter in Slack** so that points can be assigned as quickly as possible (to handle all of our timezone and time-commitment variations)
+
+- If you need to start work on something (ex: because bugs need to be handled quickly), then **assign it ZERO (0) points so that you can "Start" it in PivotalTracker.**
+  - This way you will not influence other people's votes what points they think should be assigned
+  - Not such a big deal with chores and bugs, since the person working on it probably _does_ really know how much effort is required
+  - this is the tension between working on "push" Kanban-type capacity planning and "pull" type planning; in real life, you have both
+
+
 
 ---
 
