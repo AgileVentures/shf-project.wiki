@@ -1,4 +1,16 @@
-Background
+
+Contents
+
+Background, vision, and overall description
+
+User Stories
+
+
+---
+
+
+
+## Background
 ----------
 
 SHF Members and Companies offer classes and events for dog owners.  
@@ -7,7 +19,7 @@ Since a few years back DinKurs is giving members a substantial discount to use t
 
 This also adds great value for the members, it is in itself a reason to want to be member. 
 
-The vision
+## The vision
 ----------
 
 The SHF website should be the _one site_ where dog owners can come and search for _events_ (in addition to searching for companies and skills offered) held by dog companies ruled by ethics.  
@@ -18,7 +30,7 @@ For the Future: Have a setting that is "reachable by public transportation" yes 
 
 
 
-The market
+## The market
 ----------
 hundkartan.se tried to be such a place, but they list many many things. And are funded by advertising.  
 (It seems nobody has listed any classes with them:
@@ -27,7 +39,7 @@ But they have quite a few in the "doggie day care" category:
 https://hundkartan.se/Kronoberg/hunddagis )
 So SHF would be the first place to list ethically good dog businesses and their events. 
 
-The system
+## The system
 ----------
 
 So, the system should pull in and list things from DinKurs xml, but if someone does not have a Dinkurs account, they should be able to schedule an event in the SHF system.  
@@ -55,7 +67,7 @@ User finds their company-key easily on this page:
 https://dinkurs.se/admin/?form=company_info&function=company&action=load
 One gets there from "settings-wheel" to "Ändra företagsuppgifter"
    
-Ask the users
+## Ask the users
 ----------
 Maybe send out email to the members telling them that we're starting work on this, and so the first part is understanding what they want:  Ask them to send us their wish lists for this. And perhaps we can get a user or 2 willing to work/talk with us on this as we develop user stories and features. 
  
@@ -65,4 +77,28 @@ Maybe send out email to the members telling them that we're starting work on thi
  3) Make a field on (for example) edit company page and grab data from din-kurs xml when such a code ("yFKGQJ") is entered. 
  4) create a list and search-function for events on a separate page
  5) combine the page of find company and find class in an elegant manner. May require mockups.
+
+
+---
+
+## User Stories
+
+### Member Enters Info about an Event They're Offering 
+As a member
+So that I can reach as many potential customers/clients as possible
+I want to have information about my upcoming event be shown on the SHF site
+
+#### Different Scenarios:
+1. I have all of the information about my event
+2. I have some of the information and want to enter that now, but don't want the information published yet
+3. I have some of the information and want to enter that now and _do_ want the information published, with some indicator or words that "more information will be coming"
+
+### Member Sets an Event as "not published"
+As a member
+So that I can control whether or not information for one of my events is shown on the SHF site,
+I need to be able to set an event to "published" or "not published"
+
+- Scenario:  set a "publish on" date
+- Scenario: set a "unpublish on" date
+
 
