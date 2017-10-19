@@ -93,6 +93,7 @@ Maybe send out email to the members telling them that we're starting work on thi
 ## User Stories
 
 ### SHF is the major place where dog owners come to search for dog events by ethical dog companies
+
 As an organization
 Because there is no other single place where dog owners can search for dog events in Sweden,
 especially for _ethical_ dog companies,
@@ -100,6 +101,7 @@ And because DinKurs provides a discount to SHF members so many of them use it,
 to make the SHF site more valuable for members by bringing more site visitors to their pages,
 Sveriges Hundföretagare should let members enter and manage event information, including connecting to DinKurs
 so that dog owners can find and search for the events.
+
 ---
 
 ### Member Enters Info about an Event They're Offering 
