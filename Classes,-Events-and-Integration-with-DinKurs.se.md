@@ -21,6 +21,8 @@
 - [SHF Home/Landing page lists upcoming events](#shf-home-page-lists-upcoming-events)
 - [SHF Home/Landing page has featured upcoming events](#shf-homelanding-page-lists-featured-upcoming-events)
 - [Events are Shown in multiple forms: text lists and calendars](#events-are-shown-in-multiple-forms-text-lists-and-on-calendars)
+- [Member Enters their DinKurs company id so their DinKurs events can be displayed in SHF](#member-enters-their-dinkurs-company-id-so-they-can-display-their-dinkurs-events-in-shf)
+- [Member sets their DinKurs Events as published or not on SHF site](#member-sets-their-dinkurs-events-as-published-or-not-published-on-the-shf-site)
 
 ---
 
