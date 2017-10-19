@@ -124,7 +124,7 @@ I need to be able to set an event to "published" or "not published"
 - Scenario: set a "unpublish on" date
 ---
 
-### Visitor Searches for an event based criteria
+### Visitor Searches for an event based on criteria
 As a visitor
 So that I can find exactly what I need for myself and my dog(s)
 I need to be able to set criteria/filters when searching events
