@@ -12,7 +12,12 @@
 - [SHF is the major place where dog owners come and search for dog events](#shf-is-the-major-place-where-dog-owners-come-to-search-for-dog-events-by-ethical-dog-companies)
 - [Member Enters info about an event they're offering](#member-enters-info-about-an-event-theyre-offering)
 - [Member Sets and event as published or not, and when](#member-sets-an-event-as-published-or-not-published-and-when)
-- []()
+- [Visitor searches for an event based on criteria](#visitor-searches-for-an-event-based-criteria)
+- [Visitor browses through all events](#visitor-browses-through-all-events)
+- [Visitor can browse through past events](#visitor-can-browse-through-past-events)
+- [Visitor can sign up to be notified about event updates](#visitor-can-sign-up-to-be-notified-about-changes-to-event-information)
+- [SHF Home/Landing page lists upcoming events](#shf-home-page-lists-upcoming-events)
+- [SHF Home/Landing page has featured upcoming events](#shf-homelanding-page-lists-featured-upcoming-events)
 
 
 ---
@@ -152,6 +157,12 @@ So that I know if information about an upcoming event is added or updated,
 And so that SHF Members (the event organizer/owner) sees tangible evidence that the SHF site is providing them with some business leads,
 I want to be able to sign up to get an email when info for an event changes.
 
+---
+### Events are shown in multiple forms: text lists and on calendars 
+As a visitor
+So that I can see events in the way that works best for me
+And because some people deal with one format better than another, or might want one format in a certain context,
+Display events in both a text format and a calendar format (and any other formats that prove helpful)
 
 ---
 
