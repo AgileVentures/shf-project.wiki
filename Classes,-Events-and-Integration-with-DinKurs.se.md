@@ -18,7 +18,7 @@
 - [Visitor can sign up to be notified about event updates](#visitor-can-sign-up-to-be-notified-about-changes-to-event-information)
 - [SHF Home/Landing page lists upcoming events](#shf-home-page-lists-upcoming-events)
 - [SHF Home/Landing page has featured upcoming events](#shf-homelanding-page-lists-featured-upcoming-events)
-
+- [Events are Shown in multiple forms: text lists and calendars](#events-are-shown-in-multiple-forms-text-lists-and-on-calendars)
 
 ---
 
