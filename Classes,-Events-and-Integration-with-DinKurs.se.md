@@ -81,11 +81,10 @@ User finds their company-key easily on this page:
 https://dinkurs.se/admin/?form=company_info&function=company&action=load
 One gets there from "settings-wheel" to "Ändra företagsuppgifter"
    
-## Ask the users
-----------
-Maybe send out email to the members telling them that we're starting work on this, and so the first part is understanding what they want:  Ask them to send us their wish lists for this. And perhaps we can get a user or 2 willing to work/talk with us on this as we develop user stories and features. 
- 
-**What I (thesuss) see as a progression is:** 
+
+## Possible Path [thesuss]:
+--------------
+
  1) Set up the event system for manually entered events and listing them on their company page 
  2) Let the member hide/show individual events (toggle button?)
  3) Make a field on (for example) edit company page and grab data from din-kurs xml when such a code ("yFKGQJ") is entered. 
@@ -93,9 +92,18 @@ Maybe send out email to the members telling them that we're starting work on thi
  5) combine the page of find company and find class in an elegant manner. May require mockups.
 
 
+## Ask the users to be involved
+----------
+Maybe send out email to the members telling them that we're starting work on this, and so the first part is understanding what they want:  Ask them to send us their wish lists for this. And perhaps we can get a user or 2 willing to work/talk with us on this as we develop user stories and features. 
+ 
+
 ---
 
 ## User Stories
+
+These are possible user stories.  These are here so that conversations can be had, and then so these can be changed and added to and deleted.
+
+
 
 ### SHF is the major place where dog owners come to search for dog events by ethical dog companies
 
