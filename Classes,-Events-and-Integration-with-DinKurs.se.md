@@ -185,5 +185,16 @@ Maybe members can buy a 'featured spot' for their upcoming event (like buying an
 
 ---
 
+### Member Enters their DinKurs company ID so they can display their DinKurs events in SHF
+As a Member 
+So that I can take advantage of the events I've already entered in DinKurs
+And so the SHF site can be more valuable to members
+I want to enter the info needed (my DinKurs company ID?) in SHF so that it can connect with DinKurs and display my events
+
+### Member sets their DinKurs events as "published" or "not published" on the SHF site
+As a Member
+So that I have control over what events are displayed on SHF just like I do for non-DinKurs events,
+I need to be able to specify which of my events are "published" or "not published" on SHF (and when), just like non-DinKurs events are handled.
+
 
 
