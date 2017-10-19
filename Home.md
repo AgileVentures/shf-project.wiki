@@ -22,7 +22,7 @@
   - Major SHF Areas of Functionality
   - SHF Business Goals, Rules, and Decisions
   - Payment Services Providers - Discussion Topics
-  - Classes, Events, and Integration with DinKurs.se
+  - [Classes, Events, and Integration with DinKurs.se](https://github.com/AgileVentures/shf-project/wiki/Classes,-Events-and-Integration-with-DinKurs.se)
 - [Design Considerations - discussions and decisions](#design-considerations---discussions-and-decisions)
   - Addresses and Geolocation 
   - MembershipApplication State Diagram and Transition Table
