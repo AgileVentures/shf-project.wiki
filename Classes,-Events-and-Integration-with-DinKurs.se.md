@@ -9,7 +9,9 @@
 
 
 **User Stories**
+- [SHF is the major place where dog owners come and search for dog events](#shf-is-the-major-place-where-dog-owners-come-to-search-for-dog-events-by-ethical-dog-companies)
 - [Member Enters info about an event they're offering](#member-enters-info-about-an-event-theyre-offering)
+- [Member Sets and event as published or not, and when](#member-sets-an-event-as-published-or-not-published-and-when)
 - []()
 
 
@@ -98,6 +100,7 @@ And because DinKurs provides a discount to SHF members so many of them use it,
 to make the SHF site more valuable for members by bringing more site visitors to their pages,
 Sveriges Hundföretagare should let members enter and manage event information, including connecting to DinKurs
 so that dog owners can find and search for the events.
+---
 
 ### Member Enters Info about an Event They're Offering 
 As a member
@@ -109,6 +112,7 @@ I want to have information about my upcoming event be shown on the SHF site
 2. I have some of the information and want to enter that now, but don't want the information published yet
 3. I have some of the information and want to enter that now and _do_ want the information published, with some indicator or words that "more information will be coming"
 
+---
 ### Member Sets an Event as "published" or "not published" (and when?)
 As a member
 So that I can control whether or not information for one of my events is shown on the SHF site,
@@ -116,6 +120,46 @@ I need to be able to set an event to "published" or "not published"
 
 - Scenario:  set a "publish on" date
 - Scenario: set a "unpublish on" date
+---
+
+### Visitor Searches for an event based criteria
+As a visitor
+So that I can find exactly what I need for myself and my dog(s)
+I need to be able to set criteria/filters when searching events
+
+---
+
+### Visitor Browses through all events
+As a visitor
+So that I can learn about different events even when I don't know all of the possible criteria,
+And so that I can look at them all in a way that makes sense to me,
+I want to browse through the events with the ability to order the list by different criteria
+
+---
+
+### Visitor can browse through past events
+As a visitor
+So that I can see events that I might have missed but might be interested in in the future,
+Let me browse through events that have already happened
+
+---
+
+### Visitor can sign up to be notified about changes to event information
+As a visitor
+So that I know if information about an upcoming event is added or updated,
+And so that SHF Members (the event organizer/owner) sees tangible evidence that the SHF site is providing them with some business leads,
+I want to be able to sign up to get an email when info for an event changes.
+
+
+---
+
+### SHF Home Page lists upcoming events
+Maybe there is a place where a list of upcoming events can be seen by site visitors
+
+### SHF Home/Landing Page lists "featured" upcoming events
+Maybe members can buy a 'featured spot' for their upcoming event (like buying an ad on a website)
+
+---
 
 
 
