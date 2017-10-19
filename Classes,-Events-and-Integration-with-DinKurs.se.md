@@ -1,9 +1,16 @@
 
-Contents
+**Contents**
 
-Background, vision, and overall description
+**Background, vision, and overall description**
+- [Background](#background)
+- [Vision](#the-vision)
+- [Market / Opportunity](#the-market)
+- [The System (description)](#the-system)
 
-User Stories
+
+**User Stories**
+- [Member Enters info about an event they're offering](#member-enters-info-about-an-event-theyre-offering)
+- []()
 
 
 ---
@@ -83,6 +90,15 @@ Maybe send out email to the members telling them that we're starting work on thi
 
 ## User Stories
 
+### SHF is the major place where dog owners come to search for dog events by ethical dog companies
+As an organization
+Because there is no other single place where dog owners can search for dog events in Sweden,
+especially for _ethical_ dog companies,
+And because DinKurs provides a discount to SHF members so many of them use it,
+to make the SHF site more valuable for members by bringing more site visitors to their pages,
+Sveriges Hundföretagare should let members enter and manage event information, including connecting to DinKurs
+so that dog owners can find and search for the events.
+
 ### Member Enters Info about an Event They're Offering 
 As a member
 So that I can reach as many potential customers/clients as possible
@@ -93,12 +109,13 @@ I want to have information about my upcoming event be shown on the SHF site
 2. I have some of the information and want to enter that now, but don't want the information published yet
 3. I have some of the information and want to enter that now and _do_ want the information published, with some indicator or words that "more information will be coming"
 
-### Member Sets an Event as "not published"
+### Member Sets an Event as "published" or "not published" (and when?)
 As a member
 So that I can control whether or not information for one of my events is shown on the SHF site,
 I need to be able to set an event to "published" or "not published"
 
 - Scenario:  set a "publish on" date
 - Scenario: set a "unpublish on" date
+
 
 
