@@ -6,3 +6,14 @@ Read about and get the tool [here](https://ngrok.com).  [This](https://www.lulla
 
 Once you've installed and run the tool, you'll see something like this is your terminal window:
 
+(image to come - in the meantime see image file in PR associated with payments)
+
+Then, create the file `.env.development` in the app home directory, and add this line to that file:
+```
+SHF_DEV_WEBHOOK_HOST = '<ngrok-host-url>'
+```
+Where the host url is that shown in the terminal window.  For example:
+```
+SHF_DEV_WEBHOOK_HOST = 'http://a7c25d48.ngrok.io'
+```
+
