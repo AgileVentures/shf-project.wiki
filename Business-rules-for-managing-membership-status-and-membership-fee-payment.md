@@ -6,10 +6,28 @@
     1. When User pays membership fee:
         - application status is _not_ automatically changed.
         - Admin can now move application to _accepted_ status.
-          - User is **automatically** (done by app, not Admin) designated as a Member 
+          - User is **automatically** (done by app, not Admin) set to Member status
         - Admin can also move other applications (from same User) from _under_review_ directly to _accepted_ status.
     1. Expiration date for new membership (set **automatically**):
         - Until the end of 2017:
-          - expire date = end of 2018
+          - expire_date = end of 2018
         - Starting on January 1, 2018:
-          - expire date = current_date + one year
+          - expire_date = current_date + one year
+
+## Scenario: Member renews membership
+  - Background
+    1. Current membership is nearing end of expire_date
+  - Business Rules
+    1. Member can renew membership at any time (by clicking appropriate button)
+    1. Membership status is shown to Member with different styling, based upon time remaining to expire_date (for example: green by default, yellow is within one month, red if current_date is on or after expire_date)
+    1. When membership is renewed, new expire_date = current_date + one year
+    1. If membership expires, Member status is *not* automatically set to non-member status
+
+## Scenario: Admin manages membership status
+  - Business Rules:
+    1. Admin can change these Member attributes at any time:
+        - expire_date
+        - member status
+    > This allows the admin much flexibility, such as:
+    > 1. Allow a member whose expire_date has passed some additional time to pay membership fee
+    > 2. (Re)set expire_date for a member who chooses to pay offline
