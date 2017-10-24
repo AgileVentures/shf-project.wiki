@@ -9,7 +9,7 @@
           - User is **automatically** designated as a Member 
         - Admin can also move other applications (from same User) from _under_review_ directly to _accepted_ status.
     1. Expiration date for new membership (set by app, not Admin):
-        - Through end of 2017
+        - Until the end of 2017:
           - == end of 2018
-        - Starting on January 1, 2018
+        - Starting on January 1, 2018:
           - == current_date + one year
