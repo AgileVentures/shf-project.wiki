@@ -20,8 +20,11 @@
   - Business Rules
     1. Member can renew membership at any time (by clicking appropriate button)
     1. Membership status is shown to Member with different styling, based upon time remaining to expire_date (for example: green by default, yellow is within one month, red if current_date is on or after expire_date)
-    1. When membership is renewed, new expire_date is set using same logic as prior scenario.
     1. If membership expires, Member status is *not* automatically set to non-member status
+    1. Expiration date for new membership (set **automatically** upon renewal):
+        - Until the end of 2017: Not Applicable
+        - Starting on January 1, 2018:
+          - *new* expire_date = *old* expire_date + one year
 
 ## Scenario: Admin manages membership status
   - Business Rules:
@@ -30,4 +33,5 @@
         - member status
     > This allows the admin much flexibility, such as:
     > 1. Allow a member whose expire_date has passed some additional time to pay membership fee
-    > 2. (Re)set expire_date for a member who chooses to pay offline
+      2. In the above scenario, if the member is one month late in renewing membership, the new membership period is back-dated to begin one month in the past.  If the admin wanted, they could override this and set the start date of the membership period to be the date of renewal (payment).
+    > 3. Mark as member, and (Re)set expire_date, for a member who chooses to pay offline
