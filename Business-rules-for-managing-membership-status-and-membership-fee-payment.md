@@ -22,7 +22,8 @@
     1. Membership status is shown to Member with different styling, based upon time remaining to expire_date (for example: green by default, yellow is within one month, red if current_date is on or after expire_date)
     1. If membership expires, Member status is *not* automatically set to non-member status
     1. Expiration date for renewed membership (set **automatically** upon renewal):
-        - Until the end of 2017: Not Applicable
+        - Until the end of 2017:
+          - expire_date = end of 2018
         - Starting on January 1, 2018:
           - *new* expire_date = *old* expire_date + one year
 
