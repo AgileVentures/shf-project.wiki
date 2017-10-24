@@ -1,6 +1,36 @@
+### Agenda & notes for 23 October, 2017 (sprint 27)
 
-### Agenda for 19 October, 2017 (sprint 27)  
+present: Ashley, Susanna, Robert.
 
+### 1. Scrum 
+_ Note items for discussion and put them in the "parking lot"_
+
+### 2. Parking lot items  
+
+* Robert doesn't understand some of the current specs for the MembershipApplicationPolicy. We will try to sort this out in the context of PR 388 (prevent applicant from editing an accepted or rejected application) 
+
+### 3. Review finished/delivered stories/chores/bugs  
+
+* Robert will update and merge PR 383 and PR 385 (membershipnumber on user show and index views) and mark them as finished
+* Ashley puts in a new story (https://www.pivotaltracker.com/story/show/152213928) about being able to check code before a PR is submitted (Danger, lint checks) 
+
+### 4. Current Sprint work
+
+* Francis has let Ashely know he is back to working on PR 321 (email admin when new application received) 
+
+### 5. Other  
+
+* Susanna lets us know there is a big media campaign planned for SHF somewhere around January. At that time an influx of members is expected, so the e-mail system should be in place at that time. 
+* Talking a bit more about priorities we arrived at the following timeline:
+
+> payments integration  
+> dinkurs integration  
+> social media sharing  
+> e-mail system (must be finished by january 2018)
+  
+***
+  
+### Agenda for 19 October, 2017 (sprint 27)
 
 ### 1. Scrum
 
