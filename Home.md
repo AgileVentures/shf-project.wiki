@@ -1,10 +1,10 @@
 ## Important Upcoming Events:
 
 - Next **[Client review meeting](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)**:   
-**Tuesday, October 18, 2017 17:00 UTC (= 20:00 Stockholm time)**
+**Tuesday, October ??, 2017 17:00 UTC (= 20:00 Stockholm time)**
 
 
-#### Current Sprint: _Sprint 26_  _(ends 16 Oct)_
+#### Current Sprint: _Sprint 27_  _(ends 30 Oct)_
    
 - Next [Team Meeting](https://github.com/AgileVentures/shf-project/wiki/Team-Meetings) on our regular schedule of every Monday and Thursday at 16:30 UTC
 
