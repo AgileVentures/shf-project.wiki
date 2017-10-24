@@ -10,6 +10,6 @@
         - Admin can also move other applications (from same User) from _under_review_ directly to _accepted_ status.
     1. Expiration date for new membership (set **automatically**):
         - Until the end of 2017:
-          - == end of 2018
+          - expire date = end of 2018
         - Starting on January 1, 2018:
-          - == current_date + one year
+          - expire date = current_date + one year
