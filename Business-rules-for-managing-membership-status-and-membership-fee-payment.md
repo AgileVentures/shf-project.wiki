@@ -20,7 +20,7 @@
   - Business Rules
     1. Member can renew membership at any time (by clicking appropriate button)
     1. Membership status is shown to Member with different styling, based upon time remaining to expire_date (for example: green by default, yellow is within one month, red if current_date is on or after expire_date)
-    1. When membership is renewed, new expire_date = current_date + one year
+    1. When membership is renewed, new expire_date is set using same logic as prior scenario.
     1. If membership expires, Member status is *not* automatically set to non-member status
 
 ## Scenario: Admin manages membership status
