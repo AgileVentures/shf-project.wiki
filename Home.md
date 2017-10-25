@@ -100,6 +100,7 @@ We meet with the **client** every other week. (That's as often as her schedule c
   - [Add a new member page](https://github.com/AgileVentures/shf-project/wiki/Add-a-new-member-page)
   - [Run webhook(s) in development](https://github.com/AgileVentures/shf-project/wiki/Run-web-hook(s)-in-development)
   - [Work-around for Capybara driver visibility to select field option values](https://github.com/AgileVentures/shf-project/wiki/Work-around-to-Capybara-webdriver-visibility-to-%22select%22-fields)
+  - [Execute HIPS payment processing in development](https://github.com/AgileVentures/shf-project/wiki/Execute-HIPS-payment-processing-in-development)
 
 ### Resources:
  - [[Mapping and Geolocating | Mapping-and-Geolocation-in-Ruby-on-Rails]]
