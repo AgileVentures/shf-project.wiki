@@ -8,6 +8,8 @@ Once you've installed and run the tool, you'll see something like this is your t
 
 (image to come - in the meantime see image file in PR associated with payments)
 
+Note that the port to use is the port for your rails server.  (Often this is port `3000`.)
+
 Then, create the file `.env.development` in the app home directory, and add this line to that file:
 ```
 SHF_DEV_WEBHOOK_HOST = '<ngrok-host-url>'
@@ -16,4 +18,15 @@ Where the host url is that shown in the terminal window.  For example:
 ```
 SHF_DEV_WEBHOOK_HOST = 'http://a7c25d48.ngrok.io'
 ```
+
+You may need to 'whitelist' the ngrok IP address so that your rails server will allow the connection from that remote (IP) address.  To do so, add the following line to your `config/environments/development.rb` file:
+
+```
+config.web_console.whitelisted_ips = '207.159.142.100'
+```
+
+Replace '207.159.142.100' with the IP address that ngrok uses to connect to your local machine.  You can see this address in your rails logs, or go to the webpage that displays your ngrok status (usually `http://localhost:4040`) and look for the IP address.
+
+
+
 
