@@ -13,7 +13,7 @@ Scenario: Search by region
   And I should not see "Barky Boys"
   And I should not see "Dogs R Us"
 ```
-but failed when using `selenium`, because company name (such as "Barky Boys") is a select field in the search form.
+but failed when using `selenium`, because company name (such as "Barky Boys") is a select option field in the search form.
 
 The work-around is to hide the search form, which adds the `display: none` attribute to the form and thus makes the content _not_ visible to the driver:
 ```
