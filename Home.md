@@ -85,6 +85,8 @@ We meet with the **client** every other week. (That's as often as her schedule c
 
   - [Emails Sent When a Membership Application changes](https://github.com/AgileVentures/shf-project/wiki/Emails-sent-when-a-Membership-Application-changes)
 
+  - [Business rules for managing membership status and membership fee payment](https://github.com/AgileVentures/shf-project/wiki/Business-rules-for-managing-membership-status-and-membership-fee-payment)
+
 ### Production configuration
   - [Production server configuration](https://github.com/AgileVentures/shf-project/wiki/Production-server)
   - [Pushing to the development and production servers](https://github.com/AgileVentures/shf-project/wiki/Pushing-to-the-development-and-production-servers)
