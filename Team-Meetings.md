@@ -1,3 +1,74 @@
+
+### Agenda & notes for 26 October, 2017 (sprint 27)
+
+present: Ashley, Susanna, Patrick, Ashwin.
+
+### 1. Scrum 
+_ Note items for discussion and put them in the "parking lot"_
+
+### 2. Parking lot items  
+
+- [Ashley] models
+- [Patrick] naming git feature branches
+- [Patrick] cleaning up the Wiki documentation 'table of contents' page (duplication)
+
+
+### 3. Review finished/delivered stories/chores/bugs  
+
+- Will keep [add backups to Capistrano deploy scripts](https://www.pivotaltracker.com/story/show/140546621) task open even though it's a 'background' task (low priority, work is sporadic) so that we recognize that it is still being worked on and that it takes up capacity (effort)
+
+
+### 4. Current Sprint work
+
+- Patrick continues to work on the Payment Processing / HIPs work.  [PR # 390 Membership payment via HIPS (foundation code)](https://github.com/AgileVentures/shf-project/pull/390)  is important to get reviewed and accepted because other PRs build on it.
+
+- Francis said he's back to working on his email PR #321
+
+- On Monday at our next team meeting, Patrick will show us the next iteration of work with Payments so that we can think about and discuss the models, approach, issues, etc.
+
+
+#### Any BLOCKERs?
+   - any pair programming that would be helpful?
+
+### 5. Ready with client demo(s)?
+
+Next client meeting: Tuesday!  We'll have a lot to demo.  Need to review this on Monday so we're ready.
+
+
+### 6. Other  
+
+- Ashley:  Need to be sure to discuss and document models so that we don't go too far in implementing things without really discussing them.
+  - Patricks' payment PRs are simple right now; don't create or alter models too much.  But will soon (e.g. membership renewal)
+  - Robert's work refactoring Users/Membership/Company stuff touches on it
+  - Important to make sure we have the chance to discuss ideas to develop and work through them, and document them in the wiki.  "Lo-Fi" is great; use whatever is easy and works.  (ex: take a picture of a diagram you've sketched and upload it.  Or: Simple bullet points and text.)
+
+- Patrick:  Current git branch naming is cumbersome and info in the naming is not necessary
+  - Most of the info we need about a git feature branch is captured in the Pull Request
+  - We do need the PivotalTracker number so we know how a git branch relates to the work tracked in PivotalTracker
+  - There are good git (visual) tools out there that can make it easier to work with git branches (vs. command line)
+  - We'll change how we name branches to:
+```
+    [SHORT text description]-[PivotalTracker task #]
+```
+  - Patrick will update the documentation in our wiki (our README or CONTRIBUTING or whatever.)
+
+
+- Patrick: The home page in the wiki has duplication between the "contents" section and the list of information below.  This is unclear and is getting out of sync.  We agreed that there should be just one section (not 2).  Patrick will clean it up.
+
+
+
+
+### Priorities 
+_This is here as an explicit reminder so that if these are not the things we're really working on, we can talk about it._
+
+1. payments integration  
+2. Dinkurs.se integration  
+3. social media sharing  
+4. e-mail system & emails sent out (must be finished by January 2018)
+  
+***
+  
+
 ### Agenda & notes for 23 October, 2017 (sprint 27)
 
 present: Ashley, Susanna, Robert.
@@ -16,7 +87,7 @@ _ Note items for discussion and put them in the "parking lot"_
 
 ### 4. Current Sprint work
 
-* Francis has let Ashely know he is back to working on PR 321 (email admin when new application received) 
+* Francis has let Ashley know he is back to working on PR 321 (email admin when new application received) 
 
 ### 5. Other  
 
@@ -26,7 +97,7 @@ _ Note items for discussion and put them in the "parking lot"_
 > payments integration  
 > dinkurs integration  
 > social media sharing  
-> e-mail system (must be finished by january 2018)
+> e-mail system (must be finished by January 2018)
   
 ***
   
