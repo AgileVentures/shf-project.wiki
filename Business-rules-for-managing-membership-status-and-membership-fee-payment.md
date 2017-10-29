@@ -1,4 +1,4 @@
-## Scenario: User becoming a new Member
+## Scenario: User becomes Member (first time or after losing membership)
   - Background
     1. User has submitted one (or more) membership applications.
   - Business Rules
