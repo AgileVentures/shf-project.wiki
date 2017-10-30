@@ -37,7 +37,7 @@
     > 2. In the above scenario, if the member is one month late in renewing membership, the new membership period is back-dated to begin one month in the past, and thus has only 11 months remaining.  If the admin wanted, they could override this and set the expire_date to be a year after the date of renewal.
     > 3. Mark as member, and (Re)set expire_date, for a member who chooses to pay offline
 
-# Model design extensions
+# Model design aspects
 
 ## Added model Payment
 
@@ -48,3 +48,7 @@ Payment status will follow the associated HIPS order status, with status general
 A payment also has attributes `start_date` and `expire_date`, which delimit the duration of the membership (or branding) period for the payment.
 
 Payment history will be maintained (that is, records are added, not overwritten).
+
+## Extended User model
+
+Added association `has_many :payments`.
