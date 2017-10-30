@@ -1,3 +1,5 @@
+[Model design aspects](https://github.com/AgileVentures/shf-project/wiki/Business-rules-for-managing-membership-status-and-membership-fee-payment#model-design-aspects)
+
 ## Scenario: User becomes Member (first time or after losing membership)
   - Background
     1. User has submitted one (or more) membership applications.
@@ -52,3 +54,6 @@ Payment history will be maintained (that is, records are added, not overwritten)
 ## Extended User model
 
 Added association `has_many :payments`.
+
+# Production migration strategy
+
