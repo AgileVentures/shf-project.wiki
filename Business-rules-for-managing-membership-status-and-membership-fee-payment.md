@@ -58,3 +58,11 @@ Payment history will be maintained (that is, records are added, not overwritten)
 Added association `has_many :payments`.
 
 # Production migration strategy
+
+In the migration file that adds `start_date` and `expire_date` to the payments table, all current members will have a Payment instance added to the DB, with `start_date` == Jan 1, 2017, and `expire_date` == Dec 31, 2017.  This reflects how SHF has been tracking memberships as concurrent with the calendar year.
+
+So, the migration process in production consists of:
+
+1. Run the DB migrations.  All current members have a current, non-expired membership.
+
+2. For new members (who joined on or after October 1, 2017), the SHF admin can reset the payment `expire_date` to Dec 31, 2018. (this can be done from the user `show` view when logged in as admin)
