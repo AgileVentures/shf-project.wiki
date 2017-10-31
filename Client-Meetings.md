@@ -9,6 +9,20 @@
     - 383: Show membership number on the user show page
     - 379, 380: Send applicant email acknowledging that their application was received
 
+2. Demos - stories under development
+    - Member renews membership (pays membership fee)
+    - User pays membership fee, admin accepts application, user is now a member
+    - Admin edits member status
+
+3. Status update - payment processing
+    - Basic workflow working (see demos above)
+    - Tested using credit card payments
+    - Need to test for 1) Swish and 2) Invoicing (see note from HIPS below)
+    - We have confirmed(?) how membership start/end dates will be handled (see [business rules](https://github.com/AgileVentures/shf-project/wiki/Business-rules-for-managing-membership-status-and-membership-fee-payment))
+    - We will also need to define how we handle the transition to _all_ "on-line" payments.
+      - In particular, should we provide the admin a way to enter data regarding the offline payment?
+      - Will need a mechanism to mark a user (who paid offline) as a member in the system
+
 
 
 **18 October, 2017**
