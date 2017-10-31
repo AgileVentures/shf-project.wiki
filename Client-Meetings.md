@@ -31,6 +31,13 @@
     - Will need a mechanism to mark a user (who paid offline) as a member in the system
     - Should we provide for the admin a way to enter other data for an offline payment?
 
+### 4. Review "new" client experiences, issues discovered, etc.
+
+### 5. Confirm date and time for next client meeting
+  - *Tuesday, November 14, 2017 16:00 UTC (= 20:00 Stockholm time) ?*
+
+---
+
 **18 October, 2017**
 
 ---
