@@ -2,7 +2,7 @@
 
 ---
 
-1. Demos
+1. Demos - stories ready for final acceptance:
     - 381: Sort and search by membership number on membership application index view
     - 385: Sort and search by membership number on user index view
     - 385: Show membershipnumber in the user index list
