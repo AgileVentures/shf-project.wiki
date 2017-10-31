@@ -34,7 +34,7 @@
 ### 4. Review "new" client experiences, issues discovered, etc.
 
 ### 5. Confirm date and time for next client meeting
-  - *Tuesday, November 14, 2017 16:00 UTC (= 20:00 Stockholm time) ?*
+  - *Tuesday, November 13, 2017 19:00 UTC (= 20:00 Stockholm time) ?*
 
 ### Note from HIPS regarding testing:
 
