@@ -18,16 +18,18 @@
   - User pays membership fee, admin accepts application, user is now a member
   - Admin edits member status
 
-3. Status update - payment processing
-    - Basic workflow working (see demos above)
-    - Tested using credit card payments
-    - Need to test for 1) Swish and 2) Invoicing (see note from HIPS below)
-    - We have confirmed(?) how membership start/end dates will be handled (see [business rules](https://github.com/AgileVentures/shf-project/wiki/Business-rules-for-managing-membership-status-and-membership-fee-payment))
-    - We will also need to define how we handle the transition to _all_ "on-line" payments.
-      - Will need a mechanism to mark a user (who paid offline) as a member in the system
-      - Should we provide for the admin a way to enter other data for an offline payment?
+#### Status update - payment processing
+  - Basic workflow working (see demos above)
+  - Tested using credit card payments
+  - Need to test for 1) Swish and 2) Invoicing (see note from HIPS below)
 
+### 3. Questions for Client
 
+#### Payment Processing
+ - We have confirmed(?) how membership start/end dates will be handled (see [business rules](https://github.com/AgileVentures/shf-project/wiki/Business-rules-for-managing-membership-status-and-membership-fee-payment))
+  - We will also need to define how we handle the transition to _all_ "on-line" payments.
+    - Will need a mechanism to mark a user (who paid offline) as a member in the system
+    - Should we provide for the admin a way to enter other data for an offline payment?
 
 **18 October, 2017**
 
