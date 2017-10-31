@@ -2,7 +2,7 @@
 
 ---
 
-### 1. Review of current Sprint (sprint 26)
+### 1. Review of current Sprint (sprint 27)
 
 #### Demos - Stories ready for final acceptance:
   - 381: Sort and search by membership number on membership application index view
