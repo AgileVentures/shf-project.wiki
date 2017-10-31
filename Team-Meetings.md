@@ -1,4 +1,82 @@
 
+### Agenda & notes for 30 October, 2017 (sprint 27)
+
+present: Ashley, Susanna, Patrick, Robert.
+
+### 1. Scrum 
+_ Note items for discussion and put them in the "parking lot"_
+
+### 2. Parking lot items  
+
+
+### 3. Review finished/delivered stories/chores/bugs  
+
+
+### 4. Current Sprint work
+
+- Patrick demo'ed his work with Payments (WIP to explore models, processes, ideas, etc. towards the goal of having Payments in place by the end of the year).
+
+  - Q: Currently, everyone's membership term goes from 1 January to 31 December (the calendar year).  Is that how SHF wants it in the future?  Or should the membership term be based on the date they paid?
+
+    - Answer from client Susanna:  Yes, **the membership term should be based on the _date they paid_.**  
+      Ex:  If the application has been reviewed and OK'd and so SHF is just waiting for payment, and the member pays on 1 april [April] 2017, then their membership term goes from 1 april [April] 2017 to 31 mars [March] 2018.
+
+
+  - An admin must be able to enter information about payment(s) for a user.  Ex: a user (postal) mails in payment their payment.  (Will hopefully be a very rare occurrence once payments with HIPS is in place.)
+
+
+Patrick's demo generated a _lot_ of **really good discussion about the models**:  Recognizing that the overall _member approval process_ consists of both _reviewing the application materials_ and _getting the payment._  Up to now, these to business processes have not been modeled separately: We've used a simplified version of it that has the payment status as part of the (single) state of the member approval.  Now it's time to separate those.
+
+  - Discussion of the "user is a member" status:  what should happen when an admin changes that. (Prompted by the dialog box where an admin can change the user member status and enter a note about it.)
+  - if the user had been a member and so there is a Company created and associated _only_ with that member, what happens to that Company?  (currently it is totally deleted from the system)
+    - If the user is re-instated, wouldn't it be best if the user doesn't have to re-enter all of the info (ex: customized info displayed)?  Can we just flag the company is "ok to display again" ?
+      - need to conform with **privacy laws** + **legal rules about how long information can/cannot be retained.**
+      - need to understand how long to retain financial transactions (does HIPS take care of everything we need for this?)
+      - would an email to the user be helpful?  ex:  "We're sorry that you haven't renewed (or paid).  We're going to have to delete the company information in XX days.  If you can renew/pay by then, you wont' lose that information.  But if you renew/pay after that date, you'll have to enter all of that information again..."
+
+  - What happens with multiple applications from a user in a single year? ex: a user has already been approved and thus paid for 1 membership.
+  - refunds?
+  - if an admin gives the user extra time to pay -- a "grace period" ... then what?  (prompted by the dialog box where an admin can change the user member status and enter a note.)
+
+
+  - Discussion of  "**payment**" in Patrick's code/model.  Should that really be "membership term"?
+
+  - SHF goal:  Every member gets more training each year and submits that information so that when they renew, they have provided proof.  SHF admin(s) review this as part of the approval process for renewal
+      - would it be helpful to send members an email x months before their renewal date to remind them that they need to be sure to get new training and upload that to SHF?
+
+
+#### Follow-up task(s):
+
+Ashley will come up with simple (!) sketch or mock-up of an admin's "Approve a Member" page that shows information/state for _both_  the "membership application" and "payment status"  so that we can have something tangible to generate more ideas and discussion.  (Ex:  we need to agree on some terms/vocabulary for the 'membership application including information uploaded by the user' and that (soon to be) separate process/state.
+
+
+
+
+#### Any BLOCKERs?
+   - any pair programming that would be helpful?
+
+### 5. Ready with client demo(s)?
+
+Next client meeting: Tuesday!  We'll have a lot to demo.  Need to review this on Monday so we're ready.
+
+
+### 6. Other  
+
+
+
+
+### Priorities 
+_This is here as an explicit reminder so that if these are not the things we're really working on, we can talk about it._
+
+1. payments integration  
+2. Dinkurs.se integration  
+3. social media sharing  
+4. e-mail system & emails sent out (must be finished by January 2018)
+  
+***
+  
+
+
 ### Agenda & notes for 26 October, 2017 (sprint 27)
 
 present: Ashley, Susanna, Patrick, Ashwin.
