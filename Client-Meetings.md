@@ -2,6 +2,12 @@
 
 ---
 
+Notes from client meeting:
+1. Accepted all demo'ed stories - one story has a bug which must be fixed before deploying.
+2. Bella liked the payment workflow and the ability to edit member status (especially "notes" so admins can communicate with each and keep track of conversations with a member).
+3. We discussed payment testing and the current limitations of testing only with credit card payments.  One option is to use a "production" account and set the fee cost to as a low a number as possible (see note re discussion with HIPS below).  Susanna and Bella both agreed that we will forgo that and just go into production - with Swish and invoicing as well as credit card payments - without additional testing on our side beforehand.  Susanna has seen the other payment types work in HIPS and is confident that this strategy will work.
+4. Bella gave an update on enabling Swish payments - she is very near to being ready.  This will probably require approval from Ulrika when it is ready to be activated (that is, does not require full Board review).
+
 ### 1. Review of current Sprint (sprint 27)
 
 #### Demos - Stories ready for final acceptance:
