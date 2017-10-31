@@ -36,6 +36,22 @@
 ### 5. Confirm date and time for next client meeting
   - *Tuesday, November 14, 2017 16:00 UTC (= 20:00 Stockholm time) ?*
 
+### Note from HIPS regarding testing:
+
+Question to HIPS:
+
+> Hi .... we would like to proceed with additional testing (for SHF payments), to include Swish and invoicing, in addition to credit card payments.
+
+> I understand that the current "sandbox" environment only allows for credit card payment testing. Has that changed?
+
+> If we need to use a non-test account for additional testing, what is the lowest amount (krona) that we would price our items that would allow the payment to go through?
+
+> (that is, we don't want to spend a lot of money for this limited testing purpose)
+
+Response from HIPS:
+
+> Yes, that is right. The current sandbox mode does not allow testing for switsh and invoice (yet). Go ahead and test the other solutions in production mode. For swish I see no problem testing with just 1,00 kr but for invoice, you have to go higher, I would recommend 100 kr (but then you can refund).
+
 ---
 
 **18 October, 2017**
