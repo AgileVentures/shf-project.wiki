@@ -41,11 +41,8 @@
 Question to HIPS:
 
 > Hi .... we would like to proceed with additional testing (for SHF payments), to include Swish and invoicing, in addition to credit card payments.
-
 > I understand that the current "sandbox" environment only allows for credit card payment testing. Has that changed?
-
 > If we need to use a non-test account for additional testing, what is the lowest amount (krona) that we would price our items that would allow the payment to go through?
-
 > (that is, we don't want to spend a lot of money for this limited testing purpose)
 
 Response from HIPS:
