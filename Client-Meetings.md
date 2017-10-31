@@ -1,3 +1,15 @@
+**31 October, 2017**
+
+---
+
+1. Demos
+    - 381: Sort and search by membership number on membership application index view
+    - 385: Sort and search by membership number on user index view
+    - 385: Show membershipnumber in the user index list
+    - 383: Show membership number on the user show page
+    - 379, 380: Send applicant email acknowledging that their application was received
+
+
 
 **18 October, 2017**
 
