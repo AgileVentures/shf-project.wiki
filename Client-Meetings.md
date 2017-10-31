@@ -2,14 +2,18 @@
 
 ---
 
-1. Demos - stories ready for final acceptance:
+### 1. Review of current Sprint (sprint 26)
+
+#### Demos - Stories ready for final acceptance:
     - 381: Sort and search by membership number on membership application index view
     - 385: Sort and search by membership number on user index view
     - 385: Show membershipnumber in the user index list
     - 383: Show membership number on the user show page
     - 379, 380: Send applicant email acknowledging that their application was received
 
-2. Demos - stories under development
+### 2. Review work-in-process and plan for next sprint (28)
+
+#### Demos - Stories under development:
     - Member renews membership (pays membership fee)
     - User pays membership fee, admin accepts application, user is now a member
     - Admin edits member status
