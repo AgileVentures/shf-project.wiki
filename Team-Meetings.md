@@ -1,4 +1,60 @@
 
+### Agenda & notes for 2 November 2017 (sprint 27)
+
+present: 
+
+### 1. Scrum 
+_ Note items for discussion and put them in the "parking lot"_
+
+
+### 2. Parking lot items  
+- next client meeting is on Monday, Nov 13 or Tuesday, Nov 14?
+
+- Exception Handling and emails were required in the real world this past week
+
+- time for ActiveJobs (for emails, then later reports, etc. ?)
+
+
+### 3. Review finished/delivered stories/chores/bugs  
+
+
+### 4. Current Sprint work
+
+
+#### Follow-up task(s):
+
+(from Monday):  
+Ashley will come up with simple (!) sketch or mock-up of an admin's "Approve a Member" page that shows information/state for _both_  the "membership application" and "payment status"  so that we can have something tangible to generate more ideas and discussion.  (Ex:  we need to agree on some terms/vocabulary for the 'membership application including information uploaded by the user' and that (soon to be) separate process/state.
+
+
+
+
+#### Any BLOCKERs?
+   - any pair programming that would be helpful?
+
+### 5. Ready with client demo(s)?
+
+Next client meeting: ?
+
+
+### 6. Other  
+
+
+
+
+### Priorities 
+_This is here as an explicit reminder so that if these are not the things we're really working on, we can talk about it._
+
+1. payments integration  
+2. Dinkurs.se integration  
+3. social media sharing  
+4. e-mail system & emails sent out (must be finished by January 2018)
+  
+***
+  
+
+
+
 ### Agenda & notes for 30 October, 2017 (sprint 27)
 
 present: Ashley, Susanna, Patrick, Robert.
