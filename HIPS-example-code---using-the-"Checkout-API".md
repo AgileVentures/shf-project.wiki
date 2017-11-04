@@ -1,3 +1,9 @@
+This code is provided by HIPS as a simple example of invoking order _create_ and _get_ actions.
+
+Note that this code uses an HTTParty option `debug_output` (set to `$stdout`).  **This option should not be used in production code**, as it calls the `NET::HTTP` method `set_debug_output`.
+
+See note [here](https://ruby-doc.org/stdlib-2.4.2/libdoc/net/http/rdoc/Net/HTTP.html#method-i-set_debug_output).
+
 ```
 #
 # Hips API Communications example
