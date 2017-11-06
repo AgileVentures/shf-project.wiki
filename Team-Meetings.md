@@ -1,3 +1,8 @@
+### Agenda & notes for 6 November 2017 (sprint 27)
+
+We decided that we will go with Robert's proposed initial process for [applications](https://github.com/AgileVentures/shf-project/wiki/Some-Thoughts-on-Restructuring-MembershipApplication) 
+
+
 
 ### Agenda & notes for 2 November 2017 (sprint 27)
 
