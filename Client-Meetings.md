@@ -1,3 +1,41 @@
+**Monday, 13 November, 2017**
+
+### 1. Review of current Sprint (sprint 27)
+
+#### Demos - Stories ready for final acceptance:
+  - 381: Sort and search by membership number on membership application index view
+  - 385: Sort and search by membership number on user index view
+  - 385: Show membershipnumber in the user index list
+  - 383: Show membership number on the user show page
+  - 379, 380: Send applicant email acknowledging that their application was received
+
+### 2. Review work-in-process and plan for next sprint (28)
+
+#### Demos - Stories under development:
+  - Member renews membership (pays membership fee)
+  - User pays membership fee, admin accepts application, user is now a member
+  - Admin edits member status
+
+#### Status update - payment processing
+  - Basic workflow working (see demos above)
+  - Tested using credit card payments
+  - Need to test for 1) Swish and 2) Invoicing (see note from HIPS below)
+
+### 3. Questions for Client
+
+#### Payment Processing
+ - We have confirmed(?) how membership start/end dates will be handled (see [business rules](https://github.com/AgileVentures/shf-project/wiki/Business-rules-for-managing-membership-status-and-membership-fee-payment))
+  - We will also need to define how we handle the transition to _all_ "on-line" payments.
+    - Will need a mechanism to mark a user (who paid offline) as a member in the system
+    - Should we provide for the admin a way to enter other data for an offline payment?
+
+### 4. Review "new" client experiences, issues discovered, etc.
+
+### 5. Confirm date and time for next client meeting
+  - *Monday, November 13, 2017 19:00 UTC (= 20:00 Stockholm time) ?*
+
+---
+
 **31 October, 2017**
 
 ---
