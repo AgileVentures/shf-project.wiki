@@ -11,7 +11,7 @@
       - Before, member fee payment occurred during the review process, when app status was _waiting_for_payment_
       - Now, the application process is completed _before_ the payment occurs
         - The member fee can be paid (by a user who is not yet a member) only if there is at least one application with status = _accepted_
-    - Additional changes to be in the future:
+    - Additional changes to be completed in the future:
       - Review app approval process and revise as needed (e.g., remove _waiting_for_payment_ step)
       - Rename _MembershipApplication_ to _Application_ - this is primarily because the former implies that the application is made to attain membership status - but that is only one of the intended outcomes when the _Application_ is actually used:
         - When a user without membership wants to become a member
