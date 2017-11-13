@@ -1,6 +1,6 @@
 **Monday, 13 November, 2017**
 
-### 1. Review of current Sprint (sprint 28)
+### 1. Review of current Sprint (sprint 28, ends today)
 
 #### Demos - Stories ready for final acceptance:
   - 388: A member should not be able to edit their application once approved
