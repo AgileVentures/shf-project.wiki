@@ -33,7 +33,7 @@
 
 ### 3. Questions for Client
 
-  - Can we get a IBAN bank account? (need for HIPS integration)
+  - Can we get a IBAN bank number? (need for HIPS integration)
 
 ### 4. Review "new" client experiences, issues discovered, etc.
 
