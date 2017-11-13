@@ -29,6 +29,8 @@
 
 ### 3. Questions for Client
 
+  - **What is SWISH readiness status?**
+
 ### 4. Review "new" client experiences, issues discovered, etc.
 
 ### 5. Confirm date and time for next client meeting
