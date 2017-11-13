@@ -17,29 +17,22 @@
         - When a user without membership wants to become a member
         - When a user with a membership wants to register with another company (i.e. a second "membership application")
         - When a users membership is renewed (precise business rules unknown(?), but some sort of review has been mentioned)
- 
-#### Demos - Stories under development:
-  - Member renews membership (pays membership fee)
-  - User pays membership fee, admin accepts application, user is now a member
-  - Admin edits member status
 
 #### Status update - payment processing
-  - Basic workflow working (see demos above)
+  - Basic workflow is working (revised as consistent with above business rule changes)
   - Tested using credit card payments
-  - Need to test for 1) Swish and 2) Invoicing (see note from HIPS below)
+  - Code under team review
+  - Target - be ready to move code to production after next client meeting, contingent on:
+    - Client acceptance
+    - SHF organizational readiness (e.g. user communication ready to go out, etc.)
+  - Next: H-Branding fee payment - target by end of year (and have some work ready for demo by next client meeting)
 
 ### 3. Questions for Client
-
-#### Payment Processing
- - We have confirmed(?) how membership start/end dates will be handled (see [business rules](https://github.com/AgileVentures/shf-project/wiki/Business-rules-for-managing-membership-status-and-membership-fee-payment))
-  - We will also need to define how we handle the transition to _all_ "on-line" payments.
-    - Will need a mechanism to mark a user (who paid offline) as a member in the system
-    - Should we provide for the admin a way to enter other data for an offline payment?
 
 ### 4. Review "new" client experiences, issues discovered, etc.
 
 ### 5. Confirm date and time for next client meeting
-  - *Monday, November 13, 2017 19:00 UTC (= 20:00 Stockholm time) ?*
+  - *Tuesday, November 28, 2017 19:00 UTC (= 20:00 Stockholm time) ?*
 
 ---
 
