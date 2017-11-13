@@ -33,6 +33,8 @@
 
 ### 3. Questions for Client
 
+  - Can we get a IBAN bank account? (need for HIPS integration)
+
 ### 4. Review "new" client experiences, issues discovered, etc.
 
 ### 5. Confirm date and time for next client meeting
