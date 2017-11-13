@@ -16,7 +16,7 @@
       - Rename _MembershipApplication_ to _Application_ - this is primarily because the former implies that the application is made to attain membership status - but that is only one of the intended outcomes when the _Application_ is actually used:
         - When a user without membership wants to become a member
         - When a user with a membership wants to register with another company (i.e. a second "membership application")
-        - When a users membership is renewed (precise business rules unknown(?), but some sort of review has been mentioned)
+        - When a user's membership is renewed (precise business rules unknown(?), but some sort of review has been mentioned)
 
 #### Status update - payment processing
   - Basic workflow is working (revised as consistent with above business rule changes)
