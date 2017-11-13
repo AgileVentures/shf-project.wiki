@@ -25,7 +25,11 @@
   - Target - be ready to move code to production after next client meeting, contingent on:
     - Client acceptance
     - SHF organizational readiness (e.g. user communication ready to go out, etc.)
+    - **What is SWISH readiness status?**
   - Next: H-Branding fee payment - target by end of year (and have some work ready for demo by next client meeting)
+
+#### Status update - Dinkurs integration
+  - Experimenting with pulling event information from Dinkurs
 
 ### 3. Questions for Client
 
