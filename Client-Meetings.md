@@ -1,16 +1,23 @@
 **Monday, 13 November, 2017**
 
-### 1. Review of current Sprint (sprint 27)
+### 1. Review of current Sprint (sprint 28)
 
 #### Demos - Stories ready for final acceptance:
-  - 381: Sort and search by membership number on membership application index view
-  - 385: Sort and search by membership number on user index view
-  - 385: Show membershipnumber in the user index list
-  - 383: Show membership number on the user show page
-  - 379, 380: Send applicant email acknowledging that their application was received
+  - 388: A member should not be able to edit their application once approved
 
-### 2. Review work-in-process and plan for next sprint (28)
-
+### 2. Review work-in-process and plan for next sprint (29)
+  - Application review process and Payment processing for membership fee
+    - We have separated the app review process from the payment process
+      - Before, member fee payment occurred during the review process, when app status was _waiting_for_payment_
+      - Now, the application process is completed _before_ the payment occurs
+        - The member fee can be paid (by a user who is not yet a member) only if there is at least one application with status = _accepted_
+    - Additional changes to be in the future:
+      - Review app approval process and revise as needed (e.g., remove _waiting_for_payment_ step)
+      - Rename _MembershipApplication_ to _Application_ - this is primarily because the former implies that the application is made to attain membership status - but that is only one of the intended outcomes when the _Application_ is actually used:
+        - When a user without membership wants to become a member
+        - When a user with a membership wants to register with another company (i.e. a second "membership application")
+        - When a users membership is renewed (precise business rules unknown(?), but some sort of review has been mentioned)
+ 
 #### Demos - Stories under development:
   - Member renews membership (pays membership fee)
   - User pays membership fee, admin accepts application, user is now a member
