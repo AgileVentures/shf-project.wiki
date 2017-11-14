@@ -72,6 +72,7 @@ We meet with the **client** every other week. (That's as often as her schedule c
   - [Run webhook(s) in development](https://github.com/AgileVentures/shf-project/wiki/Run-web-hook(s)-in-development)
   - [Work-around for Capybara driver visibility to select field option values](https://github.com/AgileVentures/shf-project/wiki/Work-around-to-Capybara-webdriver-visibility-to-%22select%22-fields)
   - [Execute HIPS payment processing in development](https://github.com/AgileVentures/shf-project/wiki/Execute-HIPS-payment-processing-in-development)
+  - [Fix test error "PG::UndefinedTable: ERROR: relation "membership_number_seq" does not exist"](https://github.com/AgileVentures/shf-project/wiki/Fix-test-error-%22PG::UndefinedTable:-ERROR:--relation-%22membership_number_seq%22-does-not-exist%22)
 
 ### Resources:
  - [[Mapping and Geolocating | Mapping-and-Geolocation-in-Ruby-on-Rails]]
