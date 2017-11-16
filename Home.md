@@ -7,7 +7,7 @@
      - SHF marketing and publicity campaign to kick off before then
 
 
-#### Current Sprint: _Sprint 27_  _(ends 30 Oct)_
+#### Current Sprint: _Sprint 29_  _(ends 27 Nov)_
    
 - Next [Team Meeting](https://github.com/AgileVentures/shf-project/wiki/Team-Meetings) on our regular schedule of every Monday and Thursday at 16:30 UTC
 
