@@ -49,15 +49,15 @@ We need to know if there is some information that needs to be shown when someone
 
 
 
-**C. "Members" vs. "users"  _or_ Individual membership status and how it relates to the Company status**
+**C. Individual membership status and how it might relate to the Company status**
 
 The next set of questions relate to how we should restrict member access to, and use of, the SHF member site, relative to payment of the license fee.
 
-- *User vs. Member* definitions
+- definitions: "user" vs. "member"
 
-For background, please be aware that we will soon enable online (on the site) membership fee payments (for new and existing members).  Also, here we refer to a person who is not yet a member, but has applied to become one, as a "user".  This is distinct from a "member".  Also, before a user can become a member, he or she has to 1) have an approved application, and 2) have paid the membership fee.
+   For background, please be aware that we will soon enable online (on the site) membership fee payments (for new and existing SHF members).  Also, here we refer to a person who is not yet a member, but has applied to become one, as a _"user"._  This is distinct from a _"member"._  Also, before a user can become a member, he or she has to 1) have an approved application, and 2) have paid the membership fee.  (Here is a diagram showing that: https://docs.google.com/drawings/d/1EC5YMjfGsPbibyAf5X_uO6u6sPyCgq_dWP9uEax-_Do/edit?usp=sharing )
 
-1. If a user is associated with a new (to SHF) company, should the user also have to pay the license fee before becoming a member (that is, add a third requirement to those listed above)?
+1. If a user is associated with a new (to SHF) company, should the user also have to pay the license fee _before_ becoming a member (that is, add a third requirement to those listed above: (1) the application must be approved, (3) they must pay an individual membership fee, _and_ (3) the license fee must be paid)?
 
 2. Alternatively, should we impose a restriction on the use of the SHF website for any member associated with a company for which the license fee has not been paid (probably because the license fee term has expired and has not yet been renewed)?
   - If "yes", one proposal is the the company page is not visible to anyone other than the members associated with that company.  (That is, the company will not appear in company lists, nor be shown on a map, nor show up in search results.)
