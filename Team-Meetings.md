@@ -1,3 +1,32 @@
+### Notes for 16 November 2017 (sprint 29)
+
+#### Questions for SHF Organization related to H-Branding
+
+1. Is the correct term for the availability of a member to access H-Branding rights a "license"?
+
+2. Exactly what rights does the license give to the member?
+  - Use of SHF images?
+  - Use of SHF name/image/website link/etc. in separate company-specific materials?
+  - Other?
+3. Should we have "terms and conditions" (or similar legal language) for the license available on the website?
+  - If "yes", should we confirm member agreement with the language before member can pay the license fee?
+  - In the current payment process (email? paper invoice?) is there any related language (or link to website) for this purpose?
+
+The next set of questions relate to how we should restrict member access to, and use of, the SHF member site, relative to payment of the license fee.
+
+For background, please be aware that we will soon enable online (on the site) membership fee payments (for new and existing members).  Also, here we refer to a person who is not yet a member, but has applied to become one, as a "user".  This is distinct from a "member".  Also, before a user can become a member, he or she has to 1) have an approved application, and 2) have paid the membership fee.
+
+1. If a user is associated with a new (to SHF) company, should the user also have to pay the license fee before becoming a member (that is, add a third requirement to those listed above)?
+
+2. Alternatively, should we impose a restriction on the use of the SHF website for any member associated with a company for which the license fee has not been paid (probably because the license fee term has expired and has not yet been renewed)?
+  - If "yes", one proposal is the the company page is not visible to anyone other than the members associated with that company.  (That is, the company will not appear in company lists, nor be shown on a map, nor show up in search results.)
+
+3. Other ideas for how to manage - and encourage - the payment of the license fee?
+
+
+
+---
+
 ### Agenda & notes for 6 November 2017 (sprint 28)
 
 We decided that we will go with Robert's proposed initial process for [applications](https://github.com/AgileVentures/shf-project/wiki/Some-Thoughts-on-Restructuring-MembershipApplication) 
