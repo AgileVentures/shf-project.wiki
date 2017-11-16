@@ -1,8 +1,8 @@
 ## Important Upcoming Events:
 
 - Next **[Client review meeting](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)**:   
-**MONDAY, 13 November, 2017 19:00 UTC (= 20:00 Stockholm time)**
-
+**MONDAY, Monday, November 27, 2017 19:00 UTC (= 20:00 Stockholm time)**
+   - lots of membership renewals at the end of the year
    - big dog industry fair in Stockholm december 16 - 17
      - SHF marketing and publicity campaign to kick off before then
 
