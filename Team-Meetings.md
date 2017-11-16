@@ -13,6 +13,7 @@
   - In the current payment process (email? paper invoice?) is there any related language (or link to website) for this purpose?
 
 The next set of questions relate to how we should restrict member access to, and use of, the SHF member site, relative to payment of the license fee.
+- *User vs. Member* definitions
 
 For background, please be aware that we will soon enable online (on the site) membership fee payments (for new and existing members).  Also, here we refer to a person who is not yet a member, but has applied to become one, as a "user".  This is distinct from a "member".  Also, before a user can become a member, he or she has to 1) have an approved application, and 2) have paid the membership fee.
 
@@ -20,10 +21,14 @@ For background, please be aware that we will soon enable online (on the site) me
 
 2. Alternatively, should we impose a restriction on the use of the SHF website for any member associated with a company for which the license fee has not been paid (probably because the license fee term has expired and has not yet been renewed)?
   - If "yes", one proposal is the the company page is not visible to anyone other than the members associated with that company.  (That is, the company will not appear in company lists, nor be shown on a map, nor show up in search results.)
+  - what is the _goal?_ for doing this?
 
 3. Other ideas for how to manage - and encourage - the payment of the license fee?
 
 
+####  Error notification:  ExceptionNotification, Errbit = 2 possible gems/tools. 
+- Errbit requires separate Rails process(es) running (errors would be sent from SHF (Rails system) to ErrBit (Rails system) for tracking.  Can the production server handle that?
+- ExceptionNotification is just that: simple notification of any errors/exceptions is sent out
 
 ---
 
