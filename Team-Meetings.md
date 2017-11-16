@@ -30,6 +30,11 @@ For background, please be aware that we will soon enable online (on the site) me
 - Errbit requires separate Rails process(es) running (errors would be sent from SHF (Rails system) to ErrBit (Rails system) for tracking.  Can the production server handle that?
 - ExceptionNotification is just that: simple notification of any errors/exceptions is sent out
 
+We decided that **ExceptionNotification gem is the right thing to go with now.**  Ashley will keep going inwith it (see PT chore https://www.pivotaltracker.com/story/show/150986565 )
+
+Adding a 2nd Rails application with ErrBit would add complexity that isn't absolutely needed at this point; there is no compelling scenario for it.  (And would possibly require more $ for the production server on DigitalOcean.)   But it's good to know about.
+
+
 ---
 
 ### Agenda & notes for 6 November 2017 (sprint 28)
