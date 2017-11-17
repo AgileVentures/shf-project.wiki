@@ -10,8 +10,8 @@ This is typically due to the schema not being up to date in the test DB.  To fix
 
 1. Update the `schema.rb` file:
 
-> rails db:schema:dump
+> bundle exec rails db:schema:dump
 
 2. Update the schema in the test DB:
 
-> rails db:test:prepare
+> bundle exec rails db:test:prepare
