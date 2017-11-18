@@ -4,13 +4,29 @@ For a development environment, webhooks present a problem in that the end point 
 
 Read about and get the tool [here](https://ngrok.com).  [This](https://www.lullabot.com/articles/exposing-callback-and-webhook-urls-on-localhost) also contains a good discussion as to how to set up `ngrok`.
 
-Once you've installed and run the tool, you'll see something like this is your terminal window:
+### Running ngrok with SHF:
 
-(image to come - in the meantime see image file in PR associated with payments)
+#### 1. Run `ngrok` from the command line (terminal): `ngrok http <port-your-rails-app-uses>`
 
-Note that the port to use is the port for your rails server.  (Often this is port `3000`.)
+  - If you're running on the **default Rails port 3000** you'll see something like
 
-Then, create the file `.env.development` in the app home directory, and add this line to that file:
+     _Rails 5.1.0 application starting in development on http://0.0.0.0:3000_
+
+     when you start the application.  The **port number** is the number that comes at the end of that line, after the `:`
+
+     And you can start ngrok like this:
+```
+      ngrok http 3000
+```
+
+
+#### 2. Once `ngrok` starts, you'll see something like this is your terminal window:
+
+![Terminal Output showing ngrok running](https://raw.githubusercontent.com/AgileVentures/shf-project/develop/docs/wiki/ngrok_terminal_output.png)
+
+#### 3. Add ENV variables to `.env.development`
+
+Create the file `.env.development` in the app home directory (if it doesn't already exist), and add this line to that file:
 ```
 SHF_DEV_WEBHOOK_HOST = '<ngrok-host-url>'
 ```
@@ -25,7 +41,7 @@ You may need to 'whitelist' the ngrok IP address so that your rails server will 
 config.web_console.whitelisted_ips = '207.159.142.100'
 ```
 
-Replace '207.159.142.100' with the IP address that ngrok uses to connect to your local machine.  You can see this address in your rails logs, or go to the webpage that displays your ngrok status (usually `http://localhost:4040`) and look for the IP address.
+Replace '207.159.142.100' with the IP address that ngrok uses to connect to your local machine.  You can see this address in your rails logs, or go to the webpage that displays your ngrok status (whatever the terminal windows shows for the "Web Interface" [usually `http://localhost:4040`]) and look for the IP address.
 
 
 
