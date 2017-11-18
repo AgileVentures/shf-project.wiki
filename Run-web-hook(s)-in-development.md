@@ -6,7 +6,9 @@ Read about and get the tool [here](https://ngrok.com).  [This](https://www.lulla
 
 ### Running ngrok with SHF:
 
-#### 1. Run `ngrok` from the command line (terminal): `ngrok http <port-your-rails-app-uses>`
+#### 1. Run `ngrok` from the command line (terminal):
+
+ `ngrok http <port-your-rails-app-uses>`
 
   - If you're running on the **default Rails port 3000** you'll see something like
 
