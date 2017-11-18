@@ -37,13 +37,18 @@ Where the host url is that shown in the terminal window.  For example:
 SHF_DEV_WEBHOOK_HOST = 'http://a7c25d48.ngrok.io'
 ```
 
+#### 4. You may need to whitelist ngrok 
+
 You may need to 'whitelist' the ngrok IP address so that your rails server will allow the connection from that remote (IP) address.  To do so, add the following line to your `config/environments/development.rb` file:
 
 ```
 config.web_console.whitelisted_ips = '207.159.142.100'
 ```
 
-Replace '207.159.142.100' with the IP address that ngrok uses to connect to your local machine.  You can see this address in your rails logs, or go to the webpage that displays your ngrok status (whatever the terminal windows shows for the "Web Interface" [usually `http://localhost:4040`]) and look for the IP address.
+Replace '207.159.142.100' with the IP address that ngrok uses to connect to your local machine.  
+
+You can see the address in your rails logs, or go to the webpage that displays your ngrok status (whatever the terminal windows shows for the "Web Interface" [usually `http://localhost:4040`]) and look for the IP address.
+If you don't see an IP address (a group of numbers), then you can take URL given for the ngrok server (probably something like "tunnel.us.ngrok.com") and look up the IP address.  You can Google for websites that will tell you the IP address of a website or URL, or you can `ping` the url at the commandline and see the IP address shown.
 
 
 
