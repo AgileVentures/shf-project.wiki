@@ -1,6 +1,3 @@
-_this is still a draft being worked on. - Ashley_
-
-
 #### Questions for SHF Organization related to H-Branding
 
 **A. What exactly does a company get when they pay the "H-branding fee"?**
@@ -44,45 +41,5 @@ Definition of a "user" vs. "member":   For background, please be aware that we w
 
 
 **C. Other ideas for how to manage - and encourage - the payment of the license fee?**
-
----
-
-#### Scenarios: These can help us think through the business goals and rules.  Exactly what happens if a fee is or is not paid is still up for discussion and exploration.  These are just suggestions so that we can think through the possibilities.
-
-
-**- Ny / New members and companies**
-
-1. Lars is the only employee for his company "Lars Pups". His application is approved and he pays for both his membership and the H-branding fee on 1 January 2018.  
-  - Lars can use the H-brand images on his company pages until 31 december 2018 and his company information will be visible to the public on the SHF site (in lists and maps) until 31 december 2018 (or longer if an SHF admin decides that is appropriate).
-
-
-2.  Lars is the only employee for his company "Lars Pups". His application is approved but he pays only for his individual membership on 1 January 2018.
-  - no information about his company "Lars Pups" will be visible on the SHF site.  he can't use the H-brand images on anything relating to his company
-
-
-3. "Pup Pensionat" is a company with 2 employees: Susanna and Pat.  Susanna was approved and paid for her membership on 1 januari 2018 but did not pay any H-branding fee for the company. Pat was approved and paid for his membership on 1 feburari 2018.  The H-branding fee for "Pup Pensionat" still has not been paid.
-   - will both Susanna and Pat get reminder emails that the H-branding fee for Pup Pensionat needs to be paid?
-   - can Susanna say on social media that she meets the SHF quality standards?  (and Pat, too?)  
-      - Can they mention their company?
-
-4. A company paid their H-branding fee on 1 January 2017.  It has 4 employees and their memberships all expired on 1 September 2017.  
-
-
-**- Förnyelser / Renewals**
-   - what happens to a company if no employees are approved for renewed memberships?  If the H-branding fee for a company has been paid, but none of the employees are renewed (because they did not meet the criteria and/or didn't pay their membership fee)?
-
-5. "Happy Hunds" is a company with 3 employees. All employees became members (approved and paid) 2017 _and_ Happy Hunds paid their H-branding fee on 1 januari 2017. 
-
-On 1 januari 2018 (the next year), all 3 employees were approved and paid their individual membership renewal fees.  But the H-branding fee has not been paid.
-  - will all employees get a reminder email before the company H-branding fee is due?
-  - SHF admin will see that the company is past due and can set it to not visible to the public (= "not visible")
-  - a reminder email will go out when the h-branding fee is past due on 2 januari 2018
-  - a 2nd reminder email will go out on ______ (weekly? 2 weeks?)
-
-  - at what point will the information for the company be archived / removed totally from the system (there is no more detailed company page that can be edited by members)?
-
-
-
-6. I’m a new member and I belong to 1 company, and no branding fee has been paid for my company, although that company already had members before I became a member (it just lapsed)
 
 
