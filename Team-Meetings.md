@@ -31,7 +31,7 @@ _ Note items for discussion and put them in the "parking lot"_
 
 ### 5. Ready with client demo(s)?
 
-Next client meeting: ?
+Next client meeting: Monday, November 27, 2017 19:00 UTC
 
 
 ### 6. Other  
