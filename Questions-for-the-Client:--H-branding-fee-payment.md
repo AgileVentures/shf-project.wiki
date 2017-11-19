@@ -32,7 +32,7 @@ We need to know if there is some information that needs to be shown when someone
 
 The next set of questions relate to how we should restrict member access to, and use of, the SHF member site, relative to payment of the license fee.
 
-Definition of a "user" vs. "member":   For background, please be aware that we will soon enable online (on the site) membership fee payments (for new and existing SHF members).  Also, here we refer to a person who is not yet a member, but has applied to become one, as a _"user"._  This is distinct from a _"member"._  Also, before a user can become a member, he or she has to 1) have an approved application, and 2) have paid the membership fee.  (Here is a diagram showing that: https://docs.google.com/drawings/d/1EC5YMjfGsPbibyAf5X_uO6u6sPyCgq_dWP9uEax-_Do/edit?usp=sharing )
+Definition of a "user" vs. "member":   For background, please be aware that we will soon enable online (on the site) membership fee payments (for new and existing SHF members).  Also, here we refer to a person who is not yet a member, but has applied to become one, as a _"user"._  This is distinct from a _"member"._  Also, before a user can become a member, he or she has to 1) have an approved application, and 2) have paid the membership fee.  
 
 1. If a user is associated with a new (to SHF) company, should the user also have to pay the license fee _before_ becoming a member (that is, add a third requirement to those listed above: (1) the application must be approved, (2) they must pay an individual membership fee, _and_ (3) the license fee must be paid?
 
