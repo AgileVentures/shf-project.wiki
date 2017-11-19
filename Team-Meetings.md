@@ -1,3 +1,56 @@
+
+### Agenda & notes for 20 November 2017 (sprint 29)
+
+present: 
+
+### 1. Scrum 
+_ Note items for discussion and put them in the "parking lot"_
+
+
+### 2. Parking lot items  
+ - Questions for client -- Kicki (has many different addresses, different companies)
+
+   - questions: [H-branding and payments](https://github.com/AgileVentures/shf-project/wiki/Questions-for-the-Client:--H-branding-fee-payment)
+   - multiple addresses
+
+### 3. Review finished/delivered stories/chores/bugs  
+
+
+### 4. Current Sprint work
+
+
+#### Follow-up task(s):
+
+
+
+#### Any BLOCKERs?
+   - any pair programming that would be helpful?
+
+### 5. Ready with client demo(s)?
+
+Next client meeting: ?
+
+
+### 6. Other  
+
+
+
+
+### Priorities 
+_This is here as an explicit reminder so that if these are not the things we're really working on, we can talk about it._
+
+1. payments integration  
+2. Dinkurs.se integration  
+3. social media sharing  
+4. e-mail system & emails sent out (must be finished by January 2018)
+  
+***
+  
+
+
+
+
+
 ### Notes for 16 November 2017 (sprint 29)
 
 #### Questions for SHF Organization related to H-Branding
