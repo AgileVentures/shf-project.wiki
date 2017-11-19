@@ -13,6 +13,9 @@ _ Note items for discussion and put them in the "parking lot"_
    - questions: [H-branding and payments](https://github.com/AgileVentures/shf-project/wiki/Questions-for-the-Client:--H-branding-fee-payment)
    - multiple addresses
 
+ - Failing cucumber scenario [modal: admin updates user membership status PR #401)](https://github.com/AgileVentures/shf-project/pull/401)
+
+
 ### 3. Review finished/delivered stories/chores/bugs  
 
 
