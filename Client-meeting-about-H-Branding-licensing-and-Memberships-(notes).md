@@ -1,4 +1,4 @@
-# Notes from the meeting about SHF "H-branding" company fees, membership fees, and membership 
+# Meeting Notes: SHF "H-branding" company fees, membership fees, and membership 
 ### 20 november, 2018
 
 ### present:  
