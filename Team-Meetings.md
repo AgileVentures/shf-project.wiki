@@ -21,6 +21,12 @@ _ Note items for discussion and put them in the "parking lot"_
 
 ### 4. Current Sprint work
 
+- Good discussion about migrations:
+   - what should we do about migrations that are old and do `up` and `down` things that 
+     - once it's been deployed to production, then any logic for `up` and `down` doesn't really matter.  But it can be helpful to keep in the code anyway (i.e. don't 'squash' or get rid of old migrations) so that we can look back and learn from them
+     - not necessary to make sure that `up` or `down` logic work _all_ the way back through all old migrations (schemas); only necessary to do them from where the last deployed migration is
+  
+
 
 #### Follow-up task(s):
 
