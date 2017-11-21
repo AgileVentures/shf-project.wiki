@@ -1,7 +1,49 @@
+_This is a basic agenda for our team meetings.  You can copy this into meeting notes and then fill out the date and sprint number as needed._
+
+
+## Agenda for 27 November, 2017 (sprint 29)  
+_Note items for discussion and put them in the "parking lot"_
+
+
+### 1. Scrum
+
+
+
+### 2. Parking lot items
+
+- [Ashley] Background jobs: It's time to talk about / decide on what to use for background jobs (Sidekiq + Redis? etc).  
+  Email notifications will make the server slow & users wait for emails to be processed and sent.  Expected higher application usage given that we're adding features that members want _and_ the SHF marketing campaign = more site visitors.  All that means that we need to pay attention to what will make the server (and thus users) wait until something finishes processing vs. what can be sent to a background job/process.
+
+
+### 3. Review finished/delivered stories/chores/bugs**
+_Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
+
+
+- [Ashley] demo Exception Notifications (PR #402), including capistrano tasks rails:console and rails:dbconsole (PR #400)
+
+
+
+### 4. Current Sprint Work: Review outstanding stories/chores/bugs
+
+
+#### Any BLOCKERs?
+
+#### Any pair programming that would be helpful?
+
+### 5. Ready with client demo(s)?
+
+
+### 6. Other items
+
+ 
+---
+
+
+
 
 ### Agenda & notes for 20 November 2017 (sprint 29)
 
-present: 
+present: Patrick, Ashley, Robert, Susanna
 
 ### 1. Scrum 
 _ Note items for discussion and put them in the "parking lot"_
