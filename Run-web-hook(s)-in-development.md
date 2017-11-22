@@ -57,8 +57,10 @@ You can see the address in your rails logs if you've already tried an action tha
   1. Make sure you have the SHF Rails app running.  
   2. Go to the the "Web interface" page that ngrok shows in the terminal. This is the local webpage that displays your ngrok status.  It's usually `http://localhost:4040`.  It will look something like this:
 
+![ngrok web interface page with data after a visit](https://raw.githubusercontent.com/AgileVentures/shf-project/develop/docs/wiki/ngrok-before-visit.png)
 
-  3. Click on one of those links.  Doing so will take you through the tunnel that ngrok has set up to the SHF app running on your local machine.  Ex: I click on the "http://be46399a.ngrok.io" link above, and that takes me to some ngrok server, which then assign a random IP address that ngrok map to my local machine.  So:  http://be46399a.ngrok.io -> ngrok server -> random IP address assigned -> my local machine.
+
+  3. Click on one of the _tunnel URL_ links.  Doing so will take you through the tunnel that ngrok has set up to the SHF app running on your local machine.  Ex: I click on the "http://be46399a.ngrok.io" link above, and that takes me to some ngrok server, which then assign a random IP address that ngrok map to my local machine.  So:  http://be46399a.ngrok.io -> ngrok server -> random IP address assigned -> my local machine.
 
 
   4. Once you have visited your site, go back to the ngrok Web Interface page.  You should now see that ngrok has sent through a GET request to you.  You can now see the IP address that ngrok used.  _That is the IP address to whitelist._
