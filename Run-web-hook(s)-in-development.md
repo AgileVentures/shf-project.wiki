@@ -70,6 +70,6 @@ You can see the address in your rails logs if you've already tried an action tha
 
 
 
-Don't forget that each time you restart ngrok it will assign a _new random address to you_  and you'll need to update the information SHF.
+Don't forget that each time you restart ngrok it will assign a _new random address to you_  and you'll need to update the the IP address to whitelist and `SHF_DEV_WEBHOOK_HOST`. 
 
 
