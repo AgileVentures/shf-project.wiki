@@ -2,7 +2,11 @@ Webhooks provide a type of "reverse" API, in that the SHF app presents a end poi
 
 For a development environment, webhooks present a problem in that the end point (in our app) has to be accessible via HTTP over the internet.  To solve this problem, you can use `ngrok`.  This sets up a proxy on your machine that bridges your localhost to an external service, which in turn receives the webhook calls and forwards then to localhost.
 
-Read about and get the tool [here](https://ngrok.com).  [This](https://www.lullabot.com/articles/exposing-callback-and-webhook-urls-on-localhost) also contains a good discussion as to how to set up `ngrok`.
+Read about and get the tool [here](https://ngrok.com).  [This article by lullabot](https://www.lullabot.com/articles/exposing-callback-and-webhook-urls-on-localhost) also contains a good discussion as to how to set up `ngrok`.
+
+Some things to keep in mind if you're using the **free version** of ngrok:
+- you need to ensure ngrok is running each time you restart your system (and are planning on using webhooks in development)
+- ngrok will assign you a random web address _each time it starts_ so you'll need to update SHF_DEV_WEBHOOK_HOST and the whitelisted IP each time (steps 3 & 4 below)
 
 ### Running ngrok with SHF:
 
@@ -32,7 +36,7 @@ Create the file `.env.development` in the app home directory (if it doesn't alre
 ```
 SHF_DEV_WEBHOOK_HOST = '<ngrok-host-url>'
 ```
-Where the host url is that shown in the terminal window.  For example:
+Where the host url is the forwarding url shown in the terminal window.  For example:
 ```
 SHF_DEV_WEBHOOK_HOST = 'http://a7c25d48.ngrok.io'
 ```
@@ -47,9 +51,20 @@ config.web_console.whitelisted_ips = '207.159.142.100'
 
 Replace '207.159.142.100' with the IP address that ngrok uses to connect to your local machine.  
 
-You can see the address in your rails logs, or go to the webpage that displays your ngrok status (whatever the terminal windows shows for the "Web Interface" [usually `http://localhost:4040`]) and look for the IP address.
-If you don't see an IP address (a group of numbers), then you can take URL given for the ngrok server (probably something like "tunnel.us.ngrok.com") and look up the IP address.  You can Google for websites that will tell you the IP address of a website or URL, or you can `ping` the url at the commandline and see the IP address shown.
+You can see the address in your rails logs if you've already tried an action that calls a webhook,
+
+ or: Make a visit to the app from the ngrok web interface page.  ngrok will then establish a connection and you'll see the IP address that it uses on the web interface:
+  1. Make sure you have the SHF Rails app running.  
+  2. Go to the the "Web interface" page that ngrok shows in the terminal. This is the local webpage that displays your ngrok status.  It's usually `http://localhost:4040`.  It will look something like this:
 
 
+
+
+  3. Click on one of those links.  Doing so will take you through the tunnel that ngrok has set up to the SHF app running on your local machine.  Ex: I click on the "http://be46399a.ngrok.io" link above, and that takes me to some ngrok server, which then assign a random IP address that ngrok map to my local machine.  So:  http://be46399a.ngrok.io -> ngrok server -> random IP address assigned -> my local machine.
+
+
+  4. Once you have visited your site, go back to the ngrok Web Interface page.  You should now see that ngrok has sent through a request to you.  You can now see the IP address that ngrok used.  _That is the IP address to whitelist._
+
+Don't forget that each time you restart ngrok it will assign a _new random address to you_  and you'll need to update the information SHF.
 
 
