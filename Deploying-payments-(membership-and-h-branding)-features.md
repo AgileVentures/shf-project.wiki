@@ -12,16 +12,31 @@ rake payments:branding_2017
 ```
 
 Results should be see in stdout.  Also, confirm by checking logs:
+
 ```
-users_member_status
-membership_payment_2017
-companies_branding_payment_2017
+  users_member_status
+  membership_payment_2017
+  companies_branding_payment_2017
 ```
 
-4. Test membership payments using dev/test HIPS account (use test SHF account or admin account)
+Confirm user member status in users `index` view.
 
-  - In `initializers/hips_service.rb`, set these ENV vars to the values for the dev HIP account:
+Confirm member payment status in user `show` view.
+
+Confirm company payment status in company `show` view.
+
+4. Test membership payments using dev/test HIPS account (use test SHF (member) account or admin account)
+
+  - In `initializers/hips_service.rb`, set these ENV vars to the values for the dev HIPS account:
     - HIPS_PRIVATE_KEY
     - HIPS_PUBLIC_KEY
 
-5. Test branding payments using dev/test HIPS account
+  - Start the app, login, go to user `show` view, execute membership payment using HIPS test credit card
+
+  - Confirm expire date has been advanced to Dec 31, 2018.
+
+  - Confirm webhook activity in `HIPS.log`.
+
+  - In `rails console`, delete the Payment record created by this test.
+
+5. Test branding payments using dev/test HIPS account (procedure essentially same as above)
