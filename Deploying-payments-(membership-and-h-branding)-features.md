@@ -50,3 +50,7 @@ Confirm company payment status in company `show` view.
 7. Test branding payments using _real_ HIPS account
 
   - Procedure same as step 5, except using public and private keys for "real" SHF HIPS account.
+
+7. Optional: test payment(s) using real HIPS account _and_ process actual payment
+
+  - Credit card, invoice, SWISH
