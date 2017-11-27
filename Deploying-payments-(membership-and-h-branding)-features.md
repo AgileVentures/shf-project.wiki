@@ -21,10 +21,8 @@ companies_branding_payment_2017
 
 Confirm data changes by checking:
 
-  - [ ] User member status in users `index` view.
-
+  - User member status in users `index` view.
   - Member payment status in user `show` view.
-
   - Company payment status in company `show` view.
 
 4. Test membership payments using dev/test HIPS account (use test SHF (member) account or admin account)
@@ -55,6 +53,6 @@ Confirm data changes by checking:
 
   - Procedure same as step 5, except using public and private keys for "real" SHF HIPS account.
 
-7. Optional: test payment(s) using real HIPS account _and_ process actual payment
+8. Optional: test payment(s) using real HIPS account _and_ process actual payment
 
   - Credit card, invoice, SWISH
