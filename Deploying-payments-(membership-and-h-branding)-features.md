@@ -39,4 +39,14 @@ Confirm company payment status in company `show` view.
 
   - In `rails console`, delete the Payment record created by this test.
 
-5. Test branding payments using dev/test HIPS account (procedure essentially same as above)
+5. Test branding payments using dev/test HIPS account
+
+  - Procedure essentially same as step 4, except using company `show` view.
+
+6. Test membership payments using _real_ HIPS account
+
+  - Procedure same as step 4, except using public and private keys for "real" SHF HIPS account.
+
+7. Test branding payments using _real_ HIPS account
+
+  - Procedure same as step 5, except using public and private keys for "real" SHF HIPS account.
