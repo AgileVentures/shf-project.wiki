@@ -60,6 +60,9 @@ We meet with the **client** every other week. (That's as often as her schedule c
   - [Production server configuration](https://github.com/AgileVentures/shf-project/wiki/Production-server)
   - [Pushing to the development and production servers](https://github.com/AgileVentures/shf-project/wiki/Pushing-to-the-development-and-production-servers)
 
+### Deployment Notes
+  - [Payments deployment](https://github.com/AgileVentures/shf-project/wiki/Deploying-payments-(membership-and-h-branding)-features)
+
 ### How-tos:
   - [How to Use I18n to Localize SHF](https://github.com/AgileVentures/shf-project/wiki/How-to-Use-I18n-to-Localize-SHF) : A guide for using I18n to localize SHF, with an example that walks through localizing a menu
   - [Notes on looking at DB info on Heroku](https://github.com/AgileVentures/shf-project/wiki/Notes-on-looking-at-DB-info-on-Heroku-(postgres))
