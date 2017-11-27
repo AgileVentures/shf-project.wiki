@@ -26,6 +26,10 @@
 
   - What is preferred timing for payment implementation?
 
+  - What is status of the SSL certificate?
+
+  - When should we be sending emails, and which are the priority ones?
+
 ### 4. Review "new" client experiences, issues discovered, etc.
 
 ### 5. Confirm date and time for next client meeting
