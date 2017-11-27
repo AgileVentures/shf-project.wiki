@@ -14,6 +14,10 @@ _Note items for discussion and put them in the "parking lot"_
 - [Ashley] Background jobs: It's time to talk about / decide on what to use for background jobs (Sidekiq + Redis? etc).  
   Email notifications will make the server slow & users wait for emails to be processed and sent.  Expected higher application usage given that we're adding features that members want _and_ the SHF marketing campaign = more site visitors.  All that means that we need to pay attention to what will make the server (and thus users) wait until something finishes processing vs. what can be sent to a background job/process.
 
+- [Patrick] Moving away from data management in migrations
+
+- [Patrick] Checklist for [payments deployment](https://github.com/AgileVentures/shf-project/wiki/Deploying-payments-(membership-and-h-branding)-features)
+
 
 ### 3. Review finished/delivered stories/chores/bugs**
 _Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
