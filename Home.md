@@ -1,11 +1,14 @@
 ## Important Upcoming Events:
 
 - Next **[Client review meeting](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)**:   
-**MONDAY, Monday, November 27, 2017 19:00 UTC (= 20:00 Stockholm time)**
+**TUESDAY, December 5, 2017 19:00 UTC (= 20:00 Stockholm time)**
+   - this is an _extra_ client meeting so that we can keep making progress on _Payments_
+     - SHF Board meeting the next day (Wednesday 6 December), so Bella and Susanna can tell the board about the progress and status. (And hopefully get a group of "payment beta testers")
    - lots of membership renewals at the end of the year
    - big dog industry fair in Stockholm december 16 - 17
      - SHF marketing and publicity campaign to kick off before then
 
+- (We we will have the regular, every other week, client meeting the week of 11 December.)
 
 #### Current Sprint: _Sprint 29_  _(ends 27 Nov)_
    
