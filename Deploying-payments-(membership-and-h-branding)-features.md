@@ -45,6 +45,8 @@ Confirm company payment status in company `show` view.
 
 6. Test membership payments using _real_ HIPS account
 
+  - This will require a "Sales Channel", in the SHF account, that is set to "Test" mode. 
+
   - Procedure same as step 4, except using public and private keys for "real" SHF HIPS account.
 
 7. Test branding payments using _real_ HIPS account
