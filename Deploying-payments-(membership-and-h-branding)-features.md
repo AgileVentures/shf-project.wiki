@@ -14,16 +14,18 @@ rake payments:branding_2017
 Results should be see in stdout.  Also, confirm by checking logs:
 
 ```
-  users_member_status
-  membership_payment_2017
-  companies_branding_payment_2017
+users_member_status
+membership_payment_2017
+companies_branding_payment_2017
 ```
 
-Confirm user member status in users `index` view.
+Confirm data changes by checking:
 
-Confirm member payment status in user `show` view.
+  - [ ] User member status in users `index` view.
 
-Confirm company payment status in company `show` view.
+  - Member payment status in user `show` view.
+
+  - Company payment status in company `show` view.
 
 4. Test membership payments using dev/test HIPS account (use test SHF (member) account or admin account)
 
