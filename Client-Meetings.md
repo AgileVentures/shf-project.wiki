@@ -33,7 +33,7 @@
 ### 4. Review "new" client experiences, issues discovered, etc.
 
 ### 5. Confirm date and time for next client meeting
-  - *Tuesday, December 11, 2017 19:00 UTC (= 20:00 Stockholm time) ?*
+  - *Tuesday, December 5, 2017 19:00 UTC (= 20:00 Stockholm time) ?*
 
 ---
 
