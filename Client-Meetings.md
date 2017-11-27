@@ -16,7 +16,6 @@
   - Target - be ready to move code to production next week, contingent on:
     - Client acceptance
     - SHF organizational readiness (e.g. user communication ready to go out, etc.)
-    - **What is SWISH readiness status?**
 
 #### Status update - Dinkurs integration
   - Experimenting with pulling event information from Dinkurs
