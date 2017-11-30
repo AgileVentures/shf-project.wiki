@@ -1,5 +1,29 @@
 _This is a basic agenda for our team meetings.  You can copy this into meeting notes and then fill out the date and sprint number as needed._
 
+## Agenda for 30 November, 2017 (sprint 30)  
+_Note items for discussion and put them in the "parking lot"_
+
+### 1. Scrum
+
+### 2. Parking lot items
+
+### 3. Review finished/delivered stories/chores/bugs**
+
+### 4. Current Sprint Work: Review outstanding stories/chores/bugs
+
+#### Any BLOCKERs?
+
+#### Any pair programming that would be helpful?
+
+### 5. Readiness for beta testing payments (next week)
+  - SSL cert installed
+  - SHF HIPS account created
+    - Channel 1: set to "live"
+    - Channel 2: set to "test"
+  - Beta testers identified
+
+### 6. Other items
+
 
 ## Agenda for 27 November, 2017 (sprint 29)  
 _Note items for discussion and put them in the "parking lot"_
