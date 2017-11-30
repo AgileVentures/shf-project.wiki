@@ -32,6 +32,10 @@ Ex:
  (You can see the tiny method that defines Date.current in the ActiveSupport gem: activesupport-5.1.0/lib/active_support/core_ext/date/calculations.rb)
 
 
+Using **`Time.zone.___`** everywhere possible _draws explicit attention to the code being aware of the time zone,_ and it keeps everything similar.
+
+
+
 Also, using `Time.zone._____` will make it easy to move forward and display things in CET easily. (And easy, too, to perhaps allow individual users to set their own time zone in the future).
 
 
