@@ -1,5 +1,40 @@
 _This is a basic agenda for our team meetings.  You can copy this into meeting notes and then fill out the date and sprint number as needed._
 
+
+## Agenda for 30 November, 2017 (sprint 30)  
+_Note items for discussion and put them in the "parking lot"_
+
+### 1. Scrum
+
+### 2. Parking lot items
+
+- Client DEMO tomorrow: Payments!
+
+- Refactoring [Ashley]: We should only load JS needed for the current page. Because we load _all javascript files_ for every page, we are getting js calls for stuff even if we're not using it on the current page (e.g. maps, HIPS):
+   - HIPS.js does a call on _every page!_ `https://api.hips.com/v1/tracker/`  (Looks like they're reporting the IP address)
+   - seems that there is at least 1 call to Google Maps stuff (Google Authentication service call)
+   - this is not high priority (getting payments to work + DinKurs stuff) is definitely the right focus.  But this _bugs me_
+
+### 3. Review finished/delivered stories/chores/bugs**
+
+### 4. Current Sprint Work: Review outstanding stories/chores/bugs
+
+#### Any BLOCKERs?
+
+#### Any pair programming that would be helpful?
+
+### 5. Readiness for beta testing payments (next week)
+  - SSL cert installed
+  - SHF HIPS account created
+    - Channel 1: set to "live"
+    - Channel 2: set to "test"
+  - Beta testers identified
+
+### 6. Other items
+
+---
+
+
 ## Agenda for 30 November, 2017 (sprint 30)  
 _Note items for discussion and put them in the "parking lot"_
 
