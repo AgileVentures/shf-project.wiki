@@ -13,7 +13,8 @@ _Note items for discussion and put them in the "parking lot"_
 - Refactoring [Ashley]: We should only load JS needed for the current page. Because we load _all javascript files_ for every page, we are getting js calls for stuff even if we're not using it on the current page (e.g. maps, HIPS):
    - HIPS.js does a call on _every page!_ `https://api.hips.com/v1/tracker/`  (Looks like they're reporting the IP address)
    - seems that there is at least 1 call to Google Maps stuff (Google Authentication service call)
-   - this is not high priority (getting payments to work + DinKurs stuff) is definitely the right focus.  But this _bugs me_
+   - this is _no_t high priority  But this _bugs me_
+
 
 ### 3. Review finished/delivered stories/chores/bugs**
 
@@ -30,7 +31,12 @@ _Note items for discussion and put them in the "parking lot"_
     - Channel 2: set to "test"
   - Beta testers identified
 
+
+
 ### 6. Other items
+
+- Client question:  Email sent when an applicant is approved [Ashley]
+   Should there be more text that explains the value of completing information for their company?  (So that is is visible to the public?)
 
 ---
 
