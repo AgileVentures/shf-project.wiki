@@ -10,7 +10,7 @@
 
 - (We we will have the regular, every other week, client meeting the week of 11 December.)
 
-#### Current Sprint: _Sprint 29_  _(ends 27 Nov)_
+#### Current Sprint: _Sprint 30_  _(ends 11 Dec)_
    
 - Next [Team Meeting](https://github.com/AgileVentures/shf-project/wiki/Team-Meetings) on our regular schedule of every Monday and Thursday at 16:30 UTC
 
