@@ -1,5 +1,3 @@
-_This is a basic agenda for our team meetings.  You can copy this into meeting notes and then fill out the date and sprint number as needed._
-
 
 ## Agenda for 30 November, 2017 (sprint 30)  
 _Note items for discussion and put them in the "parking lot"_
@@ -9,6 +7,9 @@ _Note items for discussion and put them in the "parking lot"_
 ### 2. Parking lot items
 
 - Client DEMO tomorrow: Payments!
+
+- deployment [Ashley]  Current deployment script will run `db:migrate` will that work?  (Running `db:migrate` is one of the conventional steps when deploying with capistrano.)
+
 
 - Refactoring [Ashley]: We should only load JS needed for the current page. Because we load _all javascript files_ for every page, we are getting js calls for stuff even if we're not using it on the current page (e.g. maps, HIPS):
    - HIPS.js does a call on _every page!_ `https://api.hips.com/v1/tracker/`  (Looks like they're reporting the IP address)
