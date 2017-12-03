@@ -8,7 +8,7 @@ _Note items for discussion and put them in the "parking lot"_
 
 - Client DEMO tomorrow: Payments!
 
-- deployment [Ashley]  Current deployment script will run `db:migrate` will that work?  (Running `db:migrate` is one of the conventional steps when deploying with capistrano.)
+- deployment [Ashley]  Current deployment script will run `db:migrate` and **fails**. (I ran it on my DO server.) (Running `db:migrate` is one of the conventional steps when deploying with capistrano.)
 
   User no longer has `is_member?` method.  So migration `20171025191957_add_member_to_users.rb` fails because it does this:
 ```
