@@ -10,6 +10,31 @@ _Note items for discussion and put them in the "parking lot"_
 
 - deployment [Ashley]  Current deployment script will run `db:migrate` will that work?  (Running `db:migrate` is one of the conventional steps when deploying with capistrano.)
 
+  User no longer has `is_member?` method.  So migration `20171025191957_add_member_to_users.rb` fails because it does this:
+```
+class AddMemberToUsers < ActiveRecord::Migration[5.1]
+  def change
+    reversible do |direction|
+
+      direction.up do
+        add_column :users, :member, :boolean, default: false
+
+        User.all.each do |user|
+          user.member = user.is_member?
+          user.save
+        end
+      end
+
+      direction.down do
+        remove_column :users, :member
+      end
+    end
+  end
+end
+```  
+
+  - Should we instead _delegate_ `is_member?` so that the migration works -- until we decide how to handle all of this?
+
 
 - Refactoring [Ashley]: We should only load JS needed for the current page. Because we load _all javascript files_ for every page, we are getting js calls for stuff even if we're not using it on the current page (e.g. maps, HIPS):
    - HIPS.js does a call on _every page!_ `https://api.hips.com/v1/tracker/`  (Looks like they're reporting the IP address)
