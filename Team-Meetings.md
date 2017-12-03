@@ -33,7 +33,7 @@ class AddMemberToUsers < ActiveRecord::Migration[5.1]
 end
 ```  
 
-  - Should we instead _delegate_ `is_member?` so that the migration works -- until we decide how to handle all of this?
+  - Should we instead _alias_ `is_member?` so that the migration works -- until we decide how to handle all of this?
 
 
 - Refactoring [Ashley]: We should only load JS needed for the current page. Because we load _all javascript files_ for every page, we are getting js calls for stuff even if we're not using it on the current page (e.g. maps, HIPS):
