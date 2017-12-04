@@ -21,38 +21,38 @@ companies_branding_payment_2017
 
 Confirm data changes by checking:
 
-  - User member status in users `index` view.
-  - Member payment status in user `show` view.
-  - Company payment status in company `show` view.
+    - User member status in users `index` view.
+    - Member payment status in user `show` view.
+    - Company payment status in company `show` view.
 
 4. Test membership payments using dev/test HIPS account (use test SHF (member) account or admin account)
 
-  - In `.env`, set these ENV vars to the values for the dev HIPS account:
-    - HIPS_PRIVATE_KEY
-    - HIPS_PUBLIC_KEY
+    - In `.env`, set these ENV vars to the values for the dev HIPS account:
+      - HIPS_PRIVATE_KEY
+      - HIPS_PUBLIC_KEY
 
-  - Start the app, login, go to user `show` view, execute membership payment using HIPS test credit card
+    - Start the app, login, go to user `show` view, execute membership payment using HIPS test credit card
 
-  - Confirm expire date has been advanced to Dec 31, 2018.
+    - Confirm expire date has been advanced to Dec 31, 2018.
 
-  - Confirm webhook activity in `HIPS.log`.
+    - Confirm webhook activity in `HIPS.log`.
 
-  - In `rails console`, delete the Payment record created by this test.
+    - In `rails console`, delete the Payment record created by this test.
 
 5. Test branding payments using dev/test HIPS account
 
-  - Procedure essentially same as step 4, except using company `show` view.
+    - Procedure essentially same as step 4, except using company `show` view.
 
 6. Test membership payments using _real_ HIPS account
 
-  - This will require a "Sales Channel", in the SHF account, that is set to "Test" mode. 
+    - This will require a "Sales Channel", in the SHF account, that is set to "Test" mode. 
 
-  - Procedure same as step 4, except using public and private keys for "real" SHF HIPS account.
+    - Procedure same as step 4, except using public and private keys for "real" SHF HIPS account.
 
 7. Test branding payments using _real_ HIPS account
 
-  - Procedure same as step 5, except using public and private keys for "real" SHF HIPS account.
+    - Procedure same as step 5, except using public and private keys for "real" SHF HIPS account.
 
 8. Optional: test payment(s) using real HIPS account _and_ process actual payment
 
-  - Credit card, invoice, SWISH
+    - Credit card, invoice, SWISH
