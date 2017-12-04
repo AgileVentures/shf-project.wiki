@@ -43,16 +43,19 @@ Confirm data changes by checking:
 
     - Procedure essentially same as step 4, except using company `show` view.
 
-6. Test membership payments using _real_ HIPS account
+6. Test membership payments using _real_ HIPS account (using _Test_ sales channel)
 
-    - This will require a "Sales Channel", in the SHF account, that is set to "Test" mode. 
+    - Procedure same as step 4, except using public and private keys for "real" SHF HIPS account, _Test_ sales channel.
 
-    - Procedure same as step 4, except using public and private keys for "real" SHF HIPS account.
+7. Test branding payments using _real_ HIPS account (using _Test_ sales channel)
 
-7. Test branding payments using _real_ HIPS account
+    - Procedure same as step 5, except using public and private keys for "real" SHF HIPS account, _Test_ sales channel.
 
-    - Procedure same as step 5, except using public and private keys for "real" SHF HIPS account.
+8. Set ENV values for _real_ HIPS account, _Live_ sales channel.
 
-8. Optional: test payment(s) using real HIPS account _and_ process actual payment
+    - Confirm payment form for membership payments appears
+    - Confirm payment form for H-Branding payments appears
+
+9. Optional: test payment(s) using real HIPS account (_Live) channel) _and_ process actual payment
 
     - Credit card, invoice, SWISH
