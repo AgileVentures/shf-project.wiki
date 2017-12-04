@@ -6,9 +6,9 @@ This is the proposed process for deployment to production (all steps occur on pr
 
 3. Bootstrap member status and 2017 payments:
 ```
-rake users:set_member_status
-rake payments:membership_2017
-rake payments:branding_2017
+rake shf:users:set_member_status
+rake shf:payments:membership_2017
+rake shf:payments:branding_2017
 ```
 
 Results should be see in stdout.  Also, confirm by checking logs:
