@@ -27,7 +27,7 @@ Confirm data changes by checking:
 
 4. Test membership payments using dev/test HIPS account (use test SHF (member) account or admin account)
 
-  - In `initializers/hips_service.rb`, set these ENV vars to the values for the dev HIPS account:
+  - In `.env`, set these ENV vars to the values for the dev HIPS account:
     - HIPS_PRIVATE_KEY
     - HIPS_PUBLIC_KEY
 
