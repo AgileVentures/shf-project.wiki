@@ -2,6 +2,9 @@
 
 ### 1. Status update - payment processing (membership and H-Branding)
   - Code has been moved to production (yesterday)
+  - Created 2017 "payments" in the database
+    - All members - 2017 membership
+    - All member companies - 2017 H-Branding
   - SHF HIPS account created and tested against
   - Site is now accessed via HTTPS (secure, encrypted communications)
   - Features are exposed _only_ to beta users
