@@ -6,6 +6,7 @@
   - Site is now accessed via HTTPS (secure, encrypted communications)
   - Features are exposed _only_ to beta users
   - Beta expected to end by Friday, Dec. 8
+  - Team will be monitoring transactions closely
 
 ### 2. Review work-in-process for current sprint (half-way through)
   - Dinkurs integration
