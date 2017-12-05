@@ -1,3 +1,27 @@
+**Tuesday, December 5, 2017**
+
+### 1. Status update - payment processing (membership and H-Branding)
+  - Code has been moved to production (yesterday)
+  - SHF HIPS account created and tested against
+  - Site is now accessed via HTTPS (secure, encrypted communications)
+  - Features are exposed _only_ to beta users
+  - Beta expected to end by Friday, Dec. 8
+
+### 2. Review work-in-process for current sprint (half-way through)
+  - Dinkurs integration
+  - Other
+
+### 3. Questions for Client
+
+  - What is SWISH readiness status?
+
+### 4. Review "new" client experiences, issues discovered, etc.
+
+### 5. Confirm date and time for next client meeting
+  - *Tuesday, December 12, 2017 19:00 UTC (= 20:00 Stockholm time) ?*
+
+---
+
 **Monday, 27 November, 2017**
 
 ### 1. Review of current Sprint (sprint 29, ends today)
