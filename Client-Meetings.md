@@ -11,13 +11,15 @@
   - Dinkurs integration
   - Other
 
-### 3. Questions for Client
+### 3. Review [priorities and completion status](https://github.com/AgileVentures/shf-project/wiki/Major-SHF-Functionality-in-Priority-Order)
+
+### 4. Questions for Client
 
   - What is SWISH readiness status?
 
-### 4. Review "new" client experiences, issues discovered, etc.
+### 5. Review "new" client experiences, issues discovered, etc.
 
-### 5. Confirm date and time for next client meeting
+### 6. Confirm date and time for next client meeting
   - *Tuesday, December 12, 2017 19:00 UTC (= 20:00 Stockholm time) ?*
 
 ---
