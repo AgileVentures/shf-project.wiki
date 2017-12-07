@@ -17,6 +17,14 @@ but an admin _could_ come in and change status, but in general the rules and tim
 They just become a **user** that can pay.  The no longer have access to their company page or SHF notes, etc.
 
 
+Right now, a member _has_ to pay the membership fee and the H-branding fee in **2 separate steps.**
+- because we needed this implemented quickly
+- will get feedback from use and decide what could/needs to be changed
+
+
+In the future (not a priority right now), could be good to be able to pay both at once.  
+- but if the H-branding fee has already been paid, the system wouldn't even show the H-branding fee as needing to be paid
+
 
 
 
