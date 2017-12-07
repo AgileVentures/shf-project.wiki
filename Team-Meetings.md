@@ -1,3 +1,34 @@
+## Agenda for 7 Dec, 2017 (sprint 30)  
+_Note items for discussion and put them in the "parking lot"_
+
+### 1. Scrum
+
+### 2. Parking lot items
+
+
+### 3. Review of SHF board meeting:
+  Caro, Bella, Suss  + 1 more person.  (jitsi)
+
+Caro and Bella have both used our new system.
+
+- Suss will remind other board members to use it so we can get feedback
+
+-  Caro's feedback:  probably would have preferred to have 1 recommendation with different options presented, vs. having different options presented in parts
+
+
+- Susanna showed some about the administration abilities (people uploading documents, etc.) (was just an FYI demo)
+
+
+
+
+
+
+
+
+Open questions:
+
+
+
 
 ## Agenda for 30 November, 2017 (sprint 30)  
 _Note items for discussion and put them in the "parking lot"_
