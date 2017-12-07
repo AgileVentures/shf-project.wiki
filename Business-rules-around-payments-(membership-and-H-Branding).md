@@ -6,6 +6,17 @@
 
 4. Other than the rules above, no other criteria effect company visibility (that is, a company can remain _visible_ even though the the company's members have all expired their membership period).
  ** Decision: NO! no paying members = invisible company. **
+As soon as all members are expired, it goes 'invisible'
+
 
 5. A user whose membership has expired can still operate on the site as a member (edit their company, pay fees, etc.) until and if the admin revokes their membership status.
  ** Decision: NO! no paying members = not members but can see "pay your fee-button". **
+once it has expires, their status is changed.
+but an admin _could_ come in and change status, but in general the rules and timing from them will be applied.
+
+They just become a **user** that can pay.  The no longer have access to their company page or SHF notes, etc.
+
+
+
+
+
