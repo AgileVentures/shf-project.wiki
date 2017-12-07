@@ -18,8 +18,25 @@ Caro and Bella have both used our new system.
 
 - Susanna showed some about the administration abilities (people uploading documents, etc.) (was just an FYI demo)
 
+- SHF publicity campaign (this will be available at the big dog Expo):
+now has posters and graphics for publicity and marketing
+- there is a video that will be out
 
 
+
+Still outstanding, but will have to wait until _after_ the Expo:
+- agreeing to the 'terms and conditions' via the checkbox
+   - 1 agreement for membership _and_ 1 for branding?  or is it 1 checkbox
+- explain the value of the H-branding
+- explain the value of the membership
+- info page about becoming a member  (which may include the value of membership and value of company)
+
+
+Patrick will create PT stories for #4 and #5 on the Business Rules... for H-Branding
+
+
+
+We have plenty of SHF stuff to work on through the weekend.  (Susanna will continue to be very busy with board and administrative SHF work and getting ready for the Expo.)
 
 
 
