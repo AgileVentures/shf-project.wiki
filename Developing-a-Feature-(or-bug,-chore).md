@@ -58,7 +58,7 @@ Mechanics (all in **local repo**):
     git fetch upstream
     git merge upstream/develop
 
-## Step 6: Rebase development changes into feature branch (if required)
+## Step 6: Rebase or merge development changes into feature branch (if required)
 If no changes were pulled down from **upstream repo** in the prior step, then skip this step.  Otherwise, you will need to rebase changes from the **local repo** *develop* branch into the feature branch.  This means taking changes that are present in the *develop* branch - that were added to *develop* after you created the feature branch in step 2 (and added to your local *develop* branch in the prior step) - and adding these changes into the feature branch. 
 
 Reason: This step will add changes to your *develop* branch that have already been applied to the **project repo** *develop* branch.
@@ -67,6 +67,14 @@ Mechanics (all in **local repo**):
 
     git checkout <feature-branch-name>
     git rebase develop
+
+Run all tests (rspec, cucumber) to confirm that any changes brought in by rebasing did not break anything.  
+If there are errors, fix those and repeat steps 5 and 6.
+
+NOTE: If there have been a lot of changes to `develop` coming into your feature branch, and your feature branch contains many commits, it is sometimes easier t just merge the `develop` changes into your feature branch, e.g.:
+
+    git checkout <feature-branch-name>
+    git merge develop
 
 Run all tests (rspec, cucumber) to confirm that any changes brought in by rebasing did not break anything.  
 If there are errors, fix those and repeat steps 5 and 6.
