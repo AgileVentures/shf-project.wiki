@@ -68,9 +68,6 @@ Mechanics (all in **local repo**):
     git checkout <feature-branch-name>
     git rebase develop
 
-Run all tests (rspec, cucumber) to confirm that any changes brought in by rebasing did not break anything.  
-If there are errors, fix those and repeat steps 5 and 6.
-
 NOTE: If there have been a lot of changes to `develop` coming into your feature branch, and your feature branch contains many commits, it is sometimes easier t just merge the `develop` changes into your feature branch, e.g.:
 
     git checkout <feature-branch-name>
