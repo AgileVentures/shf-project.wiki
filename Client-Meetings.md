@@ -15,7 +15,7 @@
     - Payment form will not load
   - User "help"
     - Can we use external mechanisms for now?  (that is, email to users)
-  - What criteria should we establish ending beta phase and exposing to all users?
+  - What criteria should we establish for ending beta phase and exposing to all users?
 
 ### 3. Questions for Client
 
