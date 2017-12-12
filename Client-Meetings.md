@@ -1,3 +1,41 @@
+**Tuesday, 12 December, 2017**
+
+### 1. Review of current Sprint (sprint 30, ends today)
+
+#### Demos - Stories ready for final acceptance:
+  - 405 - Add pagination to search results within the user index view
+  - 422 - Add list of members to company `show` view
+
+### 2. Review work-in-process and plan for next sprint (31)
+  - 
+
+#### Status update - payment processing
+  - Basic workflow is working
+  - Tested using credit card payments and _real_ SHF HIPS account
+  - Target - be ready to move code to production next week, contingent on:
+    - Client acceptance
+    - SHF organizational readiness (e.g. user communication ready to go out, etc.)
+
+#### Status update - Dinkurs integration
+  - Experimenting with pulling event information from Dinkurs
+
+### 3. Questions for Client
+
+  - What is SWISH readiness status?
+
+  - What is preferred timing for payment implementation?
+
+  - What is status of the SSL certificate?
+
+  - When should we be sending emails, and which are the priority ones?
+
+### 4. Review "new" client experiences, issues discovered, etc.
+
+### 5. Confirm date and time for next client meeting
+  - *Tuesday, December 5, 2017 19:00 UTC (= 20:00 Stockholm time) ?*
+
+---
+
 **Tuesday, December 5, 2017**
 
 ### 1. Status update - payment processing (membership and H-Branding)
