@@ -11,6 +11,8 @@
 
 #### Status update - payment processing
   - Beta program still in place
+    - 4 members have paid membership fee
+    - ?? members have paid branding fee
   - Looking at the problem with Internet Explorer
     - Payment form will not load
   - User "help"
