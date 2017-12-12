@@ -18,6 +18,8 @@
   - User "help"
     - Can we use external mechanisms for now?  (that is, email to users)
   - What criteria should we establish for ending beta phase and exposing to all users?
+    - Required: user help on making payments
+    - Not required but nice-to-have: IE working
 
 ### 3. Questions for Client
 
