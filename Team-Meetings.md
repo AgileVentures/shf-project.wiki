@@ -15,6 +15,8 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
   Perhaps I should write up a _few_ points about my thoughts and the design?  Or maybe just have a meeting (HangOut or Jitsi) with whomever can make it and go from there?
 
 
+- [Ashley] Scheduling: Monday, 25 december?  Monday 1 januari?
+
 
 ### 3. Review finished/delivered stories/chores/bugs
 
