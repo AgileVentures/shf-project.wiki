@@ -1,3 +1,42 @@
+## Agenda for 18 Dec, 2017 (sprint 31)  
+_Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
+
+### 1. Scrum
+
+### 2. Parking lot items
+
+- [Ashley] Lots of technical debt now that we know so much more about the domain, client needs, the code
+  - Test need to be reorganized and reviewed for completeness (all kinds of tests: unit, functional integration, user feature/interaction)
+  - code refactoring and clean up (small changes; refactoring within a class; refactoring into different classes/patterns)
+
+
+- [Ashley] When and how to review the DinKurs spike?
+  Optimally, we would do a group walk-through and discussion to review and then come up with a good design for actual implementation.  But logistics (time-zones!  sleep!) may not allow for that.  So -- what can we do as a globally distributed project?
+  Perhaps I should write up a _few_ points about my thoughts and the design?  Or maybe just have a meeting (HangOut or Jitsi) with whomever can make it and go from there?
+
+
+
+### 3. Review finished/delivered stories/chores/bugs
+
+
+
+
+### 4. Current Sprint Work: Review outstanding stories/chores/bugs
+
+#### Any BLOCKERs?
+
+#### Any pair programming that would be helpful?
+
+
+
+### 5. Ready with client demo(s)?
+
+
+### 6. Other items
+
+
+---
+
 ## Agenda for 7 Dec, 2017 (sprint 30)  
 _Note items for discussion and put them in the "parking lot"_
 
