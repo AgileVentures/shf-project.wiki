@@ -25,6 +25,8 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 
 - some PRs need 2nd reviews 
 - some just need updating
+- Intermin deploy?
+    - After PR 438 is tested and merged
 
 
 ### 4. Current Sprint Work: Review outstanding stories/chores/bugs
