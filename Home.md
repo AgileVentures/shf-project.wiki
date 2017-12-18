@@ -5,6 +5,8 @@
 
 #### Current Sprint: _Sprint 31_  _(ends 18 Dec)_
    
+- Because of holidays (25 Dec and 1 Jan), we will _not_ have have meetings on those Mondays.
+
 - Next [Team Meeting](https://github.com/AgileVentures/shf-project/wiki/Team-Meetings) on our regular schedule of every Monday and Thursday at 16:30 UTC
 
 ---
