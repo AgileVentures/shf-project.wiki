@@ -11,6 +11,7 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 
 - [Patrick]
     - PR [438](https://github.com/AgileVentures/shf-project/pull/438) - some needs to test in IE.
+    - Need indication of H-Branding status in an admin view
 
 
 - [Ashley] When and how to review the DinKurs spike?
