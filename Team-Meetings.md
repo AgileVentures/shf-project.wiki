@@ -10,7 +10,7 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
   - code refactoring and clean up (small changes; refactoring within a class; refactoring into different classes/patterns)
 
 - [Patrick]
-    - PR [438](https://github.com/AgileVentures/shf-project/pull/438) - some needs to test in IE.
+    - PR [438](https://github.com/AgileVentures/shf-project/pull/438) - someone needs to test in IE.
     - Need indication of H-Branding status in an admin view
 
 
