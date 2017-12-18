@@ -9,6 +9,9 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
   - Test need to be reorganized and reviewed for completeness (all kinds of tests: unit, functional integration, user feature/interaction)
   - code refactoring and clean up (small changes; refactoring within a class; refactoring into different classes/patterns)
 
+- [Patrick]
+    - PR [438](https://github.com/AgileVentures/shf-project/pull/438) - some needs to test in IE.
+
 
 - [Ashley] When and how to review the DinKurs spike?
   Optimally, we would do a group walk-through and discussion to review and then come up with a good design for actual implementation.  But logistics (time-zones!  sleep!) may not allow for that.  So -- what can we do as a globally distributed project?
