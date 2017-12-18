@@ -23,7 +23,8 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 
 ### 3. Review finished/delivered stories/chores/bugs
 
-
+- some PRs need 2nd reviews 
+- some just need updating
 
 
 ### 4. Current Sprint Work: Review outstanding stories/chores/bugs
