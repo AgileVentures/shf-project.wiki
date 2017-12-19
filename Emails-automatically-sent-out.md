@@ -1,14 +1,15 @@
 ## When are emails automatically sent, and what do they say?
 
-_This is a WIP.  Still working on the  details for the specific emails sent out._
-
-_Could this be automatically generated from a .feature file so that it is up-to-date and in-sync with code?_
-
 Here is a summary of when emails are sent out, why, to whom, and what they say
 
 See [the PivotalTracker epic _Send Email from SHF (milestone)_](https://www.pivotaltracker.com/epic/show/3527731)
 
-_Some events trigger more than one email._
+- Some events trigger more than one email.
+
+
+
+_Could this be automatically generated from a .feature file so that it is up-to-date and in-sync with code?_
+
 
 ## Summary (see below for details including email contents)
 
