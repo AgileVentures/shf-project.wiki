@@ -8,7 +8,7 @@ See [the PivotalTracker epic _Send Email from SHF (milestone)_](https://www.pivo
 
 
 
-_Could this be automatically generated from a .feature file so that it is up-to-date and in-sync with code?_
+_Could this be automatically generated from .feature files so that it is up-to-date and in-sync with code?   (Ex: from the `features/emails` directory, perhaps?)_
 
 
 ## Summary (see below for details including email contents)
