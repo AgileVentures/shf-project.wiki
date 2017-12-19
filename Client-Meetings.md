@@ -6,10 +6,10 @@
   - 437 - Use Swedish for item paid for via HIPS
 
 ### 2. Review work-in-process and plan for next sprint (31)
-  - See Pivotal Tracker)
   - Updating app behavior to reflect revised business rules from last board meeting
     - 429 - User loses member-level access to site if membership payment has expired.
     - 425 - Company is invisible if there are no paid-up members in the company
+  - Others - See Pivotal Tracker
 
 #### Status update - payment processing
   - Beta program stopped - payments now available to all members
