@@ -1,5 +1,29 @@
 **Tuesday, 12 December, 2017**
 
+### 1. Review of current Sprint (sprint 31, ended yesterday)
+
+#### Demos - Stories ready for final acceptance:
+  - 437 - Use Swedish for item paid for via HIPS
+  - 438 - Payment form does not appear in Internet Explorer (BUG)
+
+### 2. Review work-in-process and plan for next sprint (31)
+  - Updating app logic to reflect changes in business rules arising from Board meeting (https://github.com/AgileVentures/shf-project/wiki/Business-rules-around-payments-(membership-and-H-Branding)
+
+#### Status update - payment processing
+  - Beta program stopped - payments now available to all members
+  - Problem with Internet Explorer has (we believe) been fixed
+  - User "help"
+    - How-to video on Facebook site
+
+### 3. Questions for Client
+
+### 4. Confirm date and time for next client meeting
+  - *Proposed: in 2 weeks, Tuesday, January 2, 19:00 UTC (= 20:00 Stockholm time)*
+
+---
+
+**Tuesday, 12 December, 2017**
+
 ### 1. Review of current Sprint (sprint 30, ends today)
 
 #### Demos - Stories ready for final acceptance:
