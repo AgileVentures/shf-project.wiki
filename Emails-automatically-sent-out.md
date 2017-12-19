@@ -1,6 +1,7 @@
 ## When are emails automatically sent, and what do they say?
 
 _This is a WIP.  Still need to include the details for the specific emails sent out._
+_Could this be automatically generated from a .feature file so that it is up-to-date and in-sync with code?_
 
 Here is a summary of when emails are sent out, why, to whom, and what they say
 
@@ -14,6 +15,7 @@ _There may be more than 1 email sent for some events.  There may be no emails se
 
 | Event | sent to | reason for email | implemented? |
 |-------|---------|------------------|----------------------|
+| password reset | user/member | info and link to reset their password | yes (in production) |
 | a user submits a SHF application (a _new_ SHF application is created) | all admins | lets admins know that a new application has come in and they need to start reviewing it | yes (in production) |
 | new | applicant (user) | acknowledge their application was received | yes (in production) |
 | app approved | applicant (user) | let the user know the SHF application has been reviewed and approved | yes (in production) |
@@ -26,38 +28,192 @@ _There may be more than 1 email sent for some events.  There may be no emails se
 
 ### Details: Events that trigger emails:
 
+
+- #### Event:  A logged in user (or member or admin) needs to reset their password (Forgot password)
+  - _Email subject line:_ **Instrukionter för att återställa lösenord**
+  - _Sent to:_  the requestor
+  - _Reason:_  This notifies admins that an application has come in and someone needs to start reviewing it
+  - _Implementation/Technical details:_  `Devise::PasswordsController .create  send_reset_password_instructions`
+     - _PivotalTracker refs:_
+  - _Content of the email (text format):_
+```
+Hej Georgeanna Andreasson
+
+
+Någon har begärt en länk för att ändra ditt lösenord. Du kan göra det genom länken nedan.
+   http://localhost:3000/users/password/edit?reset_password_token=faketoken
+
+Om du inte begärt detta, ignorerar du det här e-postmeddelandet.
+Ditt lösenord ändras inte förrän du kommer åt länken ovan och skapar ett nytt.
+
+Om länken ovan inte fungerar, kopiera nedan och klistra in i adressfältet i din webbläsare: http://localhost:3000/users/password/edit?reset_password_token=faketoken
+
+
+
+----------
+SVERIGES HUNDFÖRETAGARE
+KOMPETENS – GLÄDJE – OMTANKE
+http://www.sverigeshundforetagare.se
+http://www.facebook.com/sverigeshundforetagare
+http://instagram.com/sverigeshundforetagare
+
+Det här mailet skickades till nathaniel_berggren@binkmail.com
+Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVERIGES HUNDFÖRETAGARE eller du är medlem.
+```
+
+
 - #### Event:  A user submits a SHF application (a _new_ SHF application is created)
-  - Email subject line:
-  - Sent to:  All Admins
-  - Reason:  This notifies admins that an application has come in and someone needs to start reviewing it
-  - Implementation/Technical details:
-     - PivotalTracker refs:
-  - Content of the email:
+  - _Email subject line:_ **Din ansökan till Sveriges Hundföretagare är mottagen**
+  - _Sent to:_  All Admins
+  - _Reason:_  This notifies admins that an application has come in and someone needs to start reviewing it
+  - _Implementation/Technical details:_
+     - _PivotalTracker refs:_
+  - _Content of the email (text format):_
+```
+Hej Chad Martinsson
+
+
+Din ansökan är mottagen, på grund av hög arbetsbelastning tar det en stund innan vi kommer till den. Så var inte orolig om det tar en stund innan du hör från oss.
+
+Om du har några frågor eller förslag, maila oss på medlem@sverigeshundforetagare.se
+
+
+
+Med vänliga hälsningar,
+
+Medlemsansvarig
+Sveriges Hundföretagare
+
+
+----------
+SVERIGES HUNDFÖRETAGARE
+KOMPETENS – GLÄDJE – OMTANKE
+http://www.sverigeshundforetagare.se
+http://www.facebook.com/sverigeshundforetagare
+http://instagram.com/sverigeshundforetagare
+
+Det här mailet skickades till lesley@binkmail.com
+Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVERIGES HUNDFÖRETAGARE eller du är medlem.
+
+```
 
 
 - #### Event: A user submits a SHF application (a _new_ SHF application is created)
-  - Email subject line:
-  - Sent to:  the applicant
-  - Reason:  Confirms that the application was received by the SHF system.
-  - Implementation/Technical details:
-  - Content of the email:
+  - _Email subject line:_ **Din ansökan till Sveriges Hundföretagare är mottagen**
+  - _Sent to:_  the applicant
+  - _Reason:_  Confirms that the application was received by the SHF system.
+  - _Implementation/Technical details:_
+     - _PivotalTracker refs:_
+  - _Content of the email (text format):_
+```
+Hej Reena Blomqvist
 
+
+Din ansökan är mottagen, på grund av hög arbetsbelastning tar det en stund innan vi kommer till den. Så var inte orolig om det tar en stund innan du hör från oss.
+
+Om du har några frågor eller förslag, maila oss på medlem@sverigeshundforetagare.se
+
+
+
+Med vänliga hälsningar,
+
+Medlemsansvarig
+Sveriges Hundföretagare
+
+
+----------
+SVERIGES HUNDFÖRETAGARE
+KOMPETENS – GLÄDJE – OMTANKE
+http://www.sverigeshundforetagare.se
+http://www.facebook.com/sverigeshundforetagare
+http://instagram.com/sverigeshundforetagare
+
+Det här mailet skickades till tashina@binkmail.com
+Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVERIGES HUNDFÖRETAGARE eller du är medlem.
+
+```
 
 
 - #### Event: A SHF Application has been Approved
-  - Email subject line:
-  - Sent to:  the applicant
-  - Reason:  Lets the applicant know that this step has been completed.  Tells them that next they have to pay their membership fee and, if it is needed, the branding fee for the company.
-  - Implementation/Technical details:
-  - Content of the email:
+  - _Email subject line:_  **Din ansökan till Sveriges Hundföretagare är godkänd.**
+  - _Sent to:_  the applicant
+  - _Reason:_  Lets the applicant know that this step has been completed.  Tells them that next they have to pay their membership fee and, if it is needed, the branding fee for the company.
+  - _Implementation/Technical details:_
+     - _PivotalTracker refs:_
+  - _Content of the email (text format):_
+```
+Hej Bill Carlos Sundberg
+
+
+Din ansökan har nu blivit godkänd. Det som är kvar innan du är medlem i systemet är att betala din medlemsavgift. Det gör du via http://localhost:3000/anvandare/62
+
+När detta är gjort behöver du göra färdigt din företagssida och betala din H-märkningsvagift. Mer information om hur du gör det kommer i ett mail efter att du betalt din medlemsavgift.
+
+Tack för att du vill vara medlem och bidrar till ett kvalitetssäkrat hundsverige.
+
+
+Med vänliga hälsningar,
+
+Medlemsansvarig
+Sveriges Hundföretagare
+
+
+----------
+SVERIGES HUNDFÖRETAGARE
+KOMPETENS – GLÄDJE – OMTANKE
+http://www.sverigeshundforetagare.se
+http://www.facebook.com/sverigeshundforetagare
+http://instagram.com/sverigeshundforetagare
+
+Det här mailet skickades till jarod.henriksson@safetymail.info
+Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVERIGES HUNDFÖRETAGARE eller du är medlem.
+
+```
+
 
 
 - #### Event: Membership has been granted (the User is now a Member)
-  - Email subject line:
-  - Sent to:  the applicant
-  - Reason:  Lets the applicant know that they are now a full SHF member. 
-  - Implementation/Technical details:
-  - Content of the email:
+  - _Email subject line:_  **Välkommen som medlem i Sveriges Hundföretagare**
+  - _Sent to:_  the applicant
+  - _Reason:_  Lets the applicant know that they are now a full SHF member. 
+  - _Implementation/Technical details:_
+     - _PivotalTracker refs:_
+  - _Content of the email (text format):_
+```
+Hej Dana Wes Henriksson
+
+
+Välkommen som medlem i Sveriges Hundföretagare.
+
+Ditt företag är nu H-märkt och du har aktiverats som medlem i systemet. Du kan logga in och hantera din profil och bygga upp din företagssida. När du är inloggad kan du redigera din företagssida här: http://localhost:3000/hundforetag/6/redigera
+
+Som medlem får du även tillgång till vår slutna Facebookgrupp: 
+https://www.facebook.com/groups/sverigeshundforetagare/
+
+samt dolda sidor i vårt medlemssystem: http://hitta.sverigeshundforetagare.se
+
+Om du har några frågor eller förslag, maila oss på medlem@sverigeshundforetagare.se
+
+
+
+Med vänliga hälsningar,
+
+Medlemsansvarig
+Sveriges Hundföretagare
+
+
+----------
+SVERIGES HUNDFÖRETAGARE
+KOMPETENS – GLÄDJE – OMTANKE
+http://www.sverigeshundforetagare.se
+http://www.facebook.com/sverigeshundforetagare
+http://instagram.com/sverigeshundforetagare
+
+Det här mailet skickades till carlita.lindstrm@suremail.info
+Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVERIGES HUNDFÖRETAGARE eller du är medlem.
+
+```
+
 
 
 
