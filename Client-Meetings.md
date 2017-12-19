@@ -18,6 +18,8 @@
     - How-to video on Facebook site
 
 ### 3. Questions for Client
+  - Any more luck with IE?
+  - Email wording: https://github.com/AgileVentures/shf-project/pull/439
 
 ### 4. Confirm date and time for next client meeting
   - *Proposed: in 2 weeks, Tuesday, January 2, 19:00 UTC (= 20:00 Stockholm time)*
