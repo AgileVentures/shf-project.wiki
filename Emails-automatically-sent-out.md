@@ -1,5 +1,7 @@
 ## When are emails automatically sent, and what do they say?
 
+_This is a WIP.  Still need to include the details for the specific emails sent out._
+
 Here is a summary of when emails are sent out, why, to whom, and what they say
 
 See [the PivotalTracker epic _Send Email from SHF (milestone)_](https://www.pivotaltracker.com/epic/show/3527731)
