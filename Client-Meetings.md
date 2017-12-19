@@ -4,10 +4,11 @@
 
 #### Demos - Stories ready for final acceptance:
   - 437 - Use Swedish for item paid for via HIPS
-  - 438 - Payment form does not appear in Internet Explorer (BUG)
+  - 429 - User loses member-level access to site if membership payment has expired.
+  - 425 - Company is invisible if there are no paid-up members in the company
 
 ### 2. Review work-in-process and plan for next sprint (31)
-  - Updating app logic to reflect changes in business rules arising from Board meeting (https://github.com/AgileVentures/shf-project/wiki/Business-rules-around-payments-(membership-and-H-Branding)
+  - See Pivotal Tracker)
 
 #### Status update - payment processing
   - Beta program stopped - payments now available to all members
