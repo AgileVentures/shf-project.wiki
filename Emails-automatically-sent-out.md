@@ -142,7 +142,8 @@ Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVER
   - _Email subject line:_  **Din ansökan till Sveriges Hundföretagare är godkänd.**
   - _Sent to:_  the applicant
   - _Reason:_  Lets the applicant know that this step has been completed.  Tells them that next they have to pay their membership fee and, if it is needed, the branding fee for the company.
-  - _Implementation/Technical details:_
+  - _Implementation/Technical details:_ `ShfApplication .accept_membership` calls `ShfApplicationMailer.app_approved(self)`
+     Note that the "accept_membership" method needs to be renamed to `approve_application` 
      - _PivotalTracker refs:_ https://www.pivotaltracker.com/story/show/133951685
   - _Content of the email (text format):_
 ```
@@ -180,7 +181,7 @@ Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVER
   - _Email subject line:_  **Välkommen som medlem i Sveriges Hundföretagare**
   - _Sent to:_  the applicant
   - _Reason:_  Lets the applicant know that they are now a full SHF member. 
-  - _Implementation/Technical details:_
+  - _Implementation/Technical details:_  `User .grant_membership`  calls `MemberMailer.membership_granted(self)`
      - _PivotalTracker ref:_  https://www.pivotaltracker.com/story/show/153348015
   - _Content of the email (text format):_
 ```
