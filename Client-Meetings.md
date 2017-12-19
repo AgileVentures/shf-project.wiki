@@ -4,8 +4,6 @@
 
 #### Demos - Stories ready for final acceptance:
   - 437 - Use Swedish for item paid for via HIPS
-  - 429 - User loses member-level access to site if membership payment has expired.
-  - 425 - Company is invisible if there are no paid-up members in the company
 
 ### 2. Review work-in-process and plan for next sprint (31)
   - See Pivotal Tracker)
