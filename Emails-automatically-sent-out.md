@@ -8,8 +8,7 @@ Here is a summary of when emails are sent out, why, to whom, and what they say
 
 See [the PivotalTracker epic _Send Email from SHF (milestone)_](https://www.pivotaltracker.com/epic/show/3527731)
 
-
-_There may be more than 1 email sent for some events.  There may be no emails sent for some events._
+_Some events trigger more than one email._
 
 ## Summary (see below for details including email contents)
 
@@ -30,7 +29,7 @@ _There may be more than 1 email sent for some events.  There may be no emails se
 ## Details: Events that trigger emails:
 
 
-- ### Event:  A logged in user (or member or admin) needs to reset their password (Forgot password)
+### Event and email:  A logged in user (or member or admin) needs to reset their password (Forgot password)
   - _Email subject line:_ **Instrukionter för att återställa lösenord**
   - _Sent to:_  the requestor
   - _Reason:_  This notifies admins that an application has come in and someone needs to start reviewing it
@@ -64,7 +63,7 @@ Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVER
 
 ---
 
-- ### Event:  A user submits a SHF application (a _new_ SHF application is created)
+### Event and email:  A user submits a SHF application (a _new_ SHF application is created)
   - _Email subject line:_ **Din ansökan till Sveriges Hundföretagare är mottagen**
   - _Sent to:_  All Admins
   - _Reason:_  This notifies admins that an application has come in and someone needs to start reviewing it
@@ -101,7 +100,7 @@ Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVER
 
 ---
 
-- ### Event: A user submits a SHF application (a _new_ SHF application is created)
+### Event and email: A user submits a SHF application (a _new_ SHF application is created)
   - _Email subject line:_ **Din ansökan till Sveriges Hundföretagare är mottagen**
   - _Sent to:_  the applicant
   - _Reason:_  Confirms that the application was received by the SHF system.
@@ -138,7 +137,7 @@ Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVER
 
 ---
 
-- ### Event: A SHF Application has been Approved
+### Event and email: A SHF Application has been Approved
   - _Email subject line:_  **Din ansökan till Sveriges Hundföretagare är godkänd.**
   - _Sent to:_  the applicant
   - _Reason:_  Lets the applicant know that this step has been completed.  Tells them that next they have to pay their membership fee and, if it is needed, the branding fee for the company.
@@ -176,7 +175,7 @@ Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVER
 
 ---
 
-- ### Event: Membership has been granted (the User is now a Member)
+### Event and email: Membership has been granted (the User is now a Member)
   - _Email subject line:_  **Välkommen som medlem i Sveriges Hundföretagare**
   - _Sent to:_  the applicant
   - _Reason:_  Lets the applicant know that they are now a full SHF member. 
