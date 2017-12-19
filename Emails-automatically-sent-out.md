@@ -1,6 +1,7 @@
 ## When are emails automatically sent, and what do they say?
 
-_This is a WIP.  Still need to include the details for the specific emails sent out._
+_This is a WIP.  Still working on the  details for the specific emails sent out._
+
 _Could this be automatically generated from a .feature file so that it is up-to-date and in-sync with code?_
 
 Here is a summary of when emails are sent out, why, to whom, and what they say
@@ -10,7 +11,7 @@ See [the PivotalTracker epic _Send Email from SHF (milestone)_](https://www.pivo
 
 _There may be more than 1 email sent for some events.  There may be no emails sent for some events._
 
-### Summary (see below for details including email contents)
+## Summary (see below for details including email contents)
 
 
 | Event | sent to | reason for email | implemented? |
@@ -26,15 +27,15 @@ _There may be more than 1 email sent for some events.  There may be no emails se
 | is_ready_for_review | admin ? | the application is ready and needs to be reviewed  | _no_ |
 
 
-### Details: Events that trigger emails:
+## Details: Events that trigger emails:
 
 
-- #### Event:  A logged in user (or member or admin) needs to reset their password (Forgot password)
+- ### Event:  A logged in user (or member or admin) needs to reset their password (Forgot password)
   - _Email subject line:_ **Instrukionter för att återställa lösenord**
   - _Sent to:_  the requestor
   - _Reason:_  This notifies admins that an application has come in and someone needs to start reviewing it
   - _Implementation/Technical details:_  `Devise::PasswordsController .create  send_reset_password_instructions`
-     - _PivotalTracker refs:_
+     - _PivotalTracker ref:_ [https://www.pivotaltracker.com/story/show/147883125](https://www.pivotaltracker.com/story/show/147883125)
   - _Content of the email (text format):_
 ```
 Hej Georgeanna Andreasson
@@ -61,13 +62,14 @@ Det här mailet skickades till nathaniel_berggren@binkmail.com
 Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVERIGES HUNDFÖRETAGARE eller du är medlem.
 ```
 
+---
 
-- #### Event:  A user submits a SHF application (a _new_ SHF application is created)
+- ### Event:  A user submits a SHF application (a _new_ SHF application is created)
   - _Email subject line:_ **Din ansökan till Sveriges Hundföretagare är mottagen**
   - _Sent to:_  All Admins
   - _Reason:_  This notifies admins that an application has come in and someone needs to start reviewing it
-  - _Implementation/Technical details:_
-     - _PivotalTracker refs:_
+  - _Implementation/Technical details:_  `ShfApplicationsController .create  send_new_app_emails(@shf_application) ` eventually calls `AdminMailer.new_shf_application_received(new_shf_app, admin)`
+     - _PivotalTracker ref:_ https://www.pivotaltracker.com/story/show/149374145
   - _Content of the email (text format):_
 ```
 Hej Chad Martinsson
@@ -97,13 +99,14 @@ Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVER
 
 ```
 
+---
 
-- #### Event: A user submits a SHF application (a _new_ SHF application is created)
+- ### Event: A user submits a SHF application (a _new_ SHF application is created)
   - _Email subject line:_ **Din ansökan till Sveriges Hundföretagare är mottagen**
   - _Sent to:_  the applicant
   - _Reason:_  Confirms that the application was received by the SHF system.
-  - _Implementation/Technical details:_
-     - _PivotalTracker refs:_
+  - _Implementation/Technical details:_  `ShfApplicationsController .create  send_new_app_emails(@shf_application) ` calls `ShfApplicationMailer.acknowledge_received(new_shf_app)`
+     - _PivotalTracker ref:_ https://www.pivotaltracker.com/story/show/151614904
   - _Content of the email (text format):_
 ```
 Hej Reena Blomqvist
@@ -133,13 +136,14 @@ Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVER
 
 ```
 
+---
 
-- #### Event: A SHF Application has been Approved
+- ### Event: A SHF Application has been Approved
   - _Email subject line:_  **Din ansökan till Sveriges Hundföretagare är godkänd.**
   - _Sent to:_  the applicant
   - _Reason:_  Lets the applicant know that this step has been completed.  Tells them that next they have to pay their membership fee and, if it is needed, the branding fee for the company.
   - _Implementation/Technical details:_
-     - _PivotalTracker refs:_
+     - _PivotalTracker refs:_ https://www.pivotaltracker.com/story/show/133951685
   - _Content of the email (text format):_
 ```
 Hej Bill Carlos Sundberg
@@ -170,14 +174,14 @@ Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVER
 
 ```
 
+---
 
-
-- #### Event: Membership has been granted (the User is now a Member)
+- ### Event: Membership has been granted (the User is now a Member)
   - _Email subject line:_  **Välkommen som medlem i Sveriges Hundföretagare**
   - _Sent to:_  the applicant
   - _Reason:_  Lets the applicant know that they are now a full SHF member. 
   - _Implementation/Technical details:_
-     - _PivotalTracker refs:_
+     - _PivotalTracker ref:_  https://www.pivotaltracker.com/story/show/153348015
   - _Content of the email (text format):_
 ```
 Hej Dana Wes Henriksson
