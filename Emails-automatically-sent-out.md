@@ -178,6 +178,20 @@ Du får detta e-postmeddelande eftersom du är intresserad av medlemsskap i SVER
 
 ---
 
+### Event and email: Membership Fee has been paid; Company branding license fee needs to be paid
+  - _Email subject line:_  **tbd**
+  - _Sent to:_  the applicant
+  - _Reason:_  Lets the applicant know that the branding license fee (h-märkt) needs to be paid for the company on their application. Gives them instructions how to pay it.
+  - _Implementation/Technical details:_ `tbd`
+     - _PivotalTracker refs:_ 
+  - _Content of the email (text format):_
+```
+(TBD)
+```
+
+---
+
+
 ### Event and email: Membership has been granted (the User is now a Member)
   - _Email subject line:_  **Välkommen som medlem i Sveriges Hundföretagare**
   - _Sent to:_  the applicant
