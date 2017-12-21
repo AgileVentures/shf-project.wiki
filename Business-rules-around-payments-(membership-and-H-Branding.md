@@ -2,11 +2,9 @@
 
 2. A company will be made _visible_ to others (show on map, appear in lists, be searchable, etc.) if the h-branding fee has been paid.  Otherwise, the company is **not** _visible_.
 
-3. A company for which the branding period has expired is turned _invisible_ upon expiration (no grace period, no admin switch required to turn it on or off).
+3. A company for which the branding period has expired is turned _invisible_ upon expiration (no grace period, no admin switch required to turn it on or off).  This also prevents the members of that company from editing the company.
 
-4. Other than the rules above, no other criteria effect company visibility (that is, a company can remain _visible_ even though the the company's members have all expired their membership period).
- ** Decision: NO! no paying members = invisible company. **
-As soon as all members are expired, it goes 'invisible'
+4. Also, if all of a company's members have expired their membership period, then the company is turned _invisible_.
 
 
 5. A user whose membership has expired can still operate on the site as a member (edit their company, pay fees, etc.) until and if the admin revokes their membership status.
@@ -24,7 +22,6 @@ Right now, a member _has_ to pay the membership fee and the H-branding fee in **
 
 In the future (not a priority right now), could be good to be able to pay both at once.  
 - but if the H-branding fee has already been paid, the system wouldn't even show the H-branding fee as needing to be paid
-
 
 
 
