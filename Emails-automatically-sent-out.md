@@ -21,6 +21,7 @@ _Could this be automatically generated from .feature files so that it is up-to-d
 | new | applicant (user) | acknowledge their application was received | yes (in production) |
 | app approved | applicant (user) | let the user know the SHF application has been reviewed and approved | yes (in production) |
 | app rejected |applicant (user) | let the user know the SHF application has been reviewed and rejected | _no_ | 
+| membership fee paid | applicant (user) | if the company branding license fee has not been paid, then send email with instructions on how to pay it | _no_ |
 | membership granted | applicant (now a member) | tells the user they are now a full SHF member | being developed: PR 439 |
 | ask applicant for info | applicant (user) | let the user know SHF needs information | _no_ |
 | cancel ask applicant for info | ? | | _no_ |
