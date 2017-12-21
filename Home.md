@@ -5,7 +5,7 @@
 
 #### Current Sprint: _Sprint 31_  _(ends 18 Dec)_
    
-- Because of holidays (25 Dec and 1 Jan), we will _not_ have have team meetings on 25 Dec or 1 Jan. (We will have meetings on the Thursdays of those weeks.)
+- Because of holidays (25 Dec and 1 Jan), we will _not_ have have team meetings on 25 Dec or 1 Jan. _And_ we'll meet on **FRIDAY, 29 De**c at 16:30 UTC (the normal time) instead of the normally schedule day of Thursday, 28 Dec.
 
 - Next [Team Meeting](https://github.com/AgileVentures/shf-project/wiki/Team-Meetings) on our regular schedule of every Monday and Thursday at 16:30 UTC
 
