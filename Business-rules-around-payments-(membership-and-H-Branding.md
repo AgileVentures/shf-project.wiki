@@ -7,13 +7,7 @@
 4. Also, if all of a company's members have expired their membership period, then the company is turned _invisible_.  Any member of that company cannot edit the company nor even pay the H-Branding fee until he or she pays their membership fee and then pays the H-Branding fee.
 
 
-5. A user whose membership has expired can still operate on the site as a member (edit their company, pay fees, etc.) until and if the admin revokes their membership status.
- ** Decision: NO! no paying members = not members but can see "pay your fee-button". **
-once it has expires, their status is changed.
-but an admin _could_ come in and change status, but in general the rules and timing from them will be applied.
-
-They just become a **user** that can pay.  The no longer have access to their company page or SHF notes, etc.
-
+5. A user whose membership has expired _cannot_ operate on the site as a member (edit their company in particular) until that member has paid the membership fee and the membership is current.
 
 Right now, a member _has_ to pay the membership fee and the H-branding fee in **2 separate steps.**
 - because we needed this implemented quickly
