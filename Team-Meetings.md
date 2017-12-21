@@ -1,3 +1,46 @@
+## Agenda for 21 Dec, 2017 (sprint 31)  
+_Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
+
+### 1. Scrum
+
+FYI We deployed after the client meeting on Tuesday
+
+
+
+### 2. Parking lot items
+
+- [Pat's PR]
+
+
+- [Ashley] When and how to review the DinKurs spike?
+  Optimally, we would do a group walk-through and discussion to review and then come up with a good design for actual implementation.  But logistics (time-zones!  sleep!) may not allow for that.  So -- what can we do as a globally distributed project?
+  Perhaps I should write up a _few_ points about my thoughts and the design?  Or maybe just have a meeting (HangOut or Jitsi) with whomever can make it and go from there?
+
+
+
+
+### 3. Review finished/delivered stories/chores/bugs
+
+- some PRs need 2nd reviews 
+- some just need updating
+
+
+
+### 4. Current Sprint Work: Review outstanding stories/chores/bugs
+
+#### Any BLOCKERs?
+
+#### Any pair programming that would be helpful?
+
+
+
+### 5. Ready with client demo(s)?
+
+
+### 6. Other items
+
+
+---
 ## Agenda for 18 Dec, 2017 (sprint 31)  
 _Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
 
