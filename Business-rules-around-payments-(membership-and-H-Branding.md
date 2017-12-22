@@ -1,3 +1,19 @@
+### Definitions:
+
+_Definitions are important so that we all know we are talking about the same thing and so that we can be as specific and precise and accurate as possible._
+
+- **member in good standing**:  a member that has paid their membership fee for this term and their membership term has not expired.
+
+- **membership term**  _(tbd)_  The length of time that a membership lasts. Is 1 year by default, but can be manually altered by changing the 'expire date' (the end date).
+
+- **company branding fee term** _How is this calculated?  what happens when this gets 'out of sync' with the membership term(s) of the members associated with a company?  Does it matter?
+
+
+
+
+- **expiration date**  _(tbd)_   (A membership term has an expiration date. W
+
+
 ### Payment-related business rules
 
 1. A user can see and edit their own company if they are a member (which implies payment of the membership fee).
