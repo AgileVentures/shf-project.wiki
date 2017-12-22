@@ -11,7 +11,7 @@ _Definitions are important so that we all know we are talking about the same thi
 
 
 
-- **expiration date**  _(tbd)_   (A membership term has an expiration date. W
+- **expiration date**  _(tbd)_   the end of a term. Ex: end of a _membership term_ or end of a _company branding fee term_
 
 
 ### Payment-related business rules
