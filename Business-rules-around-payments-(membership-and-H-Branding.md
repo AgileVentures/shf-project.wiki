@@ -2,11 +2,11 @@
 
 1. A user can see and edit their own company if they are a member (which implies payment of the membership fee).
 
-2. A company will be made _visible_ to others (show on map, appear in lists, be searchable, etc.) if the h-branding fee has been paid.  Otherwise, the company is **not** _visible_.
+2. A company will be made _visible_ to the public (show on map, appear in lists, be searchable, etc.) if the h-branding fee has been paid.  Otherwise, the company is **not** _visible_.
 
-3. A company for which the branding period has expired is turned _invisible_ upon expiration (no grace period, no admin switch required to turn it on or off).  This also prevents the members of that company from editing the company.
+3. A company for which the branding period has expired is turned _invisible_ to the public upon expiration (no grace period, no admin switch required to turn it on or off).  This also prevents the members of that company from editing the company.
 
-4. Also, if all of a company's members have expired their membership period, then the company is turned _invisible_.  Any member of that company cannot edit the company nor even pay the H-Branding fee until he or she pays their membership fee and then pays the H-Branding fee.
+4. Also, if all of a company's members have expired their membership period, then the company is turned _invisible_ to the public.  Any member of that company cannot edit the company nor even pay the H-Branding fee until he or she pays their membership fee and then pays the H-Branding fee.
 
 5. A user whose membership has expired _cannot_ operate on the site as a member (edit their company in particular) until that member has paid the membership fee and the membership is current.
 
