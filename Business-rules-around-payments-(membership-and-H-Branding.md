@@ -2,7 +2,7 @@
 
 1. A user can see and edit their own company if they are a member (which implies payment of the membership fee).
 
-2. A company will be made _visible_ to the public (show on map, appear in lists, be searchable, etc.) if the h-branding fee has been paid.  Otherwise, the company is **not** _visible_.
+2. A company will be made _visible_ to the public (show on map, appear in lists, be searchable, etc.) if the h-branding fee has been paid _and_ it has at least 1 current member (= membership is current & paid). See (4) below.  Otherwise, the company is **not** _visible_.
 
 3. A company for which the branding period has expired is turned _invisible_ to the public upon expiration (no grace period, no admin switch required to turn it on or off).  This also prevents the members of that company from editing the company.
 
