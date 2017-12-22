@@ -33,7 +33,7 @@ On a company's `show` page, an admin can edit certain attributes associated with
 1. Expire Date - Adjust the expiration date of the company's latest branding payment.
 2. Notes - Add notes explaining why any adjustments are being made, etc. (these notes are attached to the latest payment record, and the intent is to provide context for changes to payment status)
 
-Some thing to be aware of:
+Something to be aware of:
 
 1. If the company has never made a branding payment, the admin might try to set the payment expire date in the edit form.  **This will have no effect**, as the intent of the form is to allow edits for the _latest_ payment.  If there is no payment for the company, then expire date is ignored.  That is, we don't create a "fictional" payment when none has actually occurred.
 
