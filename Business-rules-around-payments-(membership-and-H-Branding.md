@@ -22,7 +22,7 @@ On a user's account page, an admin can edit certain attributes associated with t
 
 Some things to be aware of:
 
-1. Business rule #5 (BR-5) is enforced by checking if the user's latest membership payment has expired _when they login_.  If the payment has expired, the user's status is set to non-membership.  Subsequently, if the admin changes the membership status to "Yes", but _does not_ set the expire date to a future date, the same things will happen to the user when they next login.  If the admin wants to extend the user's membership, they need to set the membership status _and_ adjust the expire date.
+1. Business rule #5 (BR-5) is enforced by checking if the user's latest membership payment has expired _when they login_.  If the payment has expired, the user's status is set to non-membership.  Subsequently, if the admin changes the membership status to "Yes", but _does not_ set the expire date to a future date, the same thing will happen to the user when they next login.  If the admin wants to extend the user's membership, they need to set the membership status _and_ adjust the expire date.
 
 
 
