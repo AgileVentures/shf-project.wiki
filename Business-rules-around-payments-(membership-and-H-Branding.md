@@ -14,6 +14,18 @@
 
 #### Membership payments
 
+On a user's account page, an admin can edit certain attributes associated with the user's membership status and latest membership payment.  The edit form provides these fields for editing:
+
+1. Member? - Set membership to "Yes" or "No".
+2. Expire Date - Adjust the expiration date of the user's latest membership payment.
+3. Notes - Add notes explaining why any adjustments are being made, etc. (these notes are attached to the latest payment record, and the intent is to provide context for changes to payment status)
+
+Some things to be aware of:
+
+1. Business rule #5 (BR-5) is enforced by checking if the user's latest membership payment has expired _when they login_.  If the payment has expired, the user's status is set to non-membership.  Subsequently, if the admin changes the membership status to "Yes", but _does not_ set the expire date to a future date, the same things will happen to the user when they next login.  If the admin wants to extend the user's membership, they need to set the membership status _and_ adjust the expire date.
+
+
+
 
 
 Right now, a member _has_ to pay the membership fee and the H-branding fee in **2 separate steps.**
@@ -23,5 +35,4 @@ Right now, a member _has_ to pay the membership fee and the H-branding fee in **
 
 In the future (not a priority right now), could be good to be able to pay both at once.  
 - but if the H-branding fee has already been paid, the system wouldn't even show the H-branding fee as needing to be paid
-
 
