@@ -1,3 +1,5 @@
+### Payment-related business rules
+
 1. A user can see and edit their own company if they are a member (which implies payment of the membership fee).
 
 2. A company will be made _visible_ to others (show on map, appear in lists, be searchable, etc.) if the h-branding fee has been paid.  Otherwise, the company is **not** _visible_.
@@ -6,8 +8,13 @@
 
 4. Also, if all of a company's members have expired their membership period, then the company is turned _invisible_.  Any member of that company cannot edit the company nor even pay the H-Branding fee until he or she pays their membership fee and then pays the H-Branding fee.
 
-
 5. A user whose membership has expired _cannot_ operate on the site as a member (edit their company in particular) until that member has paid the membership fee and the membership is current.
+
+### Admin capabilities related to payments
+
+#### Membership payments
+
+
 
 Right now, a member _has_ to pay the membership fee and the H-branding fee in **2 separate steps.**
 - because we needed this implemented quickly
