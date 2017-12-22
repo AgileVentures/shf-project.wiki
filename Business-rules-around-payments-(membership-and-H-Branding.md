@@ -22,7 +22,7 @@ On a user's account page, an admin can edit certain attributes associated with t
 
 Some things to be aware of:
 
-1. Business rule #5 (BR-5) is enforced by checking if the user's latest membership payment has expired _when they login_.  If the payment has expired, the user's status is set to non-membership.  Subsequently, if the admin changes the membership status to "Yes", but _does not_ set the expire date to a future date, the same thing will happen to the user when they next login.  If the admin wants to extend the user's membership, they need to set the membership status _and_ adjust the expire date.
+1. Business rule #5 is enforced by checking if the user's latest membership payment has expired _when they login_.  If the payment has expired, the user's status is set to non-membership.  Subsequently, if the admin changes the membership status to "Yes", but _does not_ set the expire date to a future date, the same thing will happen to the user when they next login.  If the admin wants to extend the user's membership, they need to set the membership status _and_ adjust the expire date.
 
 2. If the user has never made a membership payment, the admin might try to set the payment expire date in the edit form.  **This will have no effect**, as the intent of the form is to allow edits for the _latest_ payment.  If there is no payment for the user, then expire date is ignored.  That is, we don't create a "fictional" payment when none has actually occurred.  Otherwise, payments records will lack integrity (whether this is a real problem for SHF is unknown at this time - but, in any case, it is always better to err on the side of fidelity if possible).
 
