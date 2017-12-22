@@ -26,9 +26,19 @@ Some things to be aware of:
 
 2. If the user has never made a membership payment, the admin might try to set the payment expire date in the edit form.  **This will have no effect**, as the intent of the form is to allow edits for the _latest_ payment.  If there is no payment for the user, then expire date is ignored.  That is, we don't create a "fictional" payment when none has actually occurred.
 
+#### H-Branding payments
+
+On a company's `show` page, an admin can edit certain attributes associated with the company's payment.  The edit form provides these fields for editing:
+
+1. Expire Date - Adjust the expiration date of the company's latest branding payment.
+2. Notes - Add notes explaining why any adjustments are being made, etc. (these notes are attached to the latest payment record, and the intent is to provide context for changes to payment status)
+
+Some thing to be aware of:
+
+1. If the company has never made a branding payment, the admin might try to set the payment expire date in the edit form.  **This will have no effect**, as the intent of the form is to allow edits for the _latest_ payment.  If there is no payment for the company, then expire date is ignored.  That is, we don't create a "fictional" payment when none has actually occurred.
 
 
-
+### Considerations for possible enhancement
 
 Right now, a member _has_ to pay the membership fee and the H-branding fee in **2 separate steps.**
 - because we needed this implemented quickly
