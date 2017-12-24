@@ -1,5 +1,3 @@
-# Refactoring managing membership status to use the Observer Pattern
-
 We've learned a lot about the domain and have helped SHF think about and refine business rules since we started implementing all of this.
 Implementing _payments_ have particularly made the models and underlying assumptions more complex. It's time to take what we've learned and think about how to refactor so that we are doing good, SOLID OO design.
 
