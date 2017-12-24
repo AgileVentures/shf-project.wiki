@@ -1,8 +1,11 @@
+_This is a write-up for [PR #445](https://github.com/AgileVentures/shf-project/pull/445)_
+
+
 We've learned a lot about the domain and have helped SHF think about and refine business rules since we started implementing all of this.
 Implementing _payments_ have particularly made the models and underlying assumptions more complex. It's time to take what we've learned and think about how to refactor so that we are doing good, SOLID OO design.
 
 
-#### The main function of the system is to **manage membership status.**  
+## The main function of the system is to **manage membership status.**  
  _**It must make sure that 
 the membership status for every `User` in the system is always correct, based on the business rules for SHF.**_ 
 
@@ -82,12 +85,6 @@ The `User` class clearly does not have a single responsbility.  We need to refac
 A `User` class should _respond_ and perhaps change its internal state based on essages it receives from other things in the system.
 
 ## Refactoring to be more SOLID
-
-
-When we need to respond to changing business requirments (not "if," but _when_), we should have one place (interface or class) where we make changes. (This is a core concept in _agile_ software development.)
-The rest of the system should not have to be modified (**Open/Closed principle**).
-
-In order to accomplish this, we need to have minimal coupling ( = minimal dependencies or 'entanglements'). 
 
 We can be much more SOLID by setting up one class that is responsible for knowing if membership requirements have been satisfied, and another class that is responsible for granting membership. (= **Single Responsibility Principle**)
 
