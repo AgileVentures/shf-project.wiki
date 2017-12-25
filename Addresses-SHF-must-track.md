@@ -17,3 +17,7 @@ Version 1.0 of address definitions and how the default data might work (= the li
 ![Address Defaults: saving the user time by using defaults](https://raw.githubusercontent.com/AgileVentures/shf-project/develop/docs/SHF_address_defaults.png)
 
 
+### Implementation as of December 2017:
+
+![Implementation as of December 2017](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/SHF%20Addresses%20-%20addresses%20as%20of%202017-12.png)
+
