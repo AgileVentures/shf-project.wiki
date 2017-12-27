@@ -157,7 +157,7 @@ These Requirements classes **_encapsulate the business requirements in one place
 
 #### Updaters
 
-Generalizing the pattern that needs to happen when _things need to happen_ if requirements are met, I created the `AbstractUpdater` class.
+Generalizing the pattern _what happens if requirements are met?_, I created the `AbstractUpdater` class.
 
 An **Updater**:
 1. will respond to **`check_requirements_and_act({})`** 
