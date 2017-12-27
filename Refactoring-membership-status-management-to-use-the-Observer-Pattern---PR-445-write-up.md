@@ -147,11 +147,11 @@ If the requirements are met for making a company visible
 ```
 
 #### Requirements Checkers
-Each class that is responsible for checking to see if a requirement is met (a **"RequirementsChecker"**) just needs to answer "true" or "false" when they are asked if a requirement is **`satisfied?`** and given a `Hash` of information.
+Each class that is responsible for checking to see if a requirement is met (a **"Requirements Checker"**) just needs to answer "true" or "false" when they are asked if a requirement is **`satisfied?`** and given a `Hash` of information to work with.
 
 The class does 2 things privately in order to answer `.satisfied?`:
-1. checks to see if the Hash passed as and argument provide all of the expected information (`has_expected_keys?`), and if it does, then
-2. does whatever is needed to check to see if the requirements are met  (`requirements_met?`)
+1. checks to see if the Hash passed as an argument provides all of the information it needs (`has_expected_keys?`), and if it does, then
+2. checks to see if the requirements are met (`requirements_met?`)
 
 These Requirements classes **_encapsulate the business requirements in one place._**  _When business requirements change, no other classes need to be modified._  This follows the "Open/Closed" SOLID principle and good _encapsulation._
 
