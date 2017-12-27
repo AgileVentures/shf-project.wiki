@@ -124,6 +124,66 @@ The sequence diagram makes it clear that the `PaymentsControler`  now does much 
  Since step definitions stand in for a certain amount of implementation, it is reasonable that they might have to be changed when code is refactored.  In this case, the change to the step clearly reflects that a `User` no longer has the responsibility for granting membership.  
  
 
+### Refactoring Responsibilities into Updaters and Requirement Checkers
+
+There is a general pattern for what happens when we need to check to see if requirements are met and to act (or not) if they are.  Here's the general sequence to see if _membership status_ can be granted or if it needs to be revoked:
+
+```
+If the requirements are met for granting membership
+  then do whatever needs to be done to update things so membership is granted
+  else
+    (since the requirements are no longer met, do we need to 'revoke' membership?)
+    revoke membership if the requirements are specifically met for _revoking membership_
+
+```
+
+This is also the general pattern for checking _company visibility:_
+
+```
+If the requirements are met for making a company visible
+  then do whatever needs to be done to make a company visible
+  else
+   make the company invisible if the requirements are met making the company invisible
+```
+
+#### Requirements Checkers
+Each class that is responsible for checking to see if a requirement is met (a **"RequirementsChecker"**) just needs to answer "true" or "false" when they are asked if a requirement is **`satisfied?`** and given a `Hash` of information.
+
+The class does 2 things privately in order to answer `.satisfied?`:
+1. checks to see if the Hash passed as and argument provide all of the expected information (`has_expected_keys?`), and if it does, then
+2. does whatever is needed to check to see if the requirements are met  (`requirements_met?`)
+
+These Requirements classes **_encapsulate the business requirements in one place._**  _When business requirements change, no other classes need to be modified._  This follows the "Open/Closed" SOLID principle and good _encapsulation._
+
+#### Updaters
+
+Generalizing the pattern that needs to happen when _things need to happen_ if requirements are met, I created the `AbstractUpdater` class.
+
+An **Updater**:
+1. will respond to **`check_requirements_and_act({})`** 
+   It will see if requirements have been met and then do whatever needs to be done if they are.  It knows how to both "update" and to "revoke". I decide to use the terms "update" to represent the general action for "updating the item," as in _to grant membership,_ or _to make a company visible_; and to use the term "revoke" to mean the 'opposite' of "update," as in _to revoke membership,_  or _make a company invisible_
+
+2. It knows which Requirements class to ask to see if the "update?" requirements have been met (using `satisfied?` method)
+3. It knows which class to Requirements class to ask to see if the "revoke?" requirements have been met (using the `satisfied?` method)
+
+The **`MembershipStatusUpdater`**  uses the `RequirementsForMembership` class to see if membership should be updated (granted).  It uses the `RequirementsForRevokingMembership` class to see if membership should be revoked.  (These are set in the `self.update_requirements_checker`  and `self.revoke_requirements_checker` methods respectively.) 
+
+If the requirements are met for updating (granting) membership, the private `update_action(args)` is called.  For the `MembershipStatusUpdater,` this means updating the user so that membership is 'true' and sending out an email.  For some other class, like a `CompanyVisibilityUpdater`, the  private `update_action(args)` method would do whatever needed to be done so that a company is displayed to the public on the site
+
+If instead membership should be revoked and the requirements for doing so are met, the `MembershipStatusUpdater` calls the private `revoke_update_action(args = {})` method; the user is set so that it no longer is a member (`member = false`).  Likewise for some other class, like a `CompanyVisibilityUpdater`, the  private `revoke_update_action(args)` method would do whatever needed to be done so that a company would no longer be publicly visible on the site.
+
+
+---
+Here is a UML diagram that shows the relationships between Updater classes and RequirementCheckers:
+
+
+![Sequence diagram for the way we currently grant membership](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/updaters-and-requirements.png)
+
+(It's not a very pretty diagram.  I let 'plantUML' automatically generate it and it's kind of ugly.  But it means it's easy for the diagram to later be modified.)
+
+
+---
+
 ### Disclaimers and notes about the code:
 It took me longer to write this up than it did to write the code, which is a testement to the power of the Observer pattern.
 
