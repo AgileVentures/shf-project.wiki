@@ -98,10 +98,10 @@ The **Observer pattern** is a fundamental and common pattern in software and is 
 Putting it together, here is what I did when I refactored:
 
 - created a class that has the single responsibility of knowing if a `User` meets the all of the 
-requirements for being a member: **`MembershipRequirements`**
+requirements for being a member: **`RequirementsForMembership`**
 - created a class that has the single responsibility of doing what needs 
 to be done when membership is granted: **`MembershipStatusUpdater`**  (In my code, I have also included the responsibility for revoking membership.  It could easily be argued that this should be in a separate class.)
-- removed those responsiblities from the `User` and `PaymentsController` classes
+- removed those responsibilities from the `User` and `PaymentsController` classes
 - used the **Observer pattern** to reduce dependencies (coupling) between those classes when membership is granted.
 
 Here's the sequence diagram with the refactored code:
