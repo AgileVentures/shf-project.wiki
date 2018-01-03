@@ -1,3 +1,39 @@
+## Agenda for 4 Jan, 2018 (sprint 32)  
+_Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
+
+### 1. Scrum
+
+
+### 2. Parking lot items
+
+- [Ashley] DinKurs is an upcoming priority.  We need to get the first part implemented.  And the next step is to talk about the spike I did:  PR # 397
+   - can we talk on Monday?  Susanna cannot meet on Mondays, so she won't be there. (She's already made comments on the PR).  We can talk about the technical aspects.
+
+
+
+### 3. Review finished/delivered stories/chores/bugs
+
+- some PRs need 2nd reviews 
+- some just need updating
+
+
+
+### 4. Current Sprint Work: Review outstanding stories/chores/bugs
+
+#### Any BLOCKERs?
+
+#### Any pair programming that would be helpful?
+
+
+
+### 5. Ready with client demo(s)?
+
+
+### 6. Other items
+
+
+---
+
 ## Agenda for 21 Dec, 2017 (sprint 31)  
 _Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
 
