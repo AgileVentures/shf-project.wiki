@@ -29,6 +29,9 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 
 ### 4. Current Sprint Work: Review outstanding stories/chores/bugs
 
+- [Ashley] FYI:  After the email was reviewed by the client (Suss and Bella) on 3 January, Suss noticed that the content of the email needed to be changed.  I marked the PT task as _rejected_ just to see how Pivotal Tracker would handle it and how it would work in our workflow.  https://www.pivotaltracker.com/story/show/153348015  (But since it was really a _requirement_ change, it is not technically a "rejected" feature.)
+
+
 #### Any BLOCKERs?
 
 #### Any pair programming that would be helpful?
