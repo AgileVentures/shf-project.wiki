@@ -16,7 +16,7 @@
 #### Status update - payment processing
   - Beta program stopped - payments now available to all members
   - Previous problem with Internet Explorer has been fixed (payment form did not appear)
-  - New problem with Internet Explorer still outstanding (members cannot pay with a _company_ org. number)
+  - New problem still outstanding (members cannot pay with a _company_ org. number)
 
 #### Review [current priorities and progress](https://github.com/AgileVentures/shf-project/wiki/Major-SHF-Functionality-in-Priority-Order)
 
