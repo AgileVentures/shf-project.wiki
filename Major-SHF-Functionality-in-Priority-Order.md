@@ -21,7 +21,7 @@ Get an email when something happens regarding membership: approved, rejected, fo
 
 ### 3. Payment Processing
  - requires: security ✅ , email notifications working 
- - getting payments from members
+ - getting payments from members ✅
  - processing through a service ✅ 
  - depositing into a bank account ✅ 
  - refunds, changes, etc. ✅ 
