@@ -9,6 +9,8 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 - [Ashley] DinKurs is an upcoming priority.  We need to get the first part implemented.  And the next step is to talk about the spike I did:  PR # 397
    - can we talk on Monday?  Susanna cannot meet on Mondays, so she won't be there. (She's already made comments on the PR).  We can talk about the technical aspects.
 
+- [Ashley] Technical debt!  
+
 
 
 ### 3. Review finished/delivered stories/chores/bugs
