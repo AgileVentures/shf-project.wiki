@@ -6,10 +6,17 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 
 ### 2. Parking lot items
 
+- Susanna won't be able to meet on Mondays for the next _x_ weeks.  
+
 - [Ashley] DinKurs is an upcoming priority.  We need to get the first part implemented.  And the next step is to talk about the spike I did:  PR # 397
    - can we talk on Monday?  Susanna cannot meet on Mondays, so she won't be there. (She's already made comments on the PR).  We can talk about the technical aspects.
 
-- [Ashley] Technical debt!  
+- [Ashley] **Technical debt!** 
+   Now that we know lots more about requirements and underlying design, we have to review and revise (iterate).  We need to identify and prioritize some things.  
+    Related:  tools that help us examine our code quality:
+    - RubyCritic  https://github.com/whitesmith/rubycritic   Can be run easily on local development 
+    - CodeClimate  We can pay more attention to that.  (The testing metric is now being calculated and displayed).  FYI: There is a CodeClimate Chrome plug-in that shows you the scores for any code you're browsing in GitHub
+
 
 
 
