@@ -1,28 +1,29 @@
-**Tuesday, 12 December, 2017**
+**Wednesday, 3 January, 2018**
 
-### 1. Review of current Sprint (sprint 31, ended yesterday)
+### 1. Review of current Sprint (sprint 32, ends January 8)
 
 #### Demos - Stories ready for final acceptance:
-  - 437 - Use Swedish for item paid for via HIPS
+  - 439 Email applicant: You're a member now! (accepted)
 
-### 2. Review work-in-process and plan for next sprint (31)
-  - Updating app behavior to reflect revised business rules from last board meeting
-    - 429 - User loses member-level access to site if membership payment has expired.
-    - 425 - Company is invisible if there are no paid-up members in the company
+### 2. Review certain work-in-process and completed items for current sprint
+  - Design of member profile page (https://www.pivotaltracker.com/story/show/153037181)
+    - started work on "member uploads a Profile photo" (first step in creating profile)
+    - Member profile photo will be used as part of the "proof of membership" feature
+  - 442 Gracefully handle bad URL coming from Facebook link
+  - 451 Deleting an application results in exception (when attempting to delete associated payment records)
   - Others - See Pivotal Tracker
 
 #### Status update - payment processing
   - Beta program stopped - payments now available to all members
-  - Problem with Internet Explorer has (we believe) been fixed
-  - User "help"
-    - How-to video on Facebook site
+  - Previous problem with Internet Explorer has been fixed (payment form did not appear)
+  - New problem with Internet Explorer still outstanding (members cannot pay with a _company_ org. number)
 
 ### 3. Questions for Client
   - Any more luck with IE?
-  - Email wording: https://github.com/AgileVentures/shf-project/pull/439
+  - Would you like to get access to the HIPS website (see orders, payments, etc.)?
 
 ### 4. Confirm date and time for next client meeting
-  - *Proposed: in 2 weeks, **Wednesday**, January 3, 19:00 UTC (= 20:00 Stockholm time)*
+  - *Proposed: in ~2 weeks, **Tuesday**, January 16, 19:00 UTC (= 20:00 Stockholm time)*
 
 ---
 
