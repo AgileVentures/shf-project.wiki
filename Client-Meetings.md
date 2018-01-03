@@ -18,6 +18,8 @@
   - Previous problem with Internet Explorer has been fixed (payment form did not appear)
   - New problem with Internet Explorer still outstanding (members cannot pay with a _company_ org. number)
 
+#### Review [current priorities and progress](https://github.com/AgileVentures/shf-project/wiki/Major-SHF-Functionality-in-Priority-Order)
+
 ### 3. Questions for Client
   - Any more luck with IE?
   - Would you like to get access to the HIPS website (see orders, payments, etc.)?
