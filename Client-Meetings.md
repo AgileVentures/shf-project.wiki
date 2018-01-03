@@ -25,7 +25,7 @@
   - Would you like to get access to the HIPS website (see orders, payments, etc.)?
 
 ### 4. Confirm date and time for next client meeting
-  - *Proposed: in ~2 weeks, **Tuesday**, January 16, 19:00 UTC (= 20:00 Stockholm time)*
+  - *Proposed: in 2 weeks, **Wednesday**, January 17, 19:00 UTC (= 20:00 Stockholm time)*
 
 ---
 
