@@ -3,9 +3,7 @@
 - Next **[Client review meeting](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)**:   
 **WEDNESDAY, January 3, 2017 19:00 UTC (= 20:00 Stockholm time)**  _(Meetings are usually on Tuesdays, but this one is Wednesday because of scheduling conflicts.)_
 
-#### Current Sprint: _Sprint 31_  _(ends 18 Dec)_
-   
-- Because of holidays (25 Dec and 1 Jan), we will _not_ have have team meetings on 25 Dec or 1 Jan. _And_ we'll meet on **FRIDAY, 29 De**c at 16:30 UTC (the normal time) instead of the normally schedule day of Thursday, 28 Dec.
+#### Current Sprint: _Sprint 32_  _(ends 8 Jan)_
 
 - Next [Team Meeting](https://github.com/AgileVentures/shf-project/wiki/Team-Meetings) on our regular schedule of every Monday and Thursday at 16:30 UTC
 
