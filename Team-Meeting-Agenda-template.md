@@ -40,6 +40,9 @@ _Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team ag
 
 ### 7. Other items
 
+**Top Priorities:**
+- 
+- 
  
 ---
 
