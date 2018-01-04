@@ -3,6 +3,7 @@
  
 _Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
 
+Reminder: **Next client meeting is Wednesday, January 17, 19:00 UTC (= 20:00 Stockholm time)**
 
 ### 1. Scrum
 
