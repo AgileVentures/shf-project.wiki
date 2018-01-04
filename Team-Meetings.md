@@ -1,3 +1,60 @@
+
+## Agenda for 8 January, 2018 (end of sprint 32)  
+ 
+_Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
+
+
+### 1. Scrum
+
+### 2. Parking lot items
+
+[Ashley]  Design and code review of DinKurs Spike  PR #397 after we finish with the team meeting
+   - identify goals (What are we trying to accomplish with the next deliverable?  the ones after that...?)
+   - agree on basic design / approach
+   - define PT tasks so that work can move forward
+
+
+### 3. Review finished/delivered stories/chores/bugs**
+_Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
+
+
+
+### 4. Current Sprint Work: Review outstanding stories/chores/bugs
+
+
+#### Any BLOCKERs?
+
+#### Any pair programming that would be helpful?
+
+
+### 5. Code Quality: Reviewing, Refactoring, technical debt
+
+#### Review the most recent RubyCritic report of the `develop` branch and of the *deployed code*
+
+- What needs to be specifically reviewed and refactored?
+
+
+- Status of current refactoring work
+
+
+### 6. Ready with client demo(s)?
+
+
+### 7. Other items
+
+#### Current priorities:
+
+**Top Priorities:**
+- Payments: continue to monitor, work with Hips
+- Proof of Membership
+- DinKurs
+
+
+ 
+---
+
+
+
 ## Agenda for 4 Jan, 2018 (sprint 32)  
 _Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
 
@@ -6,7 +63,7 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 
 ### 2. Parking lot items
 
-- Susanna won't be able to meet on Mondays for the next _x_ weeks.  
+- Susanna won't be able to meet on Mondays for the next _x_ weeks. (x = 4) 
 
 - [Ashley] DinKurs is an upcoming priority.  We need to get the first part implemented.  And the next step is to talk about the spike I did:  PR # 397
    - can we talk on Monday?  Susanna cannot meet on Mondays, so she won't be there. (She's already made comments on the PR).  We can talk about the technical aspects.
