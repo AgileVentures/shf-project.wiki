@@ -16,6 +16,13 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
     Related:  tools that help us examine our code quality:
     - RubyCritic  https://github.com/whitesmith/rubycritic   Can be run easily on local development 
     - CodeClimate  We can pay more attention to that.  (The testing metric is now being calculated and displayed).  FYI: There is a CodeClimate Chrome plug-in that shows you the scores for any code you're browsing in GitHub
+    - Ashley showed the RubyCritic report for the current development branch
+
+    - Discussion:
+      - we should include rubycritic gem in the development group
+      - When doing a PR that is refactoring, include a before and after RubyCritic report
+        - The important thing is to know why the scores changed in the particular context/situation.  It's possible that scores may be worse afterwards if, for example, the code is being changed so that it supports future changes.  Ex: the "Open/Closed" principle in SOLID is the focus or high priority for the PR.  The code complexity score may worsen, but that might be expected.
+   
 
 
 
