@@ -2,22 +2,24 @@
 
 | Model | Association | Tested? | Considerations |
 | --- | --- | --- | --- |
-| ShfApplication | has_many, dependent: :destroy | Association: Yes, Destroy: Yes ||
-| User | has_many, through: :shf_applications | Association: Yes ||
-| Payment | has_many, dependent: :destroy | Association: Yes, Destroy: Yes | Retain payment records? (perhaps via dependent: nullify).  Or, archive payment records?  Or, use HIPS as audit source as needed? |
-| BusinessCategory | has_many, through: :shf_applications | Association: Yes ||
-| Address | has_many, dependent: :destroy | Association: Yes, Destroy: Yes ||
-| Picture | has_many, dependent: :destroy | Association: Yes, Destroy: Yes ||
+| ShfApplication | has_many, dependent: :destroy | Yes ||
+| User | has_many, through: :shf_applications | Yes ||
+| Payment | has_many, dependent: :destroy | Yes | Retain payment records? (perhaps via dependent: nullify).  Or, archive payment records?  Or, use HIPS as audit source as needed? |
+| BusinessCategory | has_many, through: :shf_applications | Yes ||
+| Address | has_many, dependent: :destroy | Yes||
+| Picture | has_many, dependent: :destroy | Yes||
 
 ### Payment
 
 | Model | Association | Tested? | Considerations |
 | --- | --- | --- | --- |
-| User | belongs_to | Association: Yes ||
-| Company | belongs_to, optional | Association: Yes ||
+| User | belongs_to | Yes ||
+| Company | belongs_to, optional | Yes ||
 
 ### ShfApplication
 | Model | Association | Tested? | Considerations |
 | --- | --- | --- | --- |
-| User | belongs_to | Association: Yes ||
-| Company | belongs_to, optional | Association: Yes ||
+| User | belongs_to | Yes ||
+| Company | belongs_to, optional | Yes ||
+| BusinessCategory | has_and_belongs_to_many | Yes ||
+| Admin::MemberAppWaitingReason | belongs_to | Yes ||
