@@ -12,10 +12,12 @@
 ### Payment
 
 | Model | Association | Tested? | Considerations |
+| --- | --- | --- | --- |
 | User | belongs_to | Association: Yes ||
 | Company | belongs_to, optional | Association: Yes ||
 
 ### ShfApplication
 | Model | Association | Tested? | Considerations |
+| --- | --- | --- | --- |
 | User | belongs_to | Association: Yes ||
 | Company | belongs_to, optional | Association: Yes ||
