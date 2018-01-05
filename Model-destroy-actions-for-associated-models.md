@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | ShfApplication | has_many, dependent: :destroy | Yes ||
 | User | has_many, through: :shf_applications | Yes ||
-| Payment | has_many, dependent: :destroy | Yes | Retain payment records? (perhaps via dependent: nullify).  Or, archive payment records?  Or, use HIPS as audit source as needed? |
+| Payment | has_many, **dependent: :destroy** | Yes | Retain payment records? (perhaps via dependent: nullify).  Or, archive payment records?  Or, use HIPS as audit source as needed? |
 | BusinessCategory | has_many, through: :shf_applications | Yes ||
 | Address | has_many, dependent: :destroy | Yes||
 | Picture | has_many, dependent: :destroy | Yes||
