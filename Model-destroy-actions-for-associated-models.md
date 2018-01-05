@@ -23,3 +23,4 @@
 | Company | belongs_to, optional | Yes ||
 | BusinessCategory | has_and_belongs_to_many | Yes ||
 | MemberAppWaitingReason | belongs_to | Yes | Should we destroy custom reasons when app is destroyed? |
+| UploadedFile | has_many | Yes | Uploaded files destroyed in before_destroy callback |
