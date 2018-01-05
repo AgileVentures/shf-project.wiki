@@ -22,4 +22,4 @@
 | User | belongs_to | Yes ||
 | Company | belongs_to, optional | Yes ||
 | BusinessCategory | has_and_belongs_to_many | Yes ||
-| Admin::MemberAppWaitingReason | belongs_to | Yes | Should we destroy custom reasons when app is destroyed? |
+| MemberAppWaitingReason | belongs_to | Yes | Should we destroy custom reasons when app is destroyed? |
