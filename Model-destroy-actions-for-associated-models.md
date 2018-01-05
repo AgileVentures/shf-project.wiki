@@ -20,7 +20,7 @@
 | Model | Association | Tested? | Considerations |
 | --- | --- | --- | --- |
 | User | belongs_to | Yes ||
-| Company | belongs_to, optional | Yes | Company is destroyed in after_destroy callback is no remaining applications |
+| Company | belongs_to, optional | Yes | Company is destroyed in after_destroy callback if no remaining applications |
 | BusinessCategory | has_and_belongs_to_many | Yes ||
 | MemberAppWaitingReason | belongs_to | Yes | Should we destroy custom reasons when app is destroyed? |
 | UploadedFile | has_many | Yes | Uploaded files destroyed in before_destroy callback |
