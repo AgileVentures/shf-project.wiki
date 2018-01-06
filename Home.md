@@ -56,6 +56,8 @@ We meet with the **client** every other week. (That's as often as her schedule c
 
   - [Business rules for managing membership status and membership fee payment](https://github.com/AgileVentures/shf-project/wiki/Business-rules-for-managing-membership-status-and-membership-fee-payment)
 
+  - [Model destroy actions for associated models](https://github.com/AgileVentures/shf-project/wiki/Model-destroy-actions-for-associated-models)
+
 ### Production configuration
   - [Production server configuration](https://github.com/AgileVentures/shf-project/wiki/Production-server)
   - [Pushing to the development and production servers](https://github.com/AgileVentures/shf-project/wiki/Pushing-to-the-development-and-production-servers)
