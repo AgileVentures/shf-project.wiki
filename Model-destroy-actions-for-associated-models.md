@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | ShfApplication | has_many, dependent: :destroy |
 | User | has_many, through: :shf_applications |
-| Payment | has_many, **dependent: :destroy** | User model does _not_ currently destroy payments. Need an overall strategy for payment retention/destroy. Retain payment records? (perhaps via dependent: nullify).  Or, archive payment records?  Or, use HIPS as audit source as needed? (the HIPS record will contain user_id and payment_type, but _not_ company ID) |
+| Payment | has_many, **dependent: :destroy** | User model does _not_ currently destroy payments. **Need an overall strategy for payment retention/destroy**. Retain payment records? (perhaps via dependent: nullify).  Or, archive payment records?  Or, use HIPS as audit source as needed? (the HIPS record will contain user_id and payment_type, but _not_ company ID) |
 | BusinessCategory | has_many, through: :shf_applications |
 | Address | has_many, dependent: :destroy | |
 | Picture | has_many, dependent: :destroy | |
@@ -22,5 +22,12 @@
 | User | belongs_to ||
 | Company | belongs_to, optional | Company is destroyed in after_destroy callback if no remaining applications |
 | BusinessCategory | has_and_belongs_to_many |
-| MemberAppWaitingReason | belongs_to | Should we destroy custom reasons when app is destroyed? |
+| MemberAppWaitingReason | belongs_to | **Should we destroy custom reasons when app is destroyed?** |
 | UploadedFile | has_many | Uploaded files destroyed in before_destroy callback |
+
+### User (reflects current state with pending PR for member profile photo)
+| Model | Association | Considerations |
+| --- | --- | --- |
+| ShfApplication | has_many | A user can delete their own account (via profile edit) but this will result in an error if there are any applications |
+| Payment | has_many | A user can delete their own account (via profile edit) but this will result in an error if there are any payments. See also Company treatment of payments upon destroy. |
+| Photo | has_attached_file | If a User is destroyed, the photo is also destroyed (via before_destroy callback) |
