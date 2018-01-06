@@ -23,4 +23,4 @@
 | Company | belongs_to, optional | Company is destroyed in after_destroy callback if no remaining applications |
 | BusinessCategory | has_and_belongs_to_many |
 | MemberAppWaitingReason | belongs_to | Should we destroy custom reasons when app is destroyed? |
-| UploadedFile | has_many | Uploaded files destroyed in before_destroy callback (**confirm files are removed from file system**) |
+| UploadedFile | has_many | Uploaded files destroyed in before_destroy callback |
