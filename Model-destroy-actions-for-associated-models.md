@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | ShfApplication | has_many, dependent: :destroy |
 | User | has_many, through: :shf_applications |
-| Payment | has_many, **dependent: :destroy** | (Note that User model does _not_ currently destroy payments.) **Need an overall strategy for payment retention/destroy**. Retain payment records? (perhaps via dependent: nullify).  Or, archive payment records?  Or, use HIPS as audit source as needed? (the HIPS record will contain user_id and payment_type, but _not_ company ID) |
+| Payment | has_many, **dependent: :destroy** | **Need an overall strategy for payment retention/destroy**. (Note that User model does _not_ currently destroy payments.) Retain payment records? (perhaps via dependent: nullify).  Or, archive payment records?  Or, use HIPS as audit source as needed? (the HIPS record will contain user_id and payment_type, but _not_ company ID) |
 | BusinessCategory | has_many, through: :shf_applications |
 | Address | has_many, dependent: :destroy | |
 | Picture | has_many, dependent: :destroy | |
