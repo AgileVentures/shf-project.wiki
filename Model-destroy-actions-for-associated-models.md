@@ -28,6 +28,6 @@
 ### User (reflects current state with pending PR for member profile photo)
 | Model | Association | Considerations |
 | --- | --- | --- |
-| ShfApplication | has_many | A user can delete their own account (via profile edit) but this will result in an error if there are any applications |
-| Payment | has_many | A user can delete their own account (via profile edit) but this will result in an error if there are any payments. See also Company treatment of payments upon destroy. |
+| ShfApplication | has_many | **A user can delete their own account (via profile edit) but this will result in an error if there are any applications**. |
+| Payment | has_many | **A user can delete their own account (via profile edit) but this will result in an error if there are any payments**. See also Company treatment of payments upon destroy. |
 | Photo | has_attached_file | If a User is destroyed, the photo is also destroyed (via before_destroy callback) |
