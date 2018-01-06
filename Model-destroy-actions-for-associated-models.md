@@ -1,26 +1,26 @@
 ### Company
 
-| Model | Association | Tested? | Considerations |
-| --- | --- | --- | --- |
-| ShfApplication | has_many, dependent: :destroy | Yes ||
-| User | has_many, through: :shf_applications | Yes ||
-| Payment | has_many, **dependent: :destroy** | Yes | Retain payment records? (perhaps via dependent: nullify).  Or, archive payment records?  Or, use HIPS as audit source as needed? |
-| BusinessCategory | has_many, through: :shf_applications | Yes ||
-| Address | has_many, dependent: :destroy | Yes||
-| Picture | has_many, dependent: :destroy | Yes||
+| Model | Association | Considerations |
+| --- | --- | --- |
+| ShfApplication | has_many, dependent: :destroy |
+| User | has_many, through: :shf_applications |
+| Payment | has_many, **dependent: :destroy** | User model does _not_ currently destroy payments. Need an overall strategy for payment retention/destroy. Retain payment records? (perhaps via dependent: nullify).  Or, archive payment records?  Or, use HIPS as audit source as needed? |
+| BusinessCategory | has_many, through: :shf_applications |
+| Address | has_many, dependent: :destroy | |
+| Picture | has_many, dependent: :destroy | |
 
 ### Payment
 
-| Model | Association | Tested? | Considerations |
-| --- | --- | --- | --- |
-| User | belongs_to | Yes ||
-| Company | belongs_to, optional | Yes ||
+| Model | Association | Considerations |
+| --- | --- | --- |
+| User | belongs_to | |
+| Company | belongs_to, optional | |
 
 ### ShfApplication
-| Model | Association | Tested? | Considerations |
-| --- | --- | --- | --- |
-| User | belongs_to | Yes ||
-| Company | belongs_to, optional | Yes | Company is destroyed in after_destroy callback if no remaining applications |
-| BusinessCategory | has_and_belongs_to_many | Yes ||
-| MemberAppWaitingReason | belongs_to | Yes | Should we destroy custom reasons when app is destroyed? |
-| UploadedFile | has_many | Yes | Uploaded files destroyed in before_destroy callback (**confirm files are removed from file system**) |
+| Model | Association | Considerations |
+| --- | --- | --- |
+| User | belongs_to ||
+| Company | belongs_to, optional | Company is destroyed in after_destroy callback if no remaining applications |
+| BusinessCategory | has_and_belongs_to_many |
+| MemberAppWaitingReason | belongs_to | Should we destroy custom reasons when app is destroyed? |
+| UploadedFile | has_many | Uploaded files destroyed in before_destroy callback (**confirm files are removed from file system**) |
