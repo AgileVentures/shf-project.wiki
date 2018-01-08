@@ -49,6 +49,11 @@ _Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team ag
 
 ### 7. Other items
 
+- Deleting/destroying information:  Prompted by Susanna's situation (described in Slack), we need to discuss the rules about deleting things.  (See notes in the wiki page:   [insert here]
+ business rules/requirements:  What historical information needs to be saved?  Financial info is different than "regular" info.
+   - where does this fit into priorities?
+
+
 #### Current priorities:
 
 **Top Priorities:**
