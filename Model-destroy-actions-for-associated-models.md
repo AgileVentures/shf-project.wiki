@@ -6,6 +6,8 @@ From a business point of view, what historical information must we retain?  (ex:
      - what questions has SHF had to answer about past information?  What information have they been keeping (e.g. in paper) so that they have been able to answer questions?
      - what about the Swedish and and EU privacy laws?  and information retention?
 
+The **User** model has a couple of _severe_ problems - see below - to be discussed with client.
+
 ### Possible questions that need to be answered:
 
 - who has been a member in the past?  What were their approved skills/credentials?
