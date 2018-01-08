@@ -1,3 +1,6 @@
+Are we doing the right things with the right models?
+
+
 ### Company
 
 | Model | Association | Considerations |
