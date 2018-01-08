@@ -1,7 +1,7 @@
 Are we doing the right things with the right models?
 
 From a business point of view, what historical information must we retain?  (ex: for audits)
-  - **financial information: ** who/where is the system of record?  (required for financial audits)
+  - **financial information:** who/where is the system of record?  (required for financial audits)
   - historical information:  who applied in the past?  what companies exsited in the past.... ?
      - what questions has SHF had to answer about past information?  What information have they been keeping (e.g. in paper) so that they have been able to answer questions?
      - what about the Swedish and and EU privacy laws?  and information retention?
