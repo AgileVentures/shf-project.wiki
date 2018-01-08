@@ -14,6 +14,12 @@ Reminder: **Next client meeting is Wednesday, January 17, 19:00 UTC (= 20:00 Sto
    - agree on basic design / approach
    - define PT tasks so that work can move forward
 
+[All]  Susanna's problem with changing application for a member
+   - Work-around for current manifestation 
+   - Restructuring for fully supporting this - and similar - situations
+
+[Pat]  Review model destroy actions (see wiki page)
+
 
 ### 3. Review finished/delivered stories/chores/bugs**
 _Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
