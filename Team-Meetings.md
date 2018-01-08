@@ -17,7 +17,7 @@ subsequently was not able to login as that user
       - We created an epic, with initial stories: https://www.pivotaltracker.com/epic/show/3846829
   - Bella has requested that we provide the ability to enter user payments manually, due to one or more offline payments that have occurred.
     - This raises the question as to whether our app will be the "system of record" for payments.
-  - We discussed the results if reviewing _destroy_ actions for primary models
+  - We discussed the results of reviewing _destroy_ actions for primary models
     - See: https://github.com/AgileVentures/shf-project/wiki/Model-destroy-actions-for-associated-models
     - Outcome:
       - We need an overall strategy for managing payment records (allow delete?, retain?).  This is, of course, related to the "system of record" question noted above.
