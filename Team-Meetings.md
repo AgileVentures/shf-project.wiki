@@ -24,7 +24,7 @@ subsequently was not able to login as that user
       - The user model has two problems that will cause the user to see an exception:
         - Deleting a user with a payment
         - Deleting a user with an application (regardless of app status)
-      - We will need to decide how to manage records retention across the board, eventually, but for now we need to decide what to do abou
+      - We will need to decide how to manage records retention across the board, eventually, but for _now_ we need to decide what to do about the user-delete problems
 
   - Dinkurs - discussion deferred due to more urgent matters
 
