@@ -1,3 +1,33 @@
+**Wednesday, 17 January, 2018**
+
+### 1. Review of current Sprint (sprint 33)
+
+#### Demos - Stories ready for final acceptance:
+  - 439 Email applicant: You're a member now! (accepted)
+
+### 2. Review certain work-in-process and completed items for current sprint
+  - Design of member profile page (https://www.pivotaltracker.com/story/show/153037181)
+    - started work on "member uploads a Profile photo" (first step in creating profile)
+    - Member profile photo will be used as part of the "proof of membership" feature
+  - 442 Gracefully handle bad URL coming from Facebook link
+  - 451 Deleting an application results in exception (when attempting to delete associated payment records)
+  - Others - See Pivotal Tracker
+
+#### Status update - payment processing
+  - Beta program stopped - payments now available to all members
+  - Previous problem with Internet Explorer has been fixed (payment form did not appear)
+  - New problem still outstanding (members cannot pay with a _company_ org. number)
+
+#### Review [current priorities and progress](https://github.com/AgileVentures/shf-project/wiki/Major-SHF-Functionality-in-Priority-Order)
+
+### 3. Questions for Client
+  - Adding payment records manually (to reflect offline payments .....)
+
+### 4. Confirm date and time for next client meeting
+  - *Proposed: in 2 weeks, **Wednesday**, January 17, 19:00 UTC (= 20:00 Stockholm time)*
+
+---
+
 **Wednesday, 3 January, 2018**
 
 ### 1. Review of current Sprint (sprint 32, ends January 8)
