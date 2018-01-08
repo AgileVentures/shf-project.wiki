@@ -5,6 +5,29 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 
 Reminder: **Next client meeting is Wednesday, January 17, 19:00 UTC (= 20:00 Stockholm time)**
 
+** Meeting Notes**
+  - Attendees: Ashley, Pat
+  - Issue with changing a member's association with a company (from one company to another)
+    - Susanna saw an exception in production when trying to do this
+    - We decided to:
+      - Fix the problem in production by a manual change in the DB (Susanna deleted a member's application and
+subsequently was not able to login as that user
+      - Work on the longer-term problem of allowing a member to be associated with "N" (zero or more) companies
+      - We developed near-term and longer-term diagrams to conceptually represent the approach (Ashley will post these to the wiki)
+      - We created an epic, with initial stories: https://www.pivotaltracker.com/epic/show/3846829
+  - Bella has requested that we provide the ability to enter user payments manually, due to one or more offline payments that have occurred.
+    - This raises the question as to whether our app will be the "system of record" for payments.
+  - We discussed the results if reviewing _destroy_ actions for primary models
+    - See: https://github.com/AgileVentures/shf-project/wiki/Model-destroy-actions-for-associated-models
+    - Outcome:
+      - We need an overall strategy for managing payment records (allow delete?, retain?).  This is, of course, related to the "system of record" question noted above.
+      - The user model has two problems that will cause the user to see an exception:
+        - Deleting a user with a payment
+        - Deleting a user with an application (regardless of app status)
+      - We will need to decide how to manage records retention across the board, eventually, but for now we need to decide what to do abou
+
+  - Dinkurs - discussion deferred due to more urgent matters
+
 ### 1. Scrum
 
 ### 2. Parking lot items
