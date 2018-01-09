@@ -11,7 +11,7 @@ Reminder: **Next client meeting is Wednesday, January 17, 19:00 UTC (= 20:00 Sto
     - Susanna saw an exception in production when trying to do this
     - We decided to:
       - Fix the problem in production by a manual change in the DB (Susanna deleted a member's application and
-subsequently was not able to login as that user
+subsequently was not able to login as that user)
       - Work on the longer-term problem of allowing a member to be associated with "N" (zero or more) companies
       - We developed near-term and longer-term diagrams to conceptually represent the approach (Ashley will post these to the wiki)
       - We created an epic, with initial stories: https://www.pivotaltracker.com/epic/show/3846829
