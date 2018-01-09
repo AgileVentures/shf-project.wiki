@@ -5,7 +5,7 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 
 Reminder: **Next client meeting is Wednesday, January 17, 19:00 UTC (= 20:00 Stockholm time)**
 
-** Meeting Notes**
+**Meeting Notes**
   - Attendees: Ashley, Pat
   - Issue with changing a member's association with a company (from one company to another)
     - Susanna saw an exception in production when trying to do this
