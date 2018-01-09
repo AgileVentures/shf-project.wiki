@@ -23,7 +23,7 @@ subsequently was not able to login as that user)
       - We need an overall strategy for managing payment records (allow delete?, retain?).  This is, of course, related to the "system of record" question noted above.
       - The user model has two problems that will cause the user to see an exception:
         - Deleting a user with a payment
-        - Deleting a user with an application (regardless of app status)
+        - Deleting a user with an application
       - We will need to decide how to manage records retention across the board, eventually, but for _now_ we need to decide what to do about the user-delete problems
 
   - Dinkurs - discussion deferred due to more urgent matters
