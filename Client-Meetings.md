@@ -3,7 +3,8 @@
 ### 1. Review of current Sprint (sprint 33)
 
 #### Demos - Stories ready for final acceptance:
-  - 439 Email applicant: You're a member now! (accepted)
+  - 
+
 
 ### 2. Review certain work-in-process and completed items for current sprint
   - Design of member profile page (https://www.pivotaltracker.com/story/show/153037181)
@@ -22,6 +23,9 @@
 
 ### 3. Questions for Client
   - Adding payment records manually (to reflect offline payments .....)
+
+  - Is it reasonable and not too much of a burden to _require_ an applicant to give the **company name** when they first submit their application?  Right now we only require the OrgNr (English = "company number").
+      - We are trying to figure out what the minimum _required_ information should be for a company when the application is first submitted.
 
 ### 4. Confirm date and time for next client meeting
   - *Proposed: in 2 weeks, **Wednesday**, January 17, 19:00 UTC (= 20:00 Stockholm time)*
