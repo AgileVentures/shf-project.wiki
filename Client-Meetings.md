@@ -12,7 +12,7 @@
   - Others - See Pivotal Tracker
   - Member association with more than one company (and also managing the situation when a member wants to change their association from one company to another (had to do this via direct DB manipulation last week).
     - Started work on this last week
-    - Delivery time frame not know at this point
+    - Delivery time frame not known at this point
 
 #### Status update - payment processing
   - Problem resolved - members could not pay with a _company_ org. number
