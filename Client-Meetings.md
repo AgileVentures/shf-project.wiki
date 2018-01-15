@@ -11,7 +11,7 @@
   - ....
   - Others - See Pivotal Tracker
   - Member association with more than one company (and also managing the situation when a member wants to change their association from one company to another (had to do this via direct DB manipulation last week).
-    - Stared work on this last week
+    - Started work on this last week
     - Delivery time frame not know at this point
 
 #### Status update - payment processing
