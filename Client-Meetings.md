@@ -27,9 +27,6 @@
   - We will need to decide how to manage records retention across the board, eventually, but for now we need to decide what to do about the user-delete problems
  
 
-  - Is it reasonable and not too much of a burden to _require_ an applicant to give the **company name** when they first submit their application?  Right now we only require the OrgNr (English = "company number").
-      - We are trying to figure out what the minimum _required_ information should be for a company when a member's _first_ application is submitted.
-
 ### 4. Confirm date and time for next client meeting
   - *Proposed: in 2 weeks, **Tuesday**, January 30, 19:00 UTC (= 20:00 Stockholm time)*
 
