@@ -3,26 +3,24 @@
 ### 1. Review of current Sprint (sprint 33)
 
 #### Demos - Stories ready for final acceptance:
-  - 
+  - Member profile page - member photo
+  - Others .....
 
 
 ### 2. Review certain work-in-process and completed items for current sprint
-  - Design of member profile page (https://www.pivotaltracker.com/story/show/153037181)
-    - started work on "member uploads a Profile photo" (first step in creating profile)
-    - Member profile photo will be used as part of the "proof of membership" feature
-  - 442 Gracefully handle bad URL coming from Facebook link
-  - 451 Deleting an application results in exception (when attempting to delete associated payment records)
+  - ....
   - Others - See Pivotal Tracker
+  - Member association with more than one company (and also managing the situation when a member wants to change their association from one company to another (had to do this via direct DB manipulation last week).
+    - Stared work on this last week
+    - Delivery time frame not know at this point
 
 #### Status update - payment processing
-  - Beta program stopped - payments now available to all members
-  - Previous problem with Internet Explorer has been fixed (payment form did not appear)
-  - New problem still outstanding (members cannot pay with a _company_ org. number)
-
-#### Review [current priorities and progress](https://github.com/AgileVentures/shf-project/wiki/Major-SHF-Functionality-in-Priority-Order)
+  - Problem resolved - members could not pay with a _company_ org. number
 
 ### 3. Questions for Client
   - Adding payment records manually (to reflect offline payments .....)
+    - Is this app going to be used as the "system of record" for payments?
+ 
 
   - Is it reasonable and not too much of a burden to _require_ an applicant to give the **company name** when they first submit their application?  Right now we only require the OrgNr (English = "company number").
       - We are trying to figure out what the minimum _required_ information should be for a company when the application is first submitted.
