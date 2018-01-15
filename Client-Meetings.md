@@ -20,6 +20,10 @@
 ### 3. Questions for Client
   - Adding payment records manually (to reflect offline payments .....)
     - Is this app going to be used as the "system of record" for payments?
+  - The way we are currently handling "user" records in the system has two problems that will cause the user to see an error (and the requested action will _not_ occur):
+    - Deleting a user with a payment
+    - Deleting a user with an application
+  - We will need to decide how to manage records retention across the board, eventually, but for now we need to decide what to do about the user-delete problems
  
 
   - Is it reasonable and not too much of a burden to _require_ an applicant to give the **company name** when they first submit their application?  Right now we only require the OrgNr (English = "company number").
