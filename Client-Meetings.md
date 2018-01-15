@@ -16,6 +16,7 @@
 
 #### Status update - payment processing
   - Problem resolved - members could not pay with a _company_ org. number
+  - Problem still outstanding - payment "modal" With instructions does not appear in Internet Explorer
 
 ### 3. Questions for Client
   - Adding payment records manually (to reflect offline payments .....)
