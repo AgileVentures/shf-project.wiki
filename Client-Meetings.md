@@ -3,9 +3,8 @@
 ### 1. Review of current Sprint (sprint 33)
 
 #### Demos - Stories ready for final acceptance:
-  - Member profile page - member photo
-  - Others .....
-
+  - 443: Companies index view - show all regions and kommuns for company
+  - 457 - member uploads a Profile image
 
 ### 2. Review certain work-in-process and completed items for current sprint
   - ....
