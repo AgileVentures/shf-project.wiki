@@ -4,7 +4,7 @@
 
 #### Demos - Stories ready for final acceptance:
   - 443: Companies index view - show all regions and kommuns for company
-  - 457 - member uploads a Profile image (to be used for "proof of membership"
+  - 457: member uploads a Profile image (to be used for "proof of membership"
 
 ### 2. Review certain work-in-process and completed items for current sprint
   - Continuing work on "proof of membership" feature
