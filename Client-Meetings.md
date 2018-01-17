@@ -4,11 +4,10 @@
 
 #### Demos - Stories ready for final acceptance:
   - 443: Companies index view - show all regions and kommuns for company
-  - 457 - member uploads a Profile image
+  - 457 - member uploads a Profile image (to be used for "proof of membership"
 
 ### 2. Review certain work-in-process and completed items for current sprint
-  - ....
-  - Others - See Pivotal Tracker
+  - Continuing work on "proof of membership" feature
   - Member association with more than one company (and also managing the situation when a member wants to change their association from one company to another (had to do this via direct DB manipulation last week).
     - Started work on this last week
     - Delivery time frame not known at this point
