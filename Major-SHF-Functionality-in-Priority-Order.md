@@ -16,8 +16,8 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
  
 ### 2. Email Notifications when status changes
 Get an email when something happens regarding membership: approved, rejected, for admins: status changes, etc.
-  - email to the user / member
-  - email to the administrator(s)
+  - email to the user / member ✅ 
+  - email to the administrator(s) ✅ 
 
 ### 3. Payment Processing
  - requires: security ✅ , email notifications working 
