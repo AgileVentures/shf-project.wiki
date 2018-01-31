@@ -1,3 +1,34 @@
+**Wednesday, 31 January, 2018**
+
+### 1. Review of current Sprint (sprint 34)
+
+#### Demos - Nothing to demo today
+
+### 2. Review certain work-in-process and completed items for current sprint
+  - Continuing work on "proof of membership" feature
+  - Member association with more than one company (and also managing the situation when a member wants to change their association from one company to another (had to do this via direct DB manipulation last week).
+    - Started work on this last week
+    - Delivery time frame not known at this point
+
+#### Status update - payment processing
+  - Problem resolved - members could not pay with a _company_ org. number
+  - Problem still outstanding - payment "modal" With instructions does not appear in Internet Explorer
+
+### 3. Questions for Client
+  - Adding payment records manually (to reflect offline payments .....)
+    - Is this app going to be used as the "system of record" for payments?
+  - The way we are currently handling "user" records in the system has two problems that will cause the user to see an error (and the requested action will _not_ occur):
+    - Deleting a user with a payment
+    - Deleting a user with an application
+  - We will need to decide how to manage records retention across the board, eventually, but for now we need to decide what to do about the user-delete problems
+ 
+
+### 4. Confirm date and time for next client meeting
+  - *Proposed: in 2 weeks, **Wednesday**, February 14, 19:00 UTC (= 20:00 Stockholm time)*
+
+---
+
+
 **Wednesday, 17 January, 2018**
 
 ### 1. Review of current Sprint (sprint 33)
