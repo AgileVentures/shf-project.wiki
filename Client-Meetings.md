@@ -30,7 +30,7 @@
  
 
 ### 4. Confirm date and time for next client meeting
-  - *Proposed: in 2 weeks, **Monday?? Tuesday??**, February 26? 27?, 19:00 UTC (= 20:00 Stockholm time)*
+  - *Proposed: in 2 weeks, Monday, February 26, 19:00 UTC (= 20:00 Stockholm time)*
 
 ---
 
