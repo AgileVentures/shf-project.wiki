@@ -7,6 +7,7 @@
   - 471 - file upload form should show allowed types
   - 471 - Limit selection of files for upload (for application) to supported file types
   - 462 - Admin uploads chairperson signature, and SHF logo, in admin page/area
+  - 468 - Proof of membership
 
 ### 2. Review certain work-in-process and completed items for current sprint
   - Continuing work on "proof of membership" feature - team review(s) pending - to be merged to production (if client accepts) after reviews completed.
