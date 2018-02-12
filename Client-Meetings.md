@@ -1,3 +1,39 @@
+**Monday, 12 February, 2018**
+
+### 1. Review of current Sprint (sprint 35)
+
+#### Demos
+
+  - 471 - file upload form should show allowed types
+  - 471 - Limit selection of files for upload (for application) to supported file types
+  - 462 - Admin uploads chairperson signature, and SHF logo, in admin page/area
+
+### 2. Review certain work-in-process and completed items for current sprint
+  - Continuing work on "proof of membership" feature - team review(s) pending - to be merged to production (if client accepts) after reviews completed.
+  - Member association with more than one company (and also managing the situation when a member wants to change their association from one company to another (had to do this via direct DB manipulation last week).
+    - Started work on this last week
+    - There is a great deal of "restructuring" required to enable this
+    - Delivery time frame not known at this point
+
+#### Status update - payment processing
+  - Problem resolved - members could not pay with a _company_ org. number
+  - Problem resolved - payment "modal" With instructions was not appearing in Internet Explorer
+
+### 3. Questions for Client (need Bella input on these questions)
+  - Adding payment records manually (to reflect offline payments .....)
+    - Is this app going to be used as the "system of record" for payments?
+  - The way we are currently handling "user" records in the system has two problems that will cause the user to see an error (and the requested action will _not_ occur):
+    - Deleting a user with a payment
+    - Deleting a user with an application
+  - We will need to decide how to manage records retention across the board, eventually, but for now we need to decide what to do about the user-delete problems
+ 
+
+### 4. Confirm date and time for next client meeting
+  - *Proposed: in 2 weeks, **Monday?? Tuesday??**, February 26? 27?, 19:00 UTC (= 20:00 Stockholm time)*
+
+---
+
+
 **Wednesday, 31 January, 2018**
 
 ### 1. Review of current Sprint (sprint 34)
