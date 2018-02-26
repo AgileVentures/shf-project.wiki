@@ -24,7 +24,7 @@
  
 
 ### 4. Confirm date and time for next client meeting
-  - *Proposed: in 2 weeks, Monday, March 26, 19:00 UTC (= 20:00 Stockholm time)*
+  - *Proposed: in 2 weeks, Monday, March 12, 19:00 UTC (= 20:00 Stockholm time)*
 
 ---
 
