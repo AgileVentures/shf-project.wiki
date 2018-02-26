@@ -1,3 +1,33 @@
+**Monday, 26 February, 2018**
+
+### 1. Review of current Sprint (sprint 36)
+
+#### Demos
+
+  - 482 - Reorder items in the application form
+  - 473 - Show different info on login page when application is approved (appropriate to user's status)
+  - 468 - Proof of membership (work-in-process demo'ed last meeting - this is now in production)
+
+### 2. Review certain work-in-process and completed items for current sprint
+  - Admin dashboard
+  - Member association with more than one company
+    - Currently, a member can only be associate with _one_ company
+    - Current work involves changing user<>application<>company(s) structure (hidden from user)
+
+### 3. Questions for Client (need Bella input on these questions)
+  - Adding payment records manually (to reflect offline payments .....)
+    - Is this app going to be used as the "system of record" for payments?
+  - The way we are currently handling "user" records in the system has two problems that will cause the user to see an error (and the requested action will _not_ occur):
+    - Deleting a user with a payment
+    - Deleting a user with an application
+  - We will need to decide how to manage records retention across the board, eventually, but for now we need to decide what to do about the user-delete problems
+ 
+
+### 4. Confirm date and time for next client meeting
+  - *Proposed: in 2 weeks, Monday, March 26, 19:00 UTC (= 20:00 Stockholm time)*
+
+---
+
 **Monday, 12 February, 2018**
 
 ### 1. Review of current Sprint (sprint 35)
