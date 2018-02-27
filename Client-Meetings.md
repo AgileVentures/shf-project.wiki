@@ -21,6 +21,8 @@
     - Deleting a user with a payment
     - Deleting a user with an application
   - We will need to decide how to manage records retention across the board, eventually, but for now we need to decide what to do about the user-delete problems
+
+**DISCUSSION NOTES from Client Meeting**: Bella confirmed that the app will _not_ be the system-of-record for payments - she will use both HIPS dashboard as well as bank statements to put together a complete picture of payments.
  
 
 ### 4. Confirm date and time for next client meeting
