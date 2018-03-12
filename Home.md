@@ -1,7 +1,6 @@
 ## Important Upcoming Events:
 
-- Next **[Client review meeting](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)**:   
-**Monday, Feb 26, 19:00 UTC (= 20:00 Stockholm time)**
+- **[Client review meetings](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)**
 
 - Next [Team Meeting](https://github.com/AgileVentures/shf-project/wiki/Team-Meetings) on our regular schedule of every Monday and Thursday at 16:30 UTC
 
