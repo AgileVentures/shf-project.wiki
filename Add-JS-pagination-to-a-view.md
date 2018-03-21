@@ -114,7 +114,7 @@ action_params, @items_count, items_per_page = process_pagination_params('company
 
 @companies = @all_companies.page(params[:page]).per_page(items_per_page)
 
-render partial: 'companies_list' if request.xhr?
+respond_to :js, :html
 
 ```
 #### Include this helper (concern) module at the top of the controller file:
