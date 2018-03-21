@@ -133,18 +133,11 @@ The first line above uses a shared helper method (actually, a controller concern
 The last line in the code above references the partial (```companies_list```) that contains the paginated table.  The updated content on the view with be rendered and returned as a response to an XHR request.
 
 ### Step 3: Add JS to handle the pagination refresh
-In ```applications.js```, add a callback function that looks like this (modified appropriately, of course):
+Add a view file - ```views/companies/index.js.erb``` that will render the pagination element.  The contents:
 ```
-$('body').on('ajax:success', '.companies_pagination', function (e, data) {
-      $('#companies_list').html(data);
-      // In case there is tooltip(s) in rendered element(s):
-      $('[data-toggle="tooltip"]').tooltip();
-});
+$('#companies_list').html("<%= j(render 'companies_list', companies: @companies) %>");
+// In case there is tooltip(s) in rendered element:
+$('[data-toggle="tooltip"]').tooltip();
 ```
-Here, we are adding a callback function for all elements on the page that have class ```.companies_pagination```.  As we saw above, that is the class we gave to the pagination links ("Next", "Previous", etc.).
 
-The callback fires when an XHR request, initiated by the user clicking on one of the links, completes successfully.  This happens when the controller renders the updated DOM elements from the controller action above.
-
-The rendered HTML returned by the controller is represented here in the ```data``` argument to the (anonymous) callback handler function.  That function simply replaces the existing div containing the paginated table with the updated div.
-
-Note that here we are delegating the callback handling to the body of the DOM.  This is because the pagination links that are associated with the callback will be replaced when the div is replaced.  Delegating to the body ensures that the callback will still be enabled for the replacement links.
+This javascript will render the `companies_list` partial and replace the pagination element in the DOM with that rendered HTML.  We wrap this in ERB so that we can use the instance variable `@companies` set up by the controller.
