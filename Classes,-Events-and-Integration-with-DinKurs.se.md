@@ -8,6 +8,7 @@
 - [The System (description)](#the-system)
 - [Possible Path](#possible-path-thesuss)
 - [Ask the users to be involved](#ask-the-users-to-be-involved)
+- [Questions for Dinkurs](#questions-for-dinkurs)
 
 
 **User Stories**
@@ -100,8 +101,15 @@ One gets there from "settings-wheel" to "Ändra företagsuppgifter"
 ----------
 Maybe send out email to the members telling them that we're starting work on this, and so the first part is understanding what they want:  Ask them to send us their wish lists for this. And perhaps we can get a user or 2 willing to work/talk with us on this as we develop user stories and features. 
  
-
+## Questions for Dinkurs
 ---
+1. Is there any way that we can request a subset of all of the event records for a company?  For example:
+  - All events that have been created _or_ modified on or after a specified date?
+  - Only events for which the event date is on or after a specified date?
+
+2. It seems that there are some incomplete and/or test event records in some of the data we have looked at.  
+  - Can these be removed from the data this is sent to us via the API?
+  - If not, how can we determine whether a specific event record is "real"?
 ---
 
 ## User Stories
@@ -197,6 +205,5 @@ I want to enter the info needed (my DinKurs company ID?) in SHF so that it can c
 As a Member
 So that I have control over what events are displayed on SHF just like I do for non-DinKurs events,
 I need to be able to specify which of my events are "published" or "not published" on SHF (and when), just like non-DinKurs events are handled.
-
 
 
