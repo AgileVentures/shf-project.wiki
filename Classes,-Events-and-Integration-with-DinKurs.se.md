@@ -108,7 +108,7 @@ Maybe send out email to the members telling them that we're starting work on thi
   - Only events for which the event date is on or after a specified date?
 
 2. It seems that there are some incomplete and/or test event records in some of the data we have looked at.  
-  - Can these be removed from the data this is sent to us via the API?
+  - Can these be removed from the data that is sent to us via the API?
   - If not, how can we determine whether a specific event record is "real"?
 ---
 
