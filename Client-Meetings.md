@@ -1,4 +1,4 @@
-**Tuesday, 17 April, 2018**
+**Wednesday, 18 April, 2018**
 
 ### 1. Review of current Sprint (sprint 40)
 
@@ -16,8 +16,8 @@
     - Complete work that allows an application to be associated with more than one application
     - Currently working on enabling the user to do this in the UI
 
-### 3. Questions for Client (need Bella input on these questions)
-  - None outstanding
+### 3. Questions for Client
+  - Review / confirm priorities
  
 
 ### 4. Confirm date and time for next client meeting
