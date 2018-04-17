@@ -1,3 +1,30 @@
+**Tuesday, 17 April, 2018**
+
+### 1. Review of current Sprint (sprint 40)
+
+#### Demos
+
+  - Improve load time - map of companies
+  - Tell user how to upload their photo for proof-of-membership
+  - Adjust menu to accommodate multiple member companies
+  - Adjust member landing page to show *all* needed company payments
+  - Admin Dashboard
+
+### 2. Review certain work-in-process and completed items for current sprint
+  - Dinkurs integration
+  - Member association with more than one company
+    - Complete work that allows an application to be associated with more than one application
+    - Currently working on enabling the user to do this in the UI
+
+### 3. Questions for Client (need Bella input on these questions)
+  - None outstanding
+ 
+
+### 4. Confirm date and time for next client meeting
+  - *Proposed: in 2 weeks, Tuesday, May 1, 19:30 UTC (= 20:30 Stockholm time)*
+
+---
+
 **Monday, 26 February, 2018**
 
 ### 1. Review of current Sprint (sprint 36)
