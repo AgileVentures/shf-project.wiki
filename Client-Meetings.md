@@ -8,8 +8,8 @@
   - Tell user how to upload their photo for proof-of-membership
   - Adjust menu to accommodate multiple member companies
   - Adjust member landing page to show *all* needed company payments
-  - Admin Dashboard
   - Allow multiple companies to be associated with a membership application
+  - Admin Dashboard
 
 ### 2. Review certain work-in-process and completed items for current sprint
   - Dinkurs integration
