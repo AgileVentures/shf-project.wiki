@@ -9,12 +9,10 @@
   - Adjust menu to accommodate multiple member companies
   - Adjust member landing page to show *all* needed company payments
   - Admin Dashboard
+  - Allow multiple companies to be associated with a membership application
 
 ### 2. Review certain work-in-process and completed items for current sprint
   - Dinkurs integration
-  - Member association with more than one company
-    - Complete work that allows an application to be associated with more than one application
-    - Currently working on enabling the user to do this in the UI
 
 ### 3. Questions for Client
   - Review / confirm priorities
