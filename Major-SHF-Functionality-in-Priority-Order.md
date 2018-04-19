@@ -14,49 +14,51 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
   - additional services provide by a member
   - admin gets notified of lapsed memberships _(see email notifications below)_
   - members are reminded of their upcoming renewal
+
+### 2. Approving new categories for a Member
+SHF must review documentation and approve
+  - admin gets notified when a member wants to add a new category so that the admin can review the documents and approve the additional category
+    This is another approval process much like (or a part of) the membership approval process.
  
-### 2. Email Notifications when status changes
+### 3. Email Notifications when status changes
 Get an email when something happens regarding membership: approved, rejected, for admins: status changes, etc.
   - email to the user / member ✅ 
   - email to the administrator(s) ✅ 
 
-### 3. Payment Processing
+### 4. Payment Processing
  - requires: security ✅ , email notifications working 
  - getting payments from members ✅
  - processing through a service ✅ 
  - depositing into a bank account ✅ 
  - refunds, changes, etc. ✅ 
 
-### 4. Proof of membership 
+### 5. Proof of membership ✅
 - Downlodable image with personal photo
 - Printable a4-pdf
 - Both include link to company page
-- "broken" company link page (a company that isnt displayed anymore needs to show info about that and why) 
+- "broken" company link page (a company that isnt displayed anymore needs to show info about that and why)
 
-### 5. Events 
+### 6. Personalized H-Branding Logo (link via URL, download a JPG) 
+
+### 7. Events 
 Tie in to [DinKurs.se](https://dinkurs.se/?set_lang=sv) system to show upcoming member events to the public.
   - site visitors can search for events near them that SHF Members offer
 
 
-### 6. Member pages for the public
+### 8. Member pages for the public
   - email members that still do not have [complete company information.](https://github.com/AgileVentures/shf-project/wiki/SHF-Business-Goals,-Rules,-and-Decisions#when-theyre-considered-complete-or-not--and-what-complete-means)  "Complete" means they have chosen a region (even if the region is "Sverige" or "online" and there is a company name & the H-branding fee is paid.)
    If the company page is not complete, nothing is shown to the public.
-   
-### 7. Approving new categories for a Member
-SHF must review documentation and approve
-  - admin gets notified when a member wants to add a new category so that the admin can review the documents and approve the additional category
-    This is another approval process much like (or a part of) the membership approval process.
- 
 
-### 8. 'Supporting' Memberships
+
+### 9. 'Supporting' Memberships
 Is for anyone or any organization that just wants to support SHF.  Is not for  active members. People who do not want to have a real company, or just want to support SHF can become supportive members.   
 
 
-### 9. System Usability / Design 
+### 10. System Usability / Design 
 Layout, look & feel of the site.  Improvements, changes, etc.
 
 
-### 10. Members using the system
+### 11. Members using the system
 Users signing in, signing up
  - Sign in/up with Facebook/google
  - link to social media accounts; allow them to log in with userid/password from other systems (ex: Facebook, etc.)
