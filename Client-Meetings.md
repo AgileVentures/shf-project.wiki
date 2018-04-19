@@ -15,7 +15,7 @@
   - Dinkurs integration
 
 ### 3. Questions for Client
-  - Review / confirm priorities
+  - Review / confirm [priorities](https://github.com/AgileVentures/shf-project/wiki/Major-SHF-Functionality-in-Priority-Order)
  
 
 ### 4. Confirm date and time for next client meeting
