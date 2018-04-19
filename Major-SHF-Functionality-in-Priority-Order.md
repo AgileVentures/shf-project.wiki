@@ -11,6 +11,7 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
 ### 1. Managing Membership Status
   - approving new members ✅ 
   - renewals 
+  - additional services provide by a member
   - admin gets notified of lapsed memberships _(see email notifications below)_
   - members are reminded of their upcoming renewal
  
