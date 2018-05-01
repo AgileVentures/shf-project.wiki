@@ -29,7 +29,7 @@ We meet with the **client** every other week. (That's as often as her schedule c
 
 ### SHF Business: Goals, Rules, Decisions, Features
 
-- [[Major SHF Areas]] of Functionality 
+- [Major SHF Areas](https://github.com/AgileVentures/shf-project/wiki/Major-SHF-Functionality-in-Priority-Order) of Functionality 
 
 - [SHF Business Goals, Rules, and Decisions](https://github.com/AgileVentures/shf-project/wiki/SHF-Business-Goals,-Rules,-and-Decisions)
 
