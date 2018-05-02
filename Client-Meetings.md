@@ -19,11 +19,10 @@
  
 
 ### 4. Confirm date and time for next client meeting
-  - *Proposed: in 2 weeks, Monday, April 30, 18:00 UTC (= 20:00 Stockholm time)*
+  - **Monday, May 8, 2018**
 
 ---
 
-**Monday, May 8, 2018**
 
 ### 1. Review of current Sprint (sprint 36)
 
