@@ -23,7 +23,7 @@
 
 ---
 
-**Monday, 26 February, 2018**
+**Monday, May 8, 2018**
 
 ### 1. Review of current Sprint (sprint 36)
 
