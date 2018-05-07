@@ -12,6 +12,9 @@
 
 ### 2. Review certain work-in-process and completed items for current sprint
   - Dinkurs integration
+  - User deleting their account - decisions made:
+    - All records associated with the user will be destroyed (application, uploaded files, company(s) (if sole member of company), payments, etc.)
+    - User will be shown a message describing the delete actions and asked to confirm
 
 ### 3. Questions for Client
   - Review / confirm [priorities](https://github.com/AgileVentures/shf-project/wiki/Major-SHF-Functionality-in-Priority-Order)
