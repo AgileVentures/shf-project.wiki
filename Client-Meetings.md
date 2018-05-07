@@ -1,3 +1,25 @@
+** Monday, May 7, 2018**
+
+### 1. Review of current Sprint (sprint 41)
+
+#### Demos
+
+  - Company H-Brand image
+  - How-to text for uploading multiple files for membership application
+  - Persist "flash" messages and allow user to dismiss
+  - BUG: show all company names - in search field - for admin
+  - BUG: remove duplicate company numbers from membership application form
+
+### 2. Review certain work-in-process and completed items for current sprint
+  - Dinkurs integration
+
+### 3. Questions for Client
+  - Review / confirm [priorities](https://github.com/AgileVentures/shf-project/wiki/Major-SHF-Functionality-in-Priority-Order)
+
+### 4. Confirm date and time for next client meeting
+  - **Monday, May 21, 2018, 19:00 UTC (= 20:00 Stockholm time)**
+---
+
 **Wednesday, 18 April, 2018**
 
 ### 1. Review of current Sprint (sprint 40)
@@ -19,7 +41,7 @@
  
 
 ### 4. Confirm date and time for next client meeting
-  - **Monday, May 8, 2018**
+  - **Monday, May 7, 2018**
 
 ---
 
