@@ -13,7 +13,7 @@
 ### 2. Review certain work-in-process and completed items for current sprint
   - Dinkurs integration
   - User deleting their account - decisions made:
-    - All records associated with the user will be destroyed (application, uploaded files, company(s) (if sole member of company))
+    - All records associated with the user will be destroyed (profile photo, application, uploaded files, company(s) (if sole member of company))
     - Proposed: retain payment records for that user
       - If the user is associated with a company that has other members (and thus, the company is _not_ deleted when the user account is, then we will want to retain any h-branding fees paid for that company by the user.
     - User will be shown a message describing the delete actions and asked to confirm
