@@ -17,7 +17,8 @@
     - Proposed: retain _all_ payment records for that user
       - For historical reporting purposes (if a paying member leaves, at some point we want to include that user in a report.
       - If the user is associated with a company that has other members (and thus, the company is _not_ deleted when the user account is, then we will want to retain any h-branding fees paid for that company by the user.
-    - User will be shown a message describing the delete actions and asked to confirm
+      - The payment records will have their association with the user nullified (that is, we will not be able to associate a payment with that user after the user has been deleted).
+    - User will be shown a message describing the delete actions and asked to confirm the account delete.
 
 ### 3. Questions for Client
   - Review / confirm [priorities](https://github.com/AgileVentures/shf-project/wiki/Major-SHF-Functionality-in-Priority-Order)
