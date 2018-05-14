@@ -5,7 +5,7 @@ https://gorails.com/deploy/ubuntu/16.04  (The GoRails guide to deploying Ruby on
 
 
 ## Pushing to the development server:
-- uses CI set up via sempaphore (github hook)
+- uses CI set up via semaphoreci (github hook)
   - need to see what that is; 
     - what is set? 
     - is the standard Semaphre build settings and script used or are there any additional settings?
