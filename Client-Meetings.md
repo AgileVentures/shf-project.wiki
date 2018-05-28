@@ -9,6 +9,7 @@
   - Membership application form: clearer explanation of company-number error
   - SHF images can be shown in external website
   - Added image-use guidelines for proof-of-membership and company h-brand images
+  - Production: backups working (again)
 
 ### 2. Review certain work-in-process and completed items for current sprint
   - Dinkurs integration (no progress since last meeting)
