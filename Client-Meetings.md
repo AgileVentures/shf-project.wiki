@@ -1,3 +1,27 @@
+** Monday, May 28, 2018**
+
+### 1. Review of current Sprint (sprint 42)
+
+#### Demos
+
+  - BUG FIX: User Account delete
+  - "Unauthorized" message directs to login if not logged in
+  - Membership application form: clearer explanation of company-number error
+  - SHF images can be shown in external website
+  - Added image-use guidelines for proof-of-membership and company h-brand images
+
+### 2. Review certain work-in-process and completed items for current sprint
+  - Dinkurs integration (no progress since last meeting)
+  - Membership application - do not allow create or save of application unless at least _one_ service category has been selected.
+  - Swish integration status
+
+### 3. Questions for Client
+  - TBD
+
+### 4. Confirm date and time for next client meeting
+  - **Monday, June 11, 2018, 19:00 UTC (= 20:00 Stockholm time)**
+---
+
 ** Monday, May 7, 2018**
 
 ### 1. Review of current Sprint (sprint 41)
@@ -23,7 +47,7 @@
   - Review / confirm [priorities](https://github.com/AgileVentures/shf-project/wiki/Major-SHF-Functionality-in-Priority-Order)
 
 ### 4. Confirm date and time for next client meeting
-  - **Monday, May 21, 2018, 19:00 UTC (= 20:00 Stockholm time)**
+  - **Monday, May 28, 2018, 19:00 UTC (= 20:00 Stockholm time)**
 ---
 
 **Wednesday, 18 April, 2018**
