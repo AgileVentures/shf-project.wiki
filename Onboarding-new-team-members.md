@@ -1,17 +1,16 @@
 This is an outline of useful material to review with a new team member.
 
 ## Project Overview
-**Client Organization**: The organization (which we refer to in shorthand as "SHF" is a trade association, based in Sweden, for companies that provide various services to dog owners.  Description (from the SHF Brochure):
+**Client Organization**: The organization (which we refer to in shorthand as "SHF" is a trade association, based in Sweden, for companies that provide various services to dog owners.  Description (adapted from the SHF Brochure):
 
-> Sweden's Dog Entrepreneur (SHF) is the industry organization founded
-under the name IMMI in 1983. Then now we are here for you - dog owners and
-dog employed. Under one roof we collect dog services of high quality
-quality with shared values ​​in a stable ethical philosophy.
+> Sweden's Dog Entrepreneur (SHF) is a industry organization founded
+under the name IMMI in 1983. Then as now we are here for you - dog owners and
+dog-service providers. Under one roof we collect dog services of high quality with shared values ​​in a stable ethical philosophy.
 
-> To be connected as H-marked entrepreneurs, high standards of ethics are imposed,
+> To be connected as H-marked entrepreneurs, high standards of ethics are required, as are
 competence and professionalism.
 
-> For you as a dog owner, this means you will feel safe with that.
+> For you as a dog owner, this means you will feel assured of quality.
 
 An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very active in the project and acts in multiple roles, including product owner, client-liaison and developer.
 	
