@@ -10,7 +10,7 @@ dog-service providers. Under one roof we collect dog services of high quality wi
 > To be connected as H-marked entrepreneurs, high standards of ethics are required, as are
 competence and professionalism.
 
-> For you as a dog owner, this means you will feel assured of quality.
+> For you as a dog owner, this means you are assured of quality when dealing with any of our members.
 
 An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very active in the project and acts in multiple roles, including product owner, client-liaison and developer.
 	
