@@ -24,21 +24,19 @@ An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very 
     1. Member payments (paid annually):
         * membership fee
         * "h-branding" fee (to allow the member to use SHF branding elements for their company)
+    1. Provide useful information to the member, and how they can get the most from their membership
+  * Allow the member to promote their company
+    1. The member can create a company page with graphics, etc., using an embedded, WYSWYG editor
+  * Allow visitors to find companies suitable to their needs
+    1. Company locations are shown on map
+    1. Visitor can search for companies by location, service(s) offered, etc.
+    1. Search results links go to company page, which includes details and contact info. 
 
-  * Job Seeker can:
-    1. Register
-    1. See and apply to Jobs
-    1. Get linked to a Job Developer
-    1. Get linked to a Case Manager
-  * User roles
-    * Agency People roles
-      1. Job Developer
-      1. Case Manager
-      1. Agency Admin
-    * Company People roles
-      1. Company Contact (e.g., HR person)
-      1. Company Admin
-    * Job seekers
+* User roles
+  * Visitor
+  * User (has an account on the site, but is not an accepted SHF member)
+  * Member
+  * Admin
 	
 ## System Architecture
   * http://www.agileventures.org/projects/metplus/documents/project-overview-c040cc60-ceb3-4da0-b88e-50eec728aa17
