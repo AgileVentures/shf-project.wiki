@@ -13,11 +13,18 @@ competence and professionalism.
 
 > For you as a dog owner, this means you will feel safe with that.
 
-As SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very active in the project and acts in multiple roles, including product owner, client-liaison and developer.
+An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very active in the project and acts in multiple roles, including product owner, client-liaison and developer.
 	
 ## System Overview
-* Purpose of SaaS app
-  * Agency people can manage many activites associated with helping job seekers and companies find each other 
+* Purpose(s) of app
+  * The primary purpose is membership management.  This includes:
+    1. Account creation (become a "user" on the site)
+    1. Membership application (app) submission (by a user)
+    1. App review and status update (accept, reject, ask for addition info, etc.)
+    1. Member payments (paid annually):
+        * membership fee
+        * "h-branding" fee (to allow the member to use SHF branding elements for their company)
+
   * Job Seeker can:
     1. Register
     1. See and apply to Jobs
