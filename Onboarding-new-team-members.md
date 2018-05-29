@@ -62,19 +62,13 @@ An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very 
 We use I18n translations (English and Swedish) for most user-visible text.  The English is primarily a convenience to the developer, since all of our users otherwise use Swedish.
 	
 ## Environments
-  * Github
-    * Code repo ( https://github.com/AgileVentures/MetPlus_PETS )
-    * Tracker repo (issues, plus ERD) ( https://github.com/AgileVentures/MetPlus_tracker )
-      * Usually viewed via Waffle ( https://waffle.io/AgileVentures/MetPlus_tracker )
-    * http://pets-dev.herokuapp.com - updated after each merged pull request (PR)
-    * http://pets-master.herokuapp.com - updated every two weeks after client meeting
-
-## Status
-  * MVP features:  http://www.agileventures.org/projects/metplus/documents/mvp-planning
-    * See linked google sheet for status
-
-## Demos
-  * https://github.com/AgileVentures/MetPlus_PETS/wiki/PETS-Demos
+  * Code repo ( https://github.com/AgileVentures/shf-project )
+  * Agile process management: [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/1904891)
+  * Staging: https://shf-project.herokuapp.com
+  * Production: https://hitta.sverigeshundforetagare.se/
+  * Backups (code and DB)
+    * Local (production service)
+    * AWS S3
 
 ## Standing up the dev environment
   * https://github.com/AgileVentures/MetPlus_PETS/wiki/Project-Setup
