@@ -40,18 +40,26 @@ An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very 
 	
 ## System Architecture
 
-  * http://www.agileventures.org/projects/metplus/documents/project-overview-c040cc60-ceb3-4da0-b88e-50eec728aa17
-    - Note that the codebase is very diverse and presents many opportunities for developer involvement - you can develop in Ruby (RoR), javascript, HTML/CSS/Bootstrap, Java, etc.
-  * Significant gems / services
-    * jquery-rails (we use jQuery for javascript)
+  * The stack is standard Ruby on Rails.  We do use javascript in various places in order to improve the user experience.  For the latter, we generally follow the "Rails way" of using unobtrusive javascript, with XHR calls back to the server for processing, followed by DOM updates.
+    * Database is Postgresql
+    * HAML is our primary template language
+  * Significant services we use:
+    * [HIPS.com](https://github.com/AgileVentures/shf-project/wiki/HIPS-Overview) - this is a Sweden-based payment processor which we use for member payments.
+    * Google geocoding and Google maps
+    * Mailgun (email delivery)
+  * Some gems we use:
+    * creditor (an embedded, JS-driven WYSWYG editor)
+    * jquery-rails (we mostly use jQuery for javascript)
     * devise (user registration and authentication)
     * will_paginate (tables are paginated with this gem and homegrown javascript mechanism)
-    * pundit (user authorization - very limited implementation to-date)
-    * active_record-acts_as  (allows use of 'User' model as inherited model for parent models) e.g. AgencyPerson, CompanyPerson, JobSeeker models all inherit from User model
-    * cocoon (easily manage multiple associated records in forms (for associations that include 'accepts_nested_attributes_for'
-    * ransack (job search)
-    * pusher (Ruby interface to Pusher service)
-    * Pusher.com (publish/subscribe service - same functionality as "ActionCable" in Rails 5) ( https://pusher.com )
+    * pundit (user authorization)
+    * ransack (DB search)
+    * paperclip (file/image management)
+    * geocoded (geocodes addresses, interfaces with multiple geocode services
+    * HTTParty (develop API to external services)
+
+
+We use I18n translations (English and Swedish) for most user-visible text.  The English is primarily a convenience to the developer, since all of our users otherwise use Swedish.
 	
 ## Environments
   * Github
