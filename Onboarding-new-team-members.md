@@ -64,6 +64,7 @@ We use I18n translations (English and Swedish) for most user-visible text.  The 
 ## Environments
   * Code repo ( https://github.com/AgileVentures/shf-project )
   * Agile process management: [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/1904891)
+    * https://github.com/AgileVentures/shf-project/wiki/Execute-HIPS-payment-processing-in-development
   * Staging: https://shf-project.herokuapp.com
   * Production: https://hitta.sverigeshundforetagare.se/
   * Backups (code and DB)
@@ -71,44 +72,24 @@ We use I18n translations (English and Swedish) for most user-visible text.  The 
     * AWS S3
 
 ## Standing up the dev environment
-  * https://github.com/AgileVentures/MetPlus_PETS/wiki/Project-Setup
+  * https://github.com/AgileVentures/shf-project/blob/develop/README.md
+  * https://github.com/AgileVentures/shf-project/wiki/Execute-HIPS-payment-processing-in-development
 
 ## Team process
-  * Scrum meeting Monday - Thursday, 2:00 PM EST
-  * Scrum meeting Monday, Wednesday and Friday, 6:30 AM EST (oriented towards team members for whom the 2:00 PM scrum is not viable)
+  * Scrum meeting Monday and Thursday, 6:30 pm CEST (12:30 PM EDT)
+  * Client meeting every two weeks - Monday, 20:00 CEST (2:00 PM EDT)
   * Slack channels
-    * #metplus
-    * #metplus-notify
+    * #shf-project
+    * #shf-project-notify
     * #general - scrum/standup notifications
     * #standup_notifications - scrum/standup notifications
-  * PP as needed (someone is stuck, needs more orientation, etc.)
-  * Client meeting every two weeks - Saturday, 10:00 AM EST
+  * Pair programming as needed (someone is stuck, needs more orientation, etc.)
 
 ## Recommended steps to get oriented
-1. Review [Agile Ventures project](http://www.agileventures.org/projects/metplus) pages, especially
-  * 'About' description
-  * Documents > Project overview
-  * Documents > Client meetings (scan the latest 1 or 2 docs to get a flavor)
-  * Documents > Scrum > MVP Planning (list of required features for release 1 - green indicates complete)
-  * Documents > System Behavior and Design (quick scan to see what's in here .... some of our design considerations are here and others in the project wiki (Github) (the wiki is preferred going forward))
-2. Stand up the application on your machine
+1. Stand up the application on your machine
   * Review the code directories to get a feel for where everything is (standard Rails architecture).
   * Scan some code - app code, javascript, cucumber, rspec
   * Review DB schema (to get a feel - no need to absorb detail)
-3. Run through a few of the [demos](https://github.com/AgileVentures/MetPlus_PETS/wiki/PETS-Demos).
-  - Note that the login credentials for various roles are at the bottom of this page
-4. Attend standups - see "Team process" above for times and notification channels (Slack)
-5. On Slack, private message your github user name (not password) to responsible person - you will be added as a "collaborator" to our Github repo
-6. Review stories on [Waffle](https://waffle.io/AgileVentures/MetPlus_tracker) to find stories of interest, and discuss with the team
-		
-## Seeded login accounts
-	
-| Role | Email | Password |
-| --- | --- | --- |
-| Agency Admin | pets_admin@metplus.org | qwerty123
-| Job Developer | jane@metplus.org | qwerty123
-| Case Manager | kevin@metplus.org | qwerty123
-| Job Developer and Case Manager | chet@metplus.org | qwerty123
-| Company Admin (Widgets Inc.) | hr@widgets.com | qwerty123
-| Company Contact (Widgets Inc.) | finance@widgets.com | qwerty123
-| Job Seeker | tomseekerpets@gmail.com | qwerty123
+2. Attend scrums - see "Team process" above for times and notification channels (Slack)
+3. On Slack, private message your github user name (not password) to a member of the team (ask to find out)- you will be added as a "collaborator" to our Github repo and also to Pivotal Tracker
+4. Review stories on Pivotal Tracker to find stories of interest, and discuss with the team
