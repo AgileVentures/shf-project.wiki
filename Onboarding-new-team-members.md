@@ -26,19 +26,20 @@ An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very 
         * "h-branding" fee (to allow the member to use SHF branding elements for their company)
     1. Provide useful information to the member, and how they can get the most from their membership
   * Allow the member to promote their company
-    1. The member can create a company page with graphics, etc., using an embedded, WYSWYG editor
+    1. The member can create a company description with HTML, graphics, etc., using a WYSWYG editor
   * Allow visitors to find companies suitable to their needs
     1. Company locations are shown on map
     1. Visitor can search for companies by location, service(s) offered, etc.
-    1. Search results links go to company page, which includes details and contact info. 
+    1. Search results links go to company page, which includes description, details and contact info. 
 
 * User roles
   * Visitor
-  * User (has an account on the site, but is not an accepted SHF member)
+  * User (has an account on the site, but is not yet an accepted SHF member)
   * Member
   * Admin
 	
 ## System Architecture
+
   * http://www.agileventures.org/projects/metplus/documents/project-overview-c040cc60-ceb3-4da0-b88e-50eec728aa17
     - Note that the codebase is very diverse and presents many opportunities for developer involvement - you can develop in Ruby (RoR), javascript, HTML/CSS/Bootstrap, Java, etc.
   * Significant gems / services
