@@ -49,7 +49,7 @@ An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very 
     * Mailgun (email delivery)
 
   * Some gems we use:
-    * creditor (an embedded, JS-driven WYSWYG editor)
+    * ckeditor (an embedded, JS-driven WYSWYG editor)
     * jquery-rails (we mostly use jQuery for javascript)
     * devise (user registration and authentication)
     * will_paginate (tables are paginated with this gem and homegrown javascript mechanism)
