@@ -42,10 +42,12 @@ An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very 
   * The stack is standard Ruby on Rails.  We do use javascript in various places in order to improve the user experience.  For the latter, we generally follow the "Rails way" of using unobtrusive javascript, with XHR calls back to the server for processing, followed by DOM updates.
     * Database is Postgresql
     * HAML is our primary template language
+
   * Significant services we use:
     * [HIPS.com](https://github.com/AgileVentures/shf-project/wiki/HIPS-Overview) - this is a Sweden-based payment processor which we use for member payments.
     * Google geocoding and Google maps
     * Mailgun (email delivery)
+
   * Some gems we use:
     * creditor (an embedded, JS-driven WYSWYG editor)
     * jquery-rails (we mostly use jQuery for javascript)
@@ -56,6 +58,14 @@ An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very 
     * paperclip (file/image management)
     * geocoded (geocodes addresses, interfaces with multiple geocode services
     * HTTParty (develop API to external services)
+    * dotenv (manage ENV vars for prod, dev and test environments)
+
+  * Testing
+    * Rspec - Unit and function testing
+      * Focus on testing models, mailers, services
+      * Controller tests used only if we cannot adequately test using rspec and/or cucumber
+      * View tests used only if we cannot adequately test using cucumber alone
+    * Cucumber - acceptance / integration testing
 
 
 We use I18n translations (English and Swedish) for most user-visible text.  The English is primarily a convenience to the developer, since all of our users otherwise use Swedish.
