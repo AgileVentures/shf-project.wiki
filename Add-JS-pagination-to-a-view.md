@@ -20,7 +20,7 @@ Reference material for this includes:
 The example code used here can be seen in its entirety at ```app/views/companies/_companies_list.html.haml```
 #### Add standard pagination helpers to the table
 
-```will_paginate``` has built-in support for sorting by column -  make sure you leverage that.  For example:
+```ransack``` has built-in support for sorting by column -  make sure you leverage that.  For example:
 
 ```
 #companies_list
