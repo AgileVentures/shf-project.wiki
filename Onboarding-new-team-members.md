@@ -47,6 +47,7 @@ An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very 
     * [HIPS.com](https://github.com/AgileVentures/shf-project/wiki/HIPS-Overview) - this is a Sweden-based payment processor which we use for member payments.
     * Google geocoding and Google maps
     * Mailgun (email delivery)
+    * [Dinkurs](https://dinkurs.se) - this site allows its users to create and manage various types of event, similar to Eventbrite and others).  As a convenience to the SHF members, we fetch those events and display some information for each event in the company `show` page.
 
   * Some gems we use:
     * ckeditor (an embedded, JS-driven WYSWYG editor)
