@@ -19,9 +19,9 @@ Reference material for this includes:
 ### Step 1: Modify the table view
 
 The example code used here can be seen in its entirety at ```app/views/companies/_companies_list.html.haml```
-#### Add standard pagination helpers to the table
+#### Add standard pagination helpers to the table (if you are using ransack for DB search and/or you want to allow the user to sort by column):
 
-```ransack``` has built-in support for sorting by column -  make sure you leverage that.  For example:
+```ransack``` has built-in support for sorting by column via the `sort_link` helper.  For example:
 
 ```
 #companies_list
