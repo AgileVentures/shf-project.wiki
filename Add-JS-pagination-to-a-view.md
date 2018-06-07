@@ -153,3 +153,22 @@ $('[data-toggle="tooltip"]').tooltip();
 ```
 
 This javascript will render the `companies_list` partial and replace the pagination element in the DOM with that rendered HTML.  We wrap this in ERB so that we can use the instance variable `@companies` set up by the controller.
+
+### Alternative mechanism for server to update the paginated table in the DOM
+Instead of rendering a JS template, the controller could render an HTML template.   Then, since we are operating within the context of an XHR request, we can update the DOM by using a JS callback that triggers upon a successful AJAX request (which is triggered when the controller renders the HTM template).
+
+For example, this code is from users_controller#index:
+```
+render partial: 'users_list', 
+  locals: { q: @q, users: @users, items_count: @items_count } if request.xhr?
+```
+This renders just the paginated table that lists all users.  (if the request is _not_ an XHR request, then the controller executes the default action of rendering the _index_ HTML template).
+
+Then, this code in `assets/javascripts/users.js` comes into play:
+```
+$('body').on('ajax:success', '.users_pagination', function (e, data) {
+  $('#users_list').html(data);
+  $('[data-toggle="tooltip"]').tooltip();
+});
+```
+The second line finds the table (via ID) and replaces that element with the HTML created by the controller rendering action (passed in as argument `data` to the callback function.
