@@ -140,7 +140,9 @@ The first line above uses a shared helper method (actually, a controller concern
 
 #### Enable controller action to respond to XHR request
 
-The last line in the code above references the partial (```companies_list```) that contains the paginated table.  The updated content on the view with be rendered and returned as a response to an XHR request.
+The last line in the code whitelists the types of requests the controller will respond to.  In this case, the controller will render a JS file that, in turn, will update the DOM element containing the paginated table.
+
+(see below for another way to handle updating the paginated table).
 
 ### Step 3: Add JS to handle the pagination refresh
 Add a view file - ```views/companies/index.js.erb``` that will render the pagination element.  The contents:
