@@ -13,7 +13,8 @@ The pagination that is used in the companies index view is used as an example.
 Reference material for this includes:
 
 1. [will_paginate gem](https://github.com/mislav/will_paginate)
-2. [Rails Guide - Working with Javascript in Rails](http://guides.rubyonrails.org/working_with_javascript_in_rails.html)
+1. [ransack gem](https://github.com/activerecord-hackery/ransack)
+1. [Rails Guide - Working with Javascript in Rails](http://guides.rubyonrails.org/working_with_javascript_in_rails.html)
 
 ### Step 1: Modify the table view
 
