@@ -23,7 +23,7 @@
   - TBD
 
 ### 4. Confirm date and time for next client meeting
-  - **Monday, June 15, 2018, 19:00 UTC (= 20:00 Stockholm time)**
+  - **Monday, June 25, 2018, 19:00 UTC (= 20:00 Stockholm time)**
 ---
 
 ** Monday, May 28, 2018**
