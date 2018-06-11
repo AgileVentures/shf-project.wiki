@@ -13,6 +13,11 @@
 ### 2. Review certain work-in-process and completed items for current sprint
   - Dinkurs integration (phase 2): Highly fetch-and-update - in progress
   - Swish integration status
+  - HIPS order form - links to:
+    - HIPS terms of service
+    - SHF "delivery" policy
+    - SHF refund policy
+    - SHF privacy policy
 
 ### 3. Questions for Client
   - TBD
