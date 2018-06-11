@@ -42,7 +42,7 @@ Get an email when something happens regarding membership: approved, rejected, fo
 - Both include link to company page
 - "broken" company link page (a company that isnt displayed anymore needs to show info about that and why)
 
-### 7. Company-specific H-Branding Logo (link via URL, download a JPG) 
+### 7. Company-specific H-Branding Logo (link via URL, download a JPG) ✅
 
 ### 8. Events 
 Tie in to [DinKurs.se](https://dinkurs.se/?set_lang=sv) system to show upcoming member events to the public.
