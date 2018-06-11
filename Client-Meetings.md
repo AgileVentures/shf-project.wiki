@@ -11,7 +11,7 @@
   - Dinkurs integration (phase 1): "on-demand" fetch
 
 ### 2. Review certain work-in-process and completed items for current sprint
-  - Dinkurs integration (phase 2): Highly fetch-and-update - in progress
+  - Dinkurs integration (phase 2): Nightly fetch-and-update - in progress
   - Swish integration status
   - HIPS order form - links to:
     - HIPS terms of service
