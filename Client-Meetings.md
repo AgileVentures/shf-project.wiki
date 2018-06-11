@@ -1,3 +1,26 @@
+** Monday, June 11, 2018**
+
+### 1. Review of current Sprint (sprint 43)
+
+#### Demos
+
+  - Make "Categories" a required field for membership application
+  - BUGS in showing Company Map:
+    - Issue 1: When one creates an adress with visibility none the map centers on stockholm for that company, even if there is a valid adress aldready there.
+    - Issue 2: Addresses with visibility "none" show up on the map on the company page for _visitors_.
+  - Dinkurs integration (phase 1): "on-demand" fetch
+
+### 2. Review certain work-in-process and completed items for current sprint
+  - Dinkurs integration (phase 2): Highly fetch-and-update - in progress
+  - Swish integration status
+
+### 3. Questions for Client
+  - TBD
+
+### 4. Confirm date and time for next client meeting
+  - **Monday, June 15, 2018, 19:00 UTC (= 20:00 Stockholm time)**
+---
+
 ** Monday, May 28, 2018**
 
 ### 1. Review of current Sprint (sprint 42)
