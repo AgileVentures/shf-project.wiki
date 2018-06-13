@@ -59,7 +59,7 @@ An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very 
     * paperclip (file/image management)
     * geocoded (geocodes addresses, interfaces with multiple geocode services
     * HTTParty (develop API to external services)
-    * dotenv (manage ENV vars for prod, dev and test environments)
+    * exception_notification (capture request exceptions and issue alert (to Slack, via slack-notifier gem)
 
   * Testing
     * Rspec - Unit and function testing
