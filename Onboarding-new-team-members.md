@@ -102,5 +102,6 @@ We use I18n translations (English and Swedish) for most user-visible text.  The 
   * Scan some code - app code, javascript, cucumber, rspec
   * Review DB schema (to get a feel - no need to absorb detail)
 2. Attend scrums - see "Team process" above for times and notification channels (Slack)
+3. Read some of the articles on the project wiki (hey, you're already here!).  We try to document as much as possible.
 3. On Slack, private message your github user name (not password) to a member of the team (ask to find out)- you will be added as a "collaborator" to our Github repo and also to Pivotal Tracker
 4. Review stories on Pivotal Tracker to find stories of interest, and discuss with the team
