@@ -48,7 +48,6 @@ An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very 
     * Google geocoding and Google maps
     * Mailgun (email delivery)
     * [Dinkurs](https://dinkurs.se) - this site allows its users to create and manage various types of events (similar to Eventbrite and others).  As a convenience to the SHF members, we fetch those events and display some information for each event in the company `show` page.
-    * AWS - we store backups here (code and DB).  (We may expand usage to include user-uploaded files.)
 
   * Some gems we use:
     * ckeditor (an embedded, JS-driven WYSWYG editor)
