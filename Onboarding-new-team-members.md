@@ -44,7 +44,7 @@ An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very 
     * HAML is our primary template language
 
   * Significant services we use:
-    * [HIPS.com](https://github.com/AgileVentures/shf-project/wiki/HIPS-Overview) - this is a Sweden-based payment processor which we use for member payments. (supports invoice payments, credit cards, PayPal, Swish)
+    * [HIPS.com](https://github.com/AgileVentures/shf-project/wiki/HIPS-Overview) - this is a Sweden-based payment processor which we use for member payments. (supports invoice payments, credit cards, PayPal, [Swish](https://en.wikipedia.org/wiki/Swish_(payment))
     * Google geocoding and Google maps
     * Mailgun (email delivery)
     * [Dinkurs](https://dinkurs.se) - this site allows its users to create and manage various types of events (similar to Eventbrite and others).  As a convenience to the SHF members, we fetch those events and display some information for each event in the company `show` page.
