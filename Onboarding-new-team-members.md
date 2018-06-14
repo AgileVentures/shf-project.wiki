@@ -60,6 +60,7 @@ An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very 
     * geocoded (geocodes addresses, interfaces with multiple geocode services
     * HTTParty (develop API to external services)
     * exception_notification (capture request exceptions and issue alert (to Slack, via slack-notifier gem)
+    * imgkit - used to produce JPG images for display and download
 
   * Testing
     * Rspec - Unit and function testing
