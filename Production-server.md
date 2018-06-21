@@ -38,8 +38,9 @@ Before changing `/etc/logrotation.conf`, a copy of the file was saved as `/etc/l
 
 ## Backups
 
-Backups were set up using the `backups` and `whenever` gems as is described in this [GoRails guide for setting up production backups: 'Hourly Production Server Database And File Backups'](https://gorails.com/guides/hourly-production-server-database-and-file-backups) ***EXCEPT*** backups are done _daily_ instead of hourly since the current use is not that heavy.
+Backups are performed by the _backup_ rake task (on the deployment server, see `/home/deploy/shf/current/lib/tasks/backup.rake`).
 
-[Backup a Rails Database With the Backup and Whenever Gems](http://vladigleba.com/blog/2014/06/30/backup-a-rails-database-with-the-backup-and-whenever-gems/) is a blog post that describes setting up backups using the same approach.  This blog post describes how to set up the configuration for the `whenever` gem.
+The contents of the `current` directory are backed up (recursively), as is the database. A separate file is created for each of these.
 
+Due to limited space, a small set of backup files is maintained on the production server (in `~/SHF_BACKUPS`).  Another, larger set of backup files is maintained in AWS S3 (see Susanna for access credentials).
 
