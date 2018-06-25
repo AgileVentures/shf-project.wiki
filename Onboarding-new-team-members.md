@@ -19,7 +19,7 @@ An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very 
   * The primary purpose is membership management.  This includes:
     1. Account creation (become a "user" on the site)
     1. Membership application (app) submission (by a user)
-    1. App review and status update (accept, reject, ask for addition info, etc.)
+    1. App review and status update (accept, reject, ask for additional info, etc.)
     1. Member payments (paid annually):
         * membership fee
         * "h-branding" fee (to allow the member to use SHF branding elements for their company)
