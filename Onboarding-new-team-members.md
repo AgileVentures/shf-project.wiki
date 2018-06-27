@@ -13,6 +13,8 @@ competence and professionalism.
 > For you as a dog owner, this means you are assured of quality when dealing with any of our members.
 
 An SHF member (and also a member of the SHF Board), Susanna Larsdotter, is very active in the project and acts in multiple roles, including product owner, client-liaison and developer.
+
+Here is a [short presentation](https://docs.google.com/presentation/d/1_Eaa4pJqL_hQzbo9azT_T5tByPijGhZW3WkyxGvEPO0/edit#slide=id.g3d1a376e72_0_65) regarding the project (from June, 2018).
 	
 ## System Overview
 * Purpose(s) of app
