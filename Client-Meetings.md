@@ -17,7 +17,7 @@
     - SHF "delivery" policy
     - SHF refund policy
     - SHF privacy policy
-  - Outstanding questions re membership (beed stories for these):
+  - Outstanding questions re membership (need stories for these):
     - How does a member add a new certification to their “membership”? (membership = accepted application)
     - How does a member add another company to their “membership?”
     - What about re-certification of members?  Annually?  Audit subset?
