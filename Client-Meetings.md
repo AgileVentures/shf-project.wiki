@@ -1,3 +1,36 @@
+** Monday, July 2, 2018**
+
+### 1. Review of current Sprint (sprint 45)
+
+#### Demos
+
+  - Stabilize pagination changes for company events (column widths)
+  - [Dinkurs key validation](https://github.com/AgileVentures/shf-project/pull/540)
+  - Production improvements
+    - Backup job has improved logging and exception (error) notification
+    - Dinkurs fetch all company events every night (with logging and exception notification) (Dinkurs "phase 2)
+
+### 2. Review certain work-in-process and projected work items
+  - Swish integration status
+  - HIPS order form - links to:
+    - HIPS terms of service
+    - SHF "delivery" policy
+    - SHF refund policy
+    - SHF privacy policy
+  - Outstanding questions re membership (beed stories for these):
+    - How does a member add a new certification to their “membership”? (membership = accepted application)
+    - How does a member add another company to their “membership?”
+    - What about re-certification of members?  Annually?  Audit subset?
+    - How does a member add another company to their “membership?”
+
+
+### 3. Questions for Client
+  - TBD
+
+### 4. Confirm date and time for next client meeting
+  - **Monday, July 16, 2018, 19:00 UTC (= 20:00 Stockholm time)**
+---
+
 ** Monday, June 11, 2018**
 
 ### 1. Review of current Sprint (sprint 43)
