@@ -21,7 +21,6 @@
     - How does a member add a new certification to their “membership”? (membership = accepted application)
     - How does a member add another company to their “membership?”
     - What about re-certification of members?  Annually?  Audit subset?
-    - How does a member add another company to their “membership?”
 
 
 ### 3. Questions for Client
