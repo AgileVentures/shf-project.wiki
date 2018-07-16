@@ -1,4 +1,4 @@
-** Monday, July 2, 2018**
+** Monday, July 16, 2018**
 
 ### 1. Review of current Sprint (sprint 45)
 
