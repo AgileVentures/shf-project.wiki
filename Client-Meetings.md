@@ -1,6 +1,6 @@
 ** Monday, July 16, 2018**
 
-### 1. Review of current Sprint (sprint 45)
+### 1. Review of current Sprint (sprint 46)
 
   - Stabilize pagination changes for company events (column widths)
   - [Dinkurs key validation](https://github.com/AgileVentures/shf-project/pull/540)
