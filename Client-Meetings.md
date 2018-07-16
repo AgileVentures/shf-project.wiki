@@ -9,6 +9,7 @@
     - Dinkurs fetch all company events every night (with logging and exception notification) (Dinkurs "phase 2)
 
 ### 2. Review certain work-in-process and projected work items
+  - [Convert image linkes to shortened URLs](https://github.com/AgileVentures/shf-project/pull/546) 
   - Swish integration status
   - HIPS order form - links to:
     - HIPS terms of service
