@@ -2,8 +2,6 @@
 
 ### 1. Review of current Sprint (sprint 45)
 
-#### Demos
-
   - Stabilize pagination changes for company events (column widths)
   - [Dinkurs key validation](https://github.com/AgileVentures/shf-project/pull/540)
   - Production improvements
