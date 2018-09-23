@@ -48,6 +48,9 @@ Another basic tutorial, mostly focusing on displaying maps:
 
 <https://anadea.info/blog/how-to-integrate-google-maps-into-ruby-on-rails-app>
 
+A Basic step-by-step tutorial with a CRUD App example
+
+<https://medium.com/@pjbelo/using-google-maps-api-v3-with-rails-5-2-b066a4b2cf14>
 
 ## Working examples:
 
