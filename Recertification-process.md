@@ -1,9 +1,9 @@
-
-
 ## Renewal 2018: 
-Upload a file to display "pay membership" - button. 
+Remove the pay membership button when a membership has lapsed. 
 
 As a user whose membership has lapsed, in order to be able to renew I need to upload a file (any of currently allowed for MA is fine) before I can pay my membership fee. 
+
+So: Upload a file to display "pay membership" - button. 
 
 Admin side (less important): 
 List all uploaded files by member with an option of mark as checked/done
