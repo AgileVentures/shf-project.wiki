@@ -237,3 +237,6 @@ FYI We deployed after the client meeting on Tuesday
 
 ### 6. Other items
 
+---
+
+### [Meeting notes and agendas for 2017 are in a separate page](Team-Meeting-agendas-and-notes-for-2017) to keep this page length manageable.
