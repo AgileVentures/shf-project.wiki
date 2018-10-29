@@ -17,6 +17,8 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
   - Sufficient?
   - Add logging as a separate story?
 
+- [Patrick] Accept rails upgrade PR?
+
 
 ### 3. Review finished/delivered stories/chores/bugs**
 _Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
