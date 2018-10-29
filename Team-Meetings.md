@@ -13,6 +13,10 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 
 - [Ashley] SSL certificate - Need to install new one.  Need to assign the work (PT task, etc.)
 
+- [Patrick] Method of allowing admin to delete a user
+  - Sufficient?
+  - Add logging as a separate story?
+
 
 ### 3. Review finished/delivered stories/chores/bugs**
 _Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
