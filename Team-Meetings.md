@@ -11,6 +11,8 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 
 - [Ashley] What's the current sprint number?  Should we start with a new number?  Maybe a number that has the year in it so it's obvious to anyone looking at the sprint numbers (e.g. within git) the time frame of the work?
 
+- [Ashley] SSL certificate - Need to install new one.  Need to assign the work (PT task, etc.)
+
 
 ### 3. Review finished/delivered stories/chores/bugs**
 _Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
