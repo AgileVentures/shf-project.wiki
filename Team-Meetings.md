@@ -48,10 +48,10 @@ _Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team ag
 #### Current priorities:
 
 **Top Priorities:**
-- Upgrade Rails
-- Sender name of emails
-- Member Requalification: Define and describe Requirements
-- Admin delete user accounts
+- Upgrade Rails - done!
+- Sender name of emails - done!
+- Member Requalification: Define and describe Requirements - board reviewed, will take up again in March
+- Admin delete user accounts - done!
 
 
 ---
