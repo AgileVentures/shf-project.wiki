@@ -1,16 +1,17 @@
 After a summer break, the SHF Team meetings have resumed!
 
 ## Agenda for 12 November/november, 2018
+_Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
 
 
 #### Priorities:
-- Find Companies Near Me (so this feature can be displayed at the big conference at the start of December)
-- End of year renewals: 
+- Big Dog conference in Stockholm (Dec 7th):
+  - Find Companies Near Me
+- End of year membership renewals are coming up: 
   - Send out emails: Still waiting for membership payment; Still waiting for H-Branding fee payment
-    - membership about to expire, has lapsed, need more info, etc.
+  - additional emails: membership about to expire, has lapsed, need more info, etc.
 
 
-_Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
 
 
 ### 1. Scrum
