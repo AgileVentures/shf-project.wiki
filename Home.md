@@ -2,7 +2,7 @@
 
 - **[Client review meetings](https://github.com/AgileVentures/shf-project/wiki/Client-Meetings)**
 
-   - Next is perhaps on 12 Nov  (need to confirm date with client)
+   - Next meeting: Monday 26 Nov  20:00 UTC
 
 
 - Next [Team Meeting](https://github.com/AgileVentures/shf-project/wiki/Team-Meetings) on our regular schedule of every Monday and Thursday at 17:30 UTC 
