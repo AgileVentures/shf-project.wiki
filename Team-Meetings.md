@@ -50,7 +50,7 @@ _Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team ag
 
 ### 7. Other items
 
-
+[Ashley] After the New Year, I'd like to discuss the pros and cons of using Github for issue tracking.  Pro: would make the project much more public, and so would open up the possibility of having more help.  Con: We'd have to figure out a new tool (one that integrates with Github).
 
 ---
 
