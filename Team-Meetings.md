@@ -17,6 +17,7 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 
 [Ashley] Someone should figure out how to clean up the git `develop` branch.  Am I doing something wrong with my PRs?  
 
+[Ashley] what happened to the vertical white space in code?   I miss it.
 
 
 ### 3. Review finished/delivered stories/chores/bugs**
