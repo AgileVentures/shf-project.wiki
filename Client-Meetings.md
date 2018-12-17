@@ -6,7 +6,7 @@
 
 ### 2. Review certain work-in-process and projected work items
   - more User alerts 
-  - 
+  - Show near me / search near me ?
 
 
 ### 3. Questions for Client
