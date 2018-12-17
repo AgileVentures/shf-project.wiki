@@ -21,7 +21,7 @@
 
 
 ### 3. Questions for Client
-    - Show near me / search near me ?
+- Show near me / search near me ?
 
 
 ### 4. Confirm date and time for next client meeting
