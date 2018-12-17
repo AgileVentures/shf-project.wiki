@@ -19,11 +19,10 @@
       - a membership expires (user will get an email about this)
 
 
-  - Show near me / search near me ?
-
 
 ### 3. Questions for Client
-  - TBD
+    - Show near me / search near me ?
+
 
 ### 4. Confirm date and time for next client meeting
   - **Monday, ___, 2018, 19:00 UTC (= 20:00 Stockholm time)**
