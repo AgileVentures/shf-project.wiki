@@ -26,7 +26,7 @@
 
 
 ### 4. Confirm date and time for next client meeting
-  - **Monday, ___, 2018, 19:00 UTC (= 20:00 Stockholm time)**
+  - **Monday, Jan 7, 2019, 19:00 UTC (= 20:00 Stockholm time)**
 
 
 ---
