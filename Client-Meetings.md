@@ -21,6 +21,7 @@
 
 
 ### 3. Questions for Client
+- Getting feedback to / from the board
 - Show near me / search near me ?
 
 
