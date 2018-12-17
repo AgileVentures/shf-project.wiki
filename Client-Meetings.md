@@ -5,7 +5,7 @@
   - Automatic User alerts (emails sent out automatically)
 
 ### 2. Review certain work-in-process and projected work items
-  - more User alerts for more conditions:
+  - more User alerts for more conditions:  
     - membership has lapsed (is overdue)
     - upcoming membership expiration
     - H-branding has lapsed (is overdue)
