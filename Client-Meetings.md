@@ -1,3 +1,25 @@
+** Monday, 17 December, 2018**
+
+### 1. Review of current Sprint (sprint 57)
+
+  - Automatic User alerts (emails sent out automatically)
+
+### 2. Review certain work-in-process and projected work items
+  - more User alerts 
+  - 
+
+
+### 3. Questions for Client
+  - TBD
+
+### 4. Confirm date and time for next client meeting
+  - **Monday, ___, 2018, 19:00 UTC (= 20:00 Stockholm time)**
+
+
+---
+
+
+
 ** Monday, July 16, 2018**
 
 ### 1. Review of current Sprint (sprint 46)
