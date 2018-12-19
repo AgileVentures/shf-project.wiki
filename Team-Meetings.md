@@ -13,6 +13,16 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 
 ### 2. Parking lot items
 
+[Susanna] Next e-mail to send out should be pay H-branding
+Because not everyone remembers that while paying their membership fee.
+
+- Will we have the same issue as membership fee ‘overdue’:  do we need to know what the ‘start date’ is for the H-Branding fee so that we can determine how many days ‘overdue’ it is?
+
+    Or…
+
+    for now,  should we just define a simple ‘alert’ that runs every X nights (perhaps weekly) and if a h-branding fee is owed, send out an email?
+
+
 [Ashley] Date to start counting a member as "overdue" for paying membership fee
    - for legacy members?
    - or am I misinterpreting?
