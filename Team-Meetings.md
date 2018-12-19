@@ -20,6 +20,9 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 
 [Ashley] Since we're sending out so many email now (or will be very soon), is getting info from Mailgun a higher priority?  E.g. showing bounced, sent, etc. on the admin dashboard
 
+[Susanna] Possible feature: When an application is deleted, allow that membership number to be reused
+   - this implies that an admin can manually assign a membership number
+ 
 
 ### 3. Review finished/delivered stories/chores/bugs**
 _Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
