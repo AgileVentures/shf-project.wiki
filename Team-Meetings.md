@@ -1,4 +1,60 @@
 
+## Agenda for 20 December, 2018
+_Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
+
+
+#### Priorities:
+- End of year membership renewals are coming up: 
+  - Send out emails: Still waiting for membership payment; Still waiting for H-Branding fee payment
+  - additional emails: membership about to expire, has lapsed, need more info, etc.
+
+
+### 1. Scrum
+
+### 2. Parking lot items
+
+[Ashley] Date to start counting a member as "overdue" for paying membership fee
+   - for legacy members?
+   - or am I misinterpreting?
+   - is this the same as [PT: Email alert to: Member's application = Accepted but have not paid their membership fee](https://www.pivotaltracker.com/story/show/161889630)
+
+[Ashley] Since we're sending out so many email now (or will be very soon), is getting info from Mailgun a higher priority?  E.g. showing bounced, sent, etc. on the admin dashboard
+
+
+### 3. Review finished/delivered stories/chores/bugs**
+_Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
+
+
+
+### 4. Current Sprint Work: Review outstanding stories/chores/bugs.  VOTE on points
+
+- new Bug: Users/members cannot change contact e-mail
+
+
+
+#### Any BLOCKERs?
+
+#### Any pair programming that would be helpful?
+
+
+### 5. Code Quality: Reviewing, Refactoring, technical debt
+
+#### Review the most recent RubyCritic report of the `develop` branch and of the *deployed code*
+
+- What needs to be specifically reviewed and refactored?
+
+
+- Status of current refactoring work
+
+
+### 6. Ready with client demo(s)?
+
+
+### 7. Other items
+
+[Ashley] After the New Year, I'd like to discuss the pros and cons of using Github for issue tracking.  Pro: would make the project much more public, and so would open up the possibility of having more help.  Con: We'd have to figure out a new tool (one that integrates with Github).
+
+---
 ## Agenda for 10 December, 2018
 _Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
 
