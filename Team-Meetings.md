@@ -1,3 +1,21 @@
+## Agenda for 27 December, 2018
+_Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
+
+
+#### Priorities:
+- End of year membership renewals are coming up: 
+  - Send out emails: Still waiting for membership payment; Still waiting for H-Branding fee payment
+  - additional emails: membership about to expire, has lapsed, need more info, etc.
+
+
+### 1. Scrum
+
+### 2. Parking lot items
+1. [Pat] Wah!!! I need my debugger back!
+2. [Pat] Chromedriver version
+  - This is now breaking tests locally - do we still need it?:
+    ``` Chromedriver.set_version "2.24" unless ENV.has_key?('SEMAPHORECI') ```
+
 
 ## Agenda for 20 December, 2018
 _Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
