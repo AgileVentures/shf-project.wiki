@@ -15,7 +15,7 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 2. [Pat] Chromedriver version
   - This is now breaking tests locally - do we still need it?:
     ``` Chromedriver.set_version "2.24" unless ENV.has_key?('SEMAPHORECI') ```
-3. h-branding due calculation - what is zero day?
+3. [Ashley] h-branding due calculation - what is zero day?
 
 
 ## Agenda for 20 December, 2018
