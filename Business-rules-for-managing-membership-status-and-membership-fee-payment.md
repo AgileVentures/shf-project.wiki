@@ -13,7 +13,7 @@
         - Until the end of 2017:
           - expire_date = end of 2018
         - Starting on January 1, 2018:
-          - expire_date = current_date + one year
+          - expire_date = current_date + one year - 1 day
 
 ## Scenario: Member renews membership
   - Background
