@@ -26,7 +26,7 @@
         - Until the end of 2017:
           - expire_date = end of 2018
         - Starting on January 1, 2018:
-          - *new* expire_date = *old* expire_date + one year
+          - *new* expire_date = *old* expire_date + one year - one day = December 31, 2018
 
 ## Scenario: Admin manages membership status
   - Business Rules:
