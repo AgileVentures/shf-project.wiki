@@ -29,6 +29,23 @@
           - *new* expire_date = *old* expire_date + one year - one day 
             Ex:  If membership started on 1 February 2018, the last day is 31 January 2019
 
+   - Notes:
+     - from Susanna in the Slack channel (5 Jan 2019):
+       - Regarding renewals and uploading qualifying documents:
+         - [As a member] ...If I do something in march I upload it in march. Then I'm fit to be renewed whenever 
+...[R]enewal will eventually be restricted so that you have to upload something to make the button visible. [But this feature] doesn't need to be approved until late 2021
+
+     - from Patrick B in the Slack channel (6 Jan 2019):
+
+        “The start date for the _renewal_ term is day after the previous term expires” - this question implies that the previous term (or payment) has expired. In that case, the start date is the date of the next payment.
+
+        If the previous payment has _not_ expired, the start date for the next payment (if occurs before expiration) is the day after expiration of the previous (“current”, and still in effect) payment.
+we had decided that we won’t won’t penalize people for a later payment (remember the woman who paid 6 months after prior payment expired and only received another 6 months of membership - which started that whole conversation)
+
+        If the rules change because of policy around reviewing re-qualification documents - well, that’s something we’ve never discussed and certainly is not applicable to how we operate today.
+
+
+
 
 ## Scenario: Admin manages membership status
   - Business Rules:
