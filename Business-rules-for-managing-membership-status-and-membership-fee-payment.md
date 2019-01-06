@@ -45,6 +45,14 @@ we had decided that we won’t won’t penalize people for a later payment (reme
         If the rules change because of policy around reviewing re-qualification documents - well, that’s something we’ve never discussed and certainly is not applicable to how we operate today.
 
 
+### Scenario: Member pays renewal fee _before_ the previous membership term expires:
+
+![](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/SHF%20Membership%20%20Timeline%20-%20Renewal%20payment%20before%20expired.png)
+
+### Scenario: Member pays renewal fee _on or after_ the previous membership term expires:
+
+![](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/SHF%20Membership%20%20Timeline%20-%20Renewal%20payment%20after%20expired.png)
+
 
 
 ## Scenario: Admin manages membership status
