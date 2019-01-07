@@ -1,3 +1,20 @@
+** Monday, 7 January, 2018**
+
+### 1. Review of current Sprint (sprint 58)
+
+  - ....
+
+### 2. Review certain work-in-process and projected work items
+
+  - naming emails
+    - "login" / "profile" email
+    - "contact" (company) email
+
+
+
+
+---
+
 ** Monday, 17 December, 2018**
 
 ### 1. Review of current Sprint (sprint 57)
