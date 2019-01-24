@@ -45,8 +45,9 @@ Get an email when something happens regarding membership: approved, rejected, fo
 ### 7. Company-specific H-Branding Logo (link via URL, download a JPG) ✅
 
 ### 8. Events 
-Tie in to [DinKurs.se](https://dinkurs.se/?set_lang=sv) system to show upcoming member events to the public.
-  - site visitors can search for events near them that SHF Members offer
+  - Tie in to [DinKurs.se](https://dinkurs.se/?set_lang=sv) system to show upcoming member events to the public.
+    - site visitors can search for events near them that SHF Members offer
+  - Fetch events from member's sites which are using WooCommerce
 
 
 ### 9. Member pages for the public
