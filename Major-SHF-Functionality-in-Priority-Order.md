@@ -1,5 +1,3 @@
-_last updated: 17 April 2017_
-
 # SHF Project Major Areas
 
 These are the areas covering the main functionality of the SHF system. They are priority order (most important at the top, least important at the bottom).  
