@@ -60,3 +60,12 @@ Layout, look & feel of the site.  Improvements, changes, etc.
 Users signing in, signing up
  - Sign in/up with Facebook/google
  - link to social media accounts; allow them to log in with userid/password from other systems (ex: Facebook, etc.)
+
+### 12. Miscellaneous (Uncategorized and Not Yet Prioritized)
+  - tag members with VOOV: Admin can see which members are willing to work with VOOV
+  - search for members (by name)
+  - Admin reports 
+  - Member 'dashboard'
+
+
+
