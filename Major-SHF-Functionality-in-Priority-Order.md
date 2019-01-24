@@ -64,7 +64,8 @@ Users signing in, signing up
 ### 12. Miscellaneous (Uncategorized and Not Yet Prioritized)
   - tag members with VOOV: Admin can see which members are willing to work with VOOV
   - search for members (by name)
-  - Admin reports 
+  - Admin reports (reports that help the Admin work with users, members, companies)
+  - Reports for the SHF Board (reports that help them understand their membership and the health and direction of SHF)
   - Member 'dashboard'
 
 
