@@ -12,7 +12,7 @@
   - No files uploaded, method other than "upload now" selected:
     - User sees "app saved, but please **remember** to deliver files via selected method"
 
-  - Should add option "All of my files are now uploaded"
+  - Should add option **All required files for my application are now uploaded**
 
   - We will need an admin setting, for the application: **Do not show file delivery choices**
     - Do we check this automatically upon app acceptance?
