@@ -19,6 +19,11 @@
     - We would "uncheck" this when app is first created
     - This could be checked (by admin or auto) when annual(?) app review begins
 
+  - Team discussion:
+    - Warnings should be yellow
+    - Delivery methods selection should be below the "files download" box
+
+
 ---
 
 ## Agenda for 27 December, 2018
