@@ -1,3 +1,26 @@
+## Agenda for 28 January, 2019
+
+### 1. Scrum
+
+### 2. Parking lot items
+1. [Pat] UX behavior associated with (application) file delivery method selection (new or update)
+
+  - No files uploaded, _no_ file delivery method selected, application saved without errors:
+    - User sees "app saved, but please upload files or select other delivery method"
+  - No files uploaded, method "upload now" selected:
+    - same message as above
+  - No files uploaded, method other than "upload now" selected:
+    - User sees "app saved, but please **remember** to deliver files via selected method"
+
+  - Should add option "All of my files are now uploaded"
+
+  - We will need an admin setting, for the application: **Do not show file delivery choices**
+    - Do we check this automatically upon app acceptance?
+    - We would "uncheck" this when app is first created
+    - This could be checked (by admin or auto) when annual(?) app review begins
+
+---
+
 ## Agenda for 27 December, 2018
 _Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
 
