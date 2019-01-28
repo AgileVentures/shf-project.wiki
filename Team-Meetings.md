@@ -23,7 +23,7 @@
     - Warnings should be yellow
     - Delivery methods selection should be below the "files download" box
     - Make file delivery method required via validation
-    - Client-sid validation of delivery method selection (before form submit)
+    - Client-side validation of delivery method selection (before form submit)
 
 
 ---
