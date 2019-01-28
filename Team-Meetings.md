@@ -19,7 +19,7 @@
     - We would "uncheck" this when app is first created
     - This could be checked (by admin or auto) when annual(?) app review begins
 
-  - Team discussion:
+  - **Team discussion decisions**:
     - Warnings should be yellow
     - Delivery methods selection should be below the "files download" box
     - Make file delivery method required via validation
