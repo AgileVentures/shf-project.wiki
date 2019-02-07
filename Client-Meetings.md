@@ -39,6 +39,8 @@ Chicken and egg:
 - need Facebook page link on a Company page
 - need 'external page' links on Company page
 
+**After the meeting, Ashley started a page to record ideas info about SEO: https://github.com/AgileVentures/shf-project/wiki/SEO**
+
 
 ---
 ** Monday, 7 January, 2018**
