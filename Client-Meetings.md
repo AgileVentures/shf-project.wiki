@@ -1,5 +1,4 @@
-** Thursday, 7 February, 2019**
-Misc. notes
+## Thursday, 7 February, 2019:  Notes
 
 Jenny, Susanna, Patrick, Ashley
 
