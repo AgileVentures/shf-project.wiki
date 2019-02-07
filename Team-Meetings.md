@@ -1,3 +1,23 @@
+## Agenda for 7 February, 2019
+
+### 1. Scrum
+
+### 2. Parking lot items
+1. [Ashley] Alert when Company information is not "complete"
+   2 things that will cause a company to be "incomplete"
+   1. company name is blank
+   2. an address for a company has a nil Region
+
+   What is the "day 0" date for sending out an alert?
+   - when the company is created?  (This seems most straightforward.)
+   - the earliest membership date for a current member?
+
+2. [Ashley] Starting the meta-tag story
+   - will implement a general mechanism for setting the meta-tags for a page:  will get the meta info from the locale file if it exists, else will use sensible defaults
+   - should we also implement [schema.org tags?](https://schema.org)  (as a separate PT story).  Might be helpful to tag each [Company](https://schema.org/Organization) and [Event](https://schema.org/Event) to improve the search results for it.
+
+
+---
 ## Agenda for 28 January, 2019
 
 ### 1. Scrum
