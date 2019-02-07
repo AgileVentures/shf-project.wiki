@@ -21,6 +21,7 @@ How to show the _value_ of the SHF **H-Branded* companies to the visitors
 - _provide a clear *value proposition* on the 'search companies' page (our "landing page")_
 
 How to get members to put content into their Company pages?
+- Give a deadline: At this date Google will find your SHF-pages and they can be shared on FB
 - provide inspiring instructions, including a YouTube video
 
 Visibility:
@@ -36,8 +37,8 @@ Visibility:
 
 ### Technical
 - need XML site info
-- need Facebook page link on a Company page
-- need 'external page' links on Company page
+- need Social media links on a Company page: https://www.pivotaltracker.com/story/show/163803720
+
 
 **After the meeting, Ashley started a page to record ideas info about SEO: https://github.com/AgileVentures/shf-project/wiki/SEO**
 
