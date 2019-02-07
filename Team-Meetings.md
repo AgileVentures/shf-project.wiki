@@ -16,6 +16,8 @@
    - will implement a general mechanism for setting the meta-tags for a page:  will get the meta info from the locale file if it exists, else will use sensible defaults
    - should we also implement [schema.org tags?](https://schema.org)  (as a separate PT story).  Might be helpful to tag each [Company](https://schema.org/Organization) and [Event](https://schema.org/Event) to improve the search results for it.
 
+**After the client meeting with Jenny, Ashley added a page for recording SEO ideas and info:
+https://github.com/AgileVentures/shf-project/wiki/SEO**
 
 ---
 ## Agenda for 28 January, 2019
