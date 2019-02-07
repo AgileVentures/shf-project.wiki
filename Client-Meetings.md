@@ -1,3 +1,47 @@
+** Thursday, 7 February, 2019**
+Misc. notes
+
+Jenny, Susanna, Patrick, Ashley
+
+Talked about Jenny's mind map that shows the 2 main parts of the system:
+1. The 'external' pages that site _visitors_ see
+
+2. The 'internal' pages that SHF members see
+
+### External pages
+
+#### What are the searches that people will do that could and should lead them to the SHF site?
+- what are the search terms?  (should be tracking this now)
+- courses
+   - dog trainers looking to increase their knowledge / certifications
+   - dog owners that want to take training courses
+
+
+How to show the _value_ of the SHF **H-Branded* companies to the visitors
+- so they know that it is better to use the SHF site to find a dog company vs. just a plain Google search or a competing site (like [hundkartan.se](http://www.hundkartan.se)
+- _provide a clear *value proposition* on the 'search companies' page (our "landing page")_
+
+How to get members to put content into their Company pages?
+- provide inspiring instructions, including a YouTube video
+
+
+Chicken and egg:  
+- the Google SEO ranking of the site will increase when there is more valuable content in the Company pages
+- members will put content into the Company pages when the SHF site has a good Google SEO ranking
+
+
+### Inspiration:
+
+- https://fearfreepets.com/ (edited) 
+
+
+### Technical
+- need XML site info
+- need Facebook page link on a Company page
+- need 'external page' links on Company page
+
+
+---
 ** Monday, 7 January, 2018**
 
 ### 1. Review of current Sprint (sprint 58)
