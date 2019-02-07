@@ -31,7 +31,7 @@ Visibility:
 
 ### Inspiration:
 
-- https://fearfreepets.com/
+- https://fearfreepets.com/fear-free-directory
 
 
 ### Technical
