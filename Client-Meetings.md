@@ -23,8 +23,8 @@ How to show the _value_ of the SHF **H-Branded* companies to the visitors
 How to get members to put content into their Company pages?
 - provide inspiring instructions, including a YouTube video
 
-
-Chicken and egg:  
+Visibility:
+- Google will start crawling the pages when we upload a xml-sitemap (there is probably a gem?)  
 - the Google SEO ranking of the site will increase when there is more valuable content in the Company pages
 - members will put content into the Company pages when the SHF site has a good Google SEO ranking
 
