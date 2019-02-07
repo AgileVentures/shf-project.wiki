@@ -31,7 +31,7 @@ Chicken and egg:
 
 ### Inspiration:
 
-- https://fearfreepets.com/ (edited) 
+- https://fearfreepets.com/
 
 
 ### Technical
