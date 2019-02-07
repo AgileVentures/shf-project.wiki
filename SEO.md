@@ -16,6 +16,7 @@ https://moz.com/beginners-guide-to-seo/basics-of-search-engine-friendly-design-a
 - XML sitemap 
    - updated... when? [when a company page is updated?  what kicks it off?  Observer Pattern?
    - how?
+   - Maybe admin can export it and upload it every now and then? No need to be a system responsibility. And it only lists the pages to crawl, NOT content. 
 
 
 ### References:
