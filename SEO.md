@@ -15,7 +15,7 @@ https://moz.com/beginners-guide-to-seo/basics-of-search-engine-friendly-design-a
 - schema.org tags for individual companies, events, etc - to provide better info that is displayed by search engines
 - XML sitemap 
    - updated... when? [when a company page is updated?  what kicks it off?  Observer Pattern?
-   - how?
+   - how? Sitemap gem: https://github.com/kjvarga/sitemap_generator
    - Maybe admin can export it and upload it every now and then? No need to be a system responsibility. And it only lists the pages to crawl, NOT content. 
 
 
