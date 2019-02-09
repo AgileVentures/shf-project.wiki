@@ -12,6 +12,7 @@ https://moz.com/beginners-guide-to-seo/basics-of-search-engine-friendly-design-a
 ## Technical work to be implemented
 
 - basic meta tags structure and implementation for pages
+   - use [`meta-tags`](https://github.com/kpumuk/meta-tags) gem and add relevant meta tag information to pages
 - Structured data: schema.org tags for individual companies, events, etc - to provide better info that is displayed by search engines
    - https://developers.google.com/search/docs/guides/intro-structured-data
 
