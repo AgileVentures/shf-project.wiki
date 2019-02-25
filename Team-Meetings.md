@@ -1,3 +1,17 @@
+## Agenda for 25 February, 2019
+
+### 1. Scrum
+
+### 2. Parking lot items
+1. [Ashley] Company H-Brand image - what is it supposed to be?
+   - I don't have it set (via admin Application Config?) and so I get an error
+
+   - Need it for the meta image for the company page
+
+   - the `images_utility` is not very clear.  The functions are fine, but the _intent_ is unclear.
+
+
+---
 ## Agenda for 7 February, 2019
 
 ### 1. Scrum
