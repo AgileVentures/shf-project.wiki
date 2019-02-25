@@ -4,12 +4,13 @@
 
 ### 2. Parking lot items
 1. [Ashley] Company H-Brand image - what is it supposed to be?
-   - I don't have it set (via admin Application Config?) and so I get an error
+   - the H-Brand image shows up when I am logged in as an admin  BUT if try to look at the image for a company, I get an ERROR.  Very confusing.
 
-   - Need it for the meta image for the company page
+   - Need this for the meta image for the company page
 
    - the `images_utility` is not very clear.  The functions are fine, but the _intent_ is unclear.
 
+   - this part has not be easy to untangle; have had to refactor some things so I have access to info/methods
 
 ---
 ## Agenda for 7 February, 2019
