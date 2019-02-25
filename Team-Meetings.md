@@ -12,6 +12,10 @@
 
    - this part has not be easy to untangle; have had to refactor some things so I have access to info/methods
 
+2. Security vulnerability with the paperclip .. provide image
+   Should NEVER provide or expose a path that isn't under the /public directory!
+
+
 ---
 ## Agenda for 7 February, 2019
 
