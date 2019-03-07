@@ -1,4 +1,5 @@
 ## Thursday, 7 March, 2019:
+   Susanna, Jenny, Rodrigo, Patrick, Ashley
 
 - Status
   - meta information:  meta tags, schema tags, we have a "baseline" for search ranking
@@ -7,13 +8,16 @@
 
 - Review priorities
 
-   - Organization supporter (new)
+   - **Organization supporter (new)** - _YES, start working on this_
       - a person can be an "Organization supporter".  They are paying kr to support SHF but do not have the organizational rights that a _member_ has
       - will need to work with SHF board members to figure out the details
           - need to define what information they can / cannot access
           - what notifications (alerts) should they get?
           - what 'landing page' do they have?  what custom (new) Organizational Supporter pages should there be on the webiste
           - is there an image / badge they can display on their webpages?
+
+   - Voov:  Nothing for us right now.  This is still being worked on ("Voov" folks, etc.).  
+
    - Member "warned" status:  We will wait for more direction from the board.  (They can use the notes below)
       - Current bylaws:  (1) Get a warning, then possibly (2) removed
         - Get a Warning (in "warned" status?)
@@ -45,9 +49,6 @@
       - "Under review" (Paused?, etc.) [Not in the bylaws, so no need to implement]
 
       
-   - Voov
-
-
 
 
 
