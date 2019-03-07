@@ -14,7 +14,22 @@
           - what notifications (alerts) should they get?
           - what 'landing page' do they have?  what custom (new) Organizational Supporter pages should there be on the webiste
           - is there an image / badge they can display on their webpages?
-   - Member status: "Under review" (Paused?, etc.)
+   - Member status: 
+      - Current bylaws:  (1) Get a warning, then possibly (2) removed
+        - Get a Warning
+           - perhaps they need to upload a document to show that they've "done something" to improve their status
+           - then this document is reviewed, and either
+              - approved: they are no longer in warning status
+              - not approved: they are still in 'warning' status
+
+        - Removed:
+           - Do we need to be able to document _why_ they were removed/no longer a member
+           - should they get an email?
+
+
+      - "Under review" (Paused?, etc.) [Not in the bylaws, so no need to implement]
+
+      
    - Voov
 
 
