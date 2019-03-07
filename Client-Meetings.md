@@ -16,7 +16,8 @@
           - is there an image / badge they can display on their webpages?
    - Member status: 
       - Current bylaws:  (1) Get a warning, then possibly (2) removed
-        - Get a Warning
+        - Get a Warning (in "warned" status?)
+           - they are not 'visible' on the site (to the public)
            - perhaps they need to upload a document to show that they've "done something" to improve their status
            - then this document is reviewed, and either
               - approved: they are no longer in warning status
@@ -25,6 +26,19 @@
         - Removed:
            - Do we need to be able to document _why_ they were removed/no longer a member
            - should they get an email?
+           - If they re-apply, do we need to look up to see the old information so that we can see the past history?  Just know that they have re-applied?
+              - how to coordinate this with GDPR? Has to be "reasonable" with how you are using the information.  Includes digital _and_ non-digital
+              - ex:  if they never paid an old invoice, and they re-apply, how to "know" that they have been banned/removed in the past?
+
+              - maybe we'll just see that (1) they have been a member in the past based on the **Org Nummer** and their last membership status and the date of that last status
+
+
+         - GDPR is about **private persons**  but _not companies_
+            - so we can keep information about _companies_  (what if the organization number = a personal number?  If you _intention_ is that SHF is working with the company, then _probably_ OK.)
+
+
+           
+      - Legal:  the association is "open" so a person cannot be "banned" for a 'long' time (e.g. > 1 year).     
 
 
       - "Under review" (Paused?, etc.) [Not in the bylaws, so no need to implement]
