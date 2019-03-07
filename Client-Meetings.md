@@ -1,3 +1,20 @@
+## Thursday, 7 March, 2019:
+
+- Status
+  - meta information:  meta tags, schema tags, we have a "baseline" for search ranking
+     - this part of 'outward facing'
+
+
+- Review priorities
+
+   - Organization supporter
+   - "review membership" (pause, etc.)
+   - Voov
+
+
+
+
+
 ## Thursday, 7 February, 2019:  Notes
 
 Jenny, Susanna, Patrick, Ashley
