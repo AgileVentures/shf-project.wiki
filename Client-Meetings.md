@@ -9,6 +9,7 @@
 
    - Organization supporter (new)
       - a person can be an "Organization supporter".  They are paying kr to support SHF but do not have the organizational rights that a _member_ has
+      - will need to work with SHF board members to figure out the details
           - need to define what information they can / cannot access
           - what notifications (alerts) should they get?
           - what 'landing page' do they have?  what custom (new) Organizational Supporter pages should there be on the webiste
