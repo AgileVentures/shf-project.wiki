@@ -14,7 +14,7 @@
           - what notifications (alerts) should they get?
           - what 'landing page' do they have?  what custom (new) Organizational Supporter pages should there be on the webiste
           - is there an image / badge they can display on their webpages?
-   - Member status: 
+   - Member "warned" status:  We will wait for more direction from the board.  (They can use the notes below)
       - Current bylaws:  (1) Get a warning, then possibly (2) removed
         - Get a Warning (in "warned" status?)
            - they are not 'visible' on the site (to the public)
