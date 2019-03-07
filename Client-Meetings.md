@@ -2,13 +2,13 @@
 
 - Status
   - meta information:  meta tags, schema tags, we have a "baseline" for search ranking
-     - this part of 'outward facing'
+     - 'outward facing' functionality
 
 
 - Review priorities
 
    - Organization supporter
-   - "review membership" (pause, etc.)
+   - Member status: "Under review" (Paused?, etc.)
    - Voov
 
 
