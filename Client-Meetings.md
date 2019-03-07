@@ -32,6 +32,7 @@
 
               - maybe we'll just see that (1) they have been a member in the past based on the **Org Nummer** and their last membership status and the date of that last status
 
+            - What about the money paid?  Is any of this returned?  Or forfeited?  (the board reserves the right to handle this on a case-by-case basis) 
 
          - GDPR is about **private persons**  but _not companies_
             - so we can keep information about _companies_  (what if the organization number = a personal number?  If you _intention_ is that SHF is working with the company, then _probably_ OK.)
