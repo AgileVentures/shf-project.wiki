@@ -1,3 +1,22 @@
+## Agenda for 18 Mar, 2019
+
+### 1. Scrum
+
+### 2. Parking lot items
+
+1. NewLook design (PR # )
+   - All tests are passing
+   - what "review" needs to be done?  
+     - Code?
+     -  UI?  What parts are not being displayed correctly?  or incomplete?  Different platforms?
+   - Can we address HoundCI issues in another PR so that we can get this deployed quickly?
+
+2. "Organization Supporter" - new Wiki page to track design and discussion:
+[Organization-Supporter: a Membership type](https://github.com/AgileVentures/shf-project/wiki/Organization-Supporter:---a-Membership-type)
+
+
+---
+
 ## Agenda for 25 February, 2019
 
 ### 1. Scrum
