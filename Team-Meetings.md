@@ -4,6 +4,10 @@
 
 ### 2. Parking lot items
 
+1. Alert bug:  PR needs review.
+   - we will keep getting the error every day until a fix is deployed
+  
+
 1. NewLook design (PR # )
    - All tests are passing
    - what "review" needs to be done?  
