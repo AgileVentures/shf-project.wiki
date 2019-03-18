@@ -5,7 +5,7 @@
 ### 2. Parking lot items
 
 1. Alert bug:  PR needs review.
-   - we will keep getting the error every day until a fix is deployed
+   - we will keep getting the error every day until a fix is deployed.  Not a big deal for users (they don't see the errors) except people are not getting reminder emails (alerts) that they need to submit their documentation.
   
 
 1. NewLook design (PR # )
