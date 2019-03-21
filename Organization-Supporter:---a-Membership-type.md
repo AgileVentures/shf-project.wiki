@@ -4,13 +4,13 @@
 
 > A membership 
 
-## Why? (Motivation)
+## Why? (Motivation / What Organizational need does this satisfy?)
 
 ## Open Questions
-[] Will they have a member profile page?
-[] Will they be 'found' by the public when searching for SHF members?  
-[] Will they be able to use the logo on their personal pages?
-[] 
+- [ ] Will they have a member profile page?
+- [ ] Will they be 'found' by the public when searching for SHF members?  
+- [ ] Will they be able to use the logo on their personal pages?
+
 
 ## Membership Rights and Privileges
 What rights does this membership come with?
