@@ -1,3 +1,22 @@
+## Agenda for 25 Mar, 2019
+
+### 1. Scrum
+
+### 2. Parking lot items
+
+1. System admin items:
+ - password
+ - accounts
+ - update packages (requires a reboot)
+
+### 3. Deploy today
+
+
+
+
+---
+
+
 ## Agenda for 18 Mar, 2019
 
 ### 1. Scrum
