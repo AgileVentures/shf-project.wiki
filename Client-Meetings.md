@@ -1,3 +1,90 @@
+## Thursday, 17 May, 2019
+  Susanna, Jenny, Ashley
+
+- City search:  Have feedback from members via Susanna
+
+- Priorities: Are we working on the right things? Yes, we're still generally aligned.  See below for specifics.
+
+- Review:  what we've been working on (mostly internal things: refining what we've learned about the models, handling more errors, server health, etc.)
+
+
+### 1.  Members want to be able to add "subcategories" to their company pages so that/ with the goals
+- visitors can search using those subcategories to further refine what they're looking for
+   - on both the landing page (companies #index) 
+      - As a visitor, give me a list of keywords I can search with.  Often I don't care if they are "categories" or "subcategories" because I'm just interesting in using words that seem to be of interest to me.  (SHF definition of "categories" and "subcategories" isn't always going to align with what they're thinking)
+         - so need to present them with all possible terms/keywords to use
+         - maybe also with a category + sub-category organization? 
+			
+   - and via Google (interwebs) searching
+		
+- helps SHF members (companies) to define/describe what they do
+   "Subcategory" of the main business_categories 
+   Ex: "nosework"  (and "nose work" etc.)
+	
+
+#### Subcategories
+   - in the same way that YouTube uses them
+	
+   We don't know enough about what words either visitors will use to search or what members want to use to describe their businesses, so we need to let the first develop organically
+   
+   - then later we can review them and create more standardized lists 
+	
+- Technically:
+   - this is 1 "tag list" as the 'acts-as-taggable-on' gem defines it (other gems may use other terminology; a.k.a. a 'vocabulary')
+   - will likely use the same technical parts to implement Voov features  (but a different 'vocabulary' / 'tag list' obv.  So implement with other future uses in mind
+	
+Categories and SubCategories ( = 'keywords') **need to be more prominent on the Company pages**
+
+- will expand this same idea to Member profiles later.  (members can describe their specific areas with these same 'keywords'  
+   - But Companies are first; most SHF companies are 1 person.  But this is changing: 
+   - seeing a trend of more and more Companies with more than 1 person
+
+### 2. How to motivate SHF members to (1) login more often and (2) put content on their Company page?
+- to log in more often, we have to provide them with good reasons to want to log in: we have to provide them with information they want
+   - Provide value with their Welcome page (what they see after logging in)
+   - Must change with some frequency so that they need to log in to get the new info (= SHF organization activity feed)
+      - Date of most recent Board meeting and how to get more info about it
+      - Info about Working groups:  
+         - recent activity
+         - Description and who to contact to be involved/ask questions
+            - lets people know these workgroups exist and what's happening with each
+            - helps workgroups gain members (really needed!)
+   - How much of this duplicates what is in the Facebook page?  Is this a problem?
+         - yes, some (most?) might duplicate.  Won't worry about this now
+         - future: will need a way for SHF admin/person to enter info once and have it post to _both_ Facebook and the SHF site
+			
+- Gamify logging in?
+- Reward them for logging in?
+   - Jenny: send out a short "Thanks for loggin in!" or "Thanks for updating your company information" email   "And by the way, ...dont' forget to keep your company page updated! It helps improve your google searchability/ ability to be found by more people searching the web..."
+      - goals: short. Acknowledge ( = subtle reward). Also remind them the value of it
+      - Will this become just 1 more email cluttering up their inbox? perhaps
+         - mitigate this by making the subject line clear so that they can quickly delete future emails of this type (manually or with rules)
+
+### 3. Ability to show the recent Instagram posts on a Company page
+- need to be able to connect social media accounts on Company pages (and later member profile pages)
+- Most are using InstaGram, so that's the right priority  
+   - recent facebook posts?  tweets?  etc?
+- need disclaimer text ("not sanctioned by SHF" since it is appearing on the SHF site)
+- draw in visitors = value for SHF members
+- Show the most recent Instagram photos on the member Welcome page?  ( = what SHF members have been doing)
+   - value = connects members to each other (show them what others are doing)
+   - subtly motivates each member/company to also provide info via their Company page (connect it to their social media account(s), etc.)
+- Technically, connecting and getting info via Facebook & Instragram have same basic underpinnings (both are owned by Facebook; technical overlap)
+
+### 4. Business templates for members: documents they can download
+- Value for SHF members = easy to use documents they can use for their business
+   - = value of membership
+- Ex: templates for dog care business or training events,
+- ex. business documents or for clients
+- use the same technical infrastructure as was uses for SHF Board Meeting Minutes ? (probably!)
+	
+	
+
+
+---
+---
+
+
 ## Thursday, 7 March, 2019:
    Susanna, Jenny, Rodrigo, Patrick, Ashley
 
