@@ -6,12 +6,20 @@ Failure/Error: self.class.connection.execute("SELECT nextval('membership_number_
        PG::UndefinedTable: ERROR:  relation "membership_number_seq" does not exist
        LINE 1: SELECT nextval('membership_number_seq')
 ```
-This is typically due to the schema not being up to date in the test DB.  To fix:
+This can happen if the database is not being loaded from **db/structure.sql**
 
-1. Update the `schema.rb` file:
+## To fix:
+Ensure that both your development and test environments are dumping and loading **structure.sql** _instead of using schema.rb_.
+You do that by setting `config.active_record.schema_format = :sql` in your environment config files:
+- config/environments/development.rb
+- config/environments/test.rb
 
-> bundle exec rails db:schema:dump
+The default for `config.active_record.schema_format` is `:ruby`  which will use schema.db for `db dump` and `db load.`
 
-2. Update the schema in the test DB:
 
-> bundle exec rails db:test:prepare
+## Details: UML activity diagram of what happens during db:test:prepare
+
+Here's a detailed UML activity diagram (flowchart) that shows what happens during `db:test:prepare`.  This diagram starts with the SHF task `db_prep` which eventually calls `db:test:prepare`
+
+
+
