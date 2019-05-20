@@ -22,4 +22,5 @@ The default for `config.active_record.schema_format` is `:ruby`  which will use 
 Here's a detailed UML activity diagram (flowchart) that shows what happens during `db:test:prepare`.  This diagram starts with the SHF task `db_prep` which eventually calls `db:test:prepare`
 
 
+[[https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/shf-db-prep--activity.png]]
 
