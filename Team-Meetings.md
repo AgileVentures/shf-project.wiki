@@ -1,3 +1,49 @@
+## Agenda for 13 June, 2019
+
+### 1. Scrum
+
+### 2. Parking lot items
+
+- User problem:
+   
+   A user said she _had_ uploaded 2 files for her application, but she received an email that said she did not have any uploaded files
+   We checked Mailgun logs - she got an acknowledgement email at 9:51am (her local time)
+
+   Looks like it was a matter of timing when the application was submitted, acknowledgement email sent, and then files uploaded:
+
+   1. she submitted her application with no files uploaded
+   2. acknowledgment email sent, and said that no files were uploaded
+   3. she uploaded her 2 files
+   4. she checked her email
+
+  **Need to add text to the acknowledgment email** saying something like "if you have uploaded emails since this email was sent, ... nevermind about 'none being uploaded'"
+     
+
+- business templates:  
+
+  Patrick Q: what do we need to do?
+  Susanna: just need to change text to make this work (change text from 'upload meeting minutes')
+
+  Do we have any PDFs to put into there? ("business templates/files")?
+    nope.  Hence none of the words have been changed.
+
+  We do need to change the words in the cucumber features:
+   
+- showing recent instaGram activity
+  - discussion about what this might look like, how it might work
+
+
+
+### 3. Deploy today
+We deployed (after getting through a little confusion by Ashley)
+
+Ran the task:  `shf:one_time:format_city_names` to correct city names that had poorly formatted/inconsistent entries.
+
+- We learned that if you're logged into the production system as a user other than deploy, you are not able to run/execute the same gems, etc -- which will cause an error if you try to run a rake file or even run rails!
+
+
+---
+
 ## Agenda for 25 Mar, 2019
 
 ### 1. Scrum
