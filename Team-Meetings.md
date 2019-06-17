@@ -10,6 +10,14 @@
 2. Backups: How many to keep?  [Ashley | Patrick]
    - `current.tar` is everything under `/app` which includes both code and data (`/public` attachments)
 
+       -  `/docs` = our notes, including images, etc. for this (GitHub) wiki.    Should only keep 1 copy of this?
+       - `/spec/fixtures` is BIG
+
+       - should review to see if there are other directories that we 
+
+
+   - `du -h` = disk usage [-h = human readable, to show kB, etc.] 
+
 
 ### 3. PT/PR reviews
 
