@@ -6,6 +6,21 @@
 ### 2. Parking lot items
 
 1. AWS credentials [Ashley]
+   
+
+
+2. emails
+   1. emails:
+      - admin@sveriges  = system administration (e.g. disk space), technical support (customer questions about how the app works; something is broken, etc.)
+         currently = Susanna
+
+      - info@  = **the public email**; where the public (including members) can ask questions about SHF (the organization) or _anything._  
+         currently = Jenny
+
+      - medlem@ (membership)  = specific questions about membership (for SHF members, applicants)
+         - used as the `reply_to:`  email in some emails are sent out
+         currently = Susanna
+
 
 2. Backups: How many to keep?  [Ashley | Patrick]
    - `current.tar` is everything under `/app` which includes both code and data (`/public` attachments)
