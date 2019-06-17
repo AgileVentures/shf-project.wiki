@@ -1,3 +1,25 @@
+
+## Agenda for 17 June 2019
+
+### 1. Scrum
+
+### 2. Parking lot items
+
+1. AWS credentials [Ashley]
+
+2. Backups: How many to keep?  [Ashley | Patrick]
+   - `current.tar` is everything under `/app` which includes both code and data (`/public` attachments)
+
+
+### 3. PT/PR reviews
+
+
+### 4. Blockers?
+
+
+
+---
+
 ## Agenda for 13 June, 2019
 
 ### 1. Scrum
