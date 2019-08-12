@@ -1,4 +1,28 @@
+## Agenda for 12 Aug 2019
+Patrick, Herman Lule, Ashley
 
+### 1. Scrum
+
+### 2. Parking lot items
+(none)
+
+### 3. PT/PR reviews
+
+- Ashley will have more for [PR #686 - Capistrano One Time Tasks](https://github.com/AgileVentures/shf-project/pull/686):  How to incorporate the one-time tasks that we have already manually run.  
+
+- Patrick will create a wiki page for Business Categories & Subcategories to capture open questions, especially about the related business processes.  (Ex: Review process(es) that might need to happen if/when a member adds a new subcategory to their company.)
+
+   - Subcategory abilities for different roles:  admins, members, users, visitors
+   - Phase 1 might be very limited abilities; later phases more involved (esp. if SHF business processes need to be defined/changed/approved)
+
+
+- Herman will start on [Link Categories to Categories Show for the ADMIN](https://www.pivotaltracker.com/story/show/164983459). Fits in with the work we (Patrick) are doing to add functionality and value to BusinessCategories (Will also be a good intro to [Pundit](https://github.com/varvet/pundit)).  Ashley will help.
+
+
+### 4. Blockers?
+
+
+---
 ## Agenda for 17 June 2019
 
 ### 1. Scrum
@@ -7,7 +31,6 @@
 
 1. AWS credentials [Ashley]
    
-
 
 2. emails
    1. emails:
