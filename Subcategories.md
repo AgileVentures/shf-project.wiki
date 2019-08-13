@@ -16,11 +16,11 @@ The admin can manage subcategories (create, edit, delete).  No other role can do
 
 A member can _see_ subcategories associated with their business categories.  A member can propose that one or more subcategories be added to their application.  Associated with this request, the member can upload supporting documents.  Each proposed to-be-added subcategory is now associated with the member's application. Each such subcategory also is assigned a status indicating that it is under review (note: probably also need to change the status of the _application_ as well).  This then initiates a review cycle.
 
-The admin reviews the requested application changes, and this review looks much like the initial review cycle (admin can approve, reject, request additional info, etc.).  After the admin reviews each proposed subcategory, the subcategory status is changed accordingly (accepted, reject).  After all proposed subcategories have been reviewed, the application status (if change in prior step) is changed back to _accepted_.
+The admin reviews the requested application changes, and this review looks much like the initial review cycle (admin can approve, reject, request additional info, etc.).  After the admin reviews each proposed subcategory, the subcategory status is changed accordingly (accepted, reject).  After all proposed subcategories have been reviewed, the application status (if changed in prior step) is changed back to _accepted_.
 
-The added subcategories now show up on the member's company(s) page.
+The added subcategories now show up on the member's company page.
 
-Those subcategories also become part of the meta data seen by search engines, and thus help possible customers find the company.
+Those subcategories also become part of the metadata seen by search engines, and thus help possible customers find the company.
 
 NOTE: this stuff is difficult to write at the correct level - in the above, I may be getting too much into implementation detail. On the other hand, things like entity status as described are admin-visible items, and also drive the logic paths, so one can argue that this kind of detail needs to be specified in the narrative.
 
