@@ -12,7 +12,7 @@ It might also be useful to think about a phased implementation.  For instance, p
 
 ### Phase 1 description (example narrative)
 
-The admin can manage subcategories (created, edit, delete).  No other role can do so.
+The admin can manage subcategories (create, edit, delete).  No other role can do so.
 
 A member can _see_ subcategories associated with their business categories.  A member can propose that one or more subcategories be added to their application.  Associated with this request, the member can upload supporting documents.  Each proposed to-be-added subcategory is now associated with the member's application. Each such subcategory also is assigned a status indicating that it is under review (note: probably also need to change the status of the _application_ as well).  This then initiates a review cycle.
 
