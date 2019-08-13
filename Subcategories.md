@@ -18,4 +18,10 @@ A member can _see_ subcategories associated with their business categories.  A m
 
 The admin reviews the requested application changes, and this review looks much like the initial review cycle (admin can approve, reject, request additional info, etc.).  After the admin review each proposed subcategory, the subcategory status is changed accordingly (accepted, reject).  After all proposed subcategories have been reviewed, the application status (if change in prior step) is changed back to _accepted_.
 
+The added subcategories now show up on the member's company(s) page.
+
+Those subcategories also become part of the meta data seen by search engines, and thus help possible customers find the company.
+
 NOTE: this stuff is difficult to write at the correct level - in the above, I may be getting too much into implementation detail. On the other hand, things like entity status as described are admin-visible items, and also drive the logic paths, so one can argue that this kind of detail needs to be specified in the narrative.
+
+NOTE: phase 1 (as described - which of course is _just_ an example) is too big for one release, so it, in turn, would be broken up into sub phased releases.
