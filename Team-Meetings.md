@@ -1,3 +1,24 @@
+## Agenda for 22 Aug 2019
+
+
+### 1. Scrum
+
+### 2. Parking lot items
+
+- [Ashley] We need to regularly view the Google Analytics information for the site as a whole and also for the Company Pages.
+   1. Manually  view and review the information.  (ex: First developer meeting each month?)  Susanna would need to get that info from Google Analytics page and share it (print -> pdf or something?) 
+   2. Next step is to automate it: Get info from Google Analytics to (1) show to the admin, and then (2) use to show value to members. (e.g. showing if their company page is being viewed more/less this [quarter/month] ?)  Seems like a _possible_ next path 
+
+
+### 3. PT/PR reviews
+
+
+### 4. Blockers?
+
+
+---
+
+
 ## Agenda for 12 Aug 2019
 Patrick, Herman Lule, Ashley
 
