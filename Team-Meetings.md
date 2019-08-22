@@ -1,5 +1,5 @@
 ## Agenda for 22 Aug 2019
-
+Rodrigo, Herman, Susanna, Ashley
 
 ### 1. Scrum
 
@@ -13,12 +13,21 @@
     Rodrigo:  **be sure to identify the _business objectives_.**  Don't get lost in all of the possible numbers and analytics.  Insights... rankings.. how do they work within the site page rankings? How does it reflect on individual companies (they may change their pages and have their own impact(s) etc.
     **GTM** = Google Tag Manager (more than page views, bounce, etc.)  Enhances ability to track an **_event_** on a page.  (could even have a template for each business page).  Allows you to track separate events (our SHF site vs. the objectives of an individual company/business).  
 
+  - opened a PT story as a place to collect more ideas about this: [Ideas about tracking use of this site](https://www.pivotaltracker.com/story/show/168062028)   _Yes the task/story needs a better title._
+
 
 
 ### 3. PT/PR reviews
+  [#164983459 Link categories to categories show #706]() - merged!  🎉 
+
+  [[WIP] #164878049 Disable contextmenu on H mark image #707](https://github.com/AgileVentures/shf-project/pull/707)
+  - both Herman Lule and Rodrigo had good ideas for improving the UI.  Ideas noted in the PR
+  - PT story: [review how/when H-markt image is generated](https://www.pivotaltracker.com/story/show/168061360) need to discuss when/how the image is created.  (needs to be created as 1 flat image; etc.) 
 
 
-### 4. Blockers?
+
+### 4. Blockers?  
+(none)
 
 
 ---
