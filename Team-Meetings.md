@@ -6,8 +6,13 @@
 ### 2. Parking lot items
 
 - [Ashley] We need to regularly view the Google Analytics information for the site as a whole and also for the Company Pages.
-   1. Manually  view and review the information.  (ex: First developer meeting each month?)  Susanna would need to get that info from Google Analytics page and share it (print -> pdf or something?) 
+   1. Manually view and review the information.  (ex: First developer meeting each month?)  Susanna would need to get that info from Google Analytics page and share it (print -> pdf or something?) 
    2. Next step is to automate it: Get info from Google Analytics to (1) show to the admin, and then (2) use to show value to members. (e.g. showing if their company page is being viewed more/less this [quarter/month] ?)  Seems like a _possible_ next path 
+
+  Discussion:
+    Rodrigo:  **be sure to identify the _business objectives_.**  Don't get lost in all of the possible numbers and analytics.  Insights... rankings.. how do they work within the site page rankings? How does it reflect on individual companies (they may change their pages and have their own impact(s) etc.
+    **GTM** = Google Tag Manager (more than page views, bounce, etc.)  Enhances ability to track an **_event_** on a page.  (could even have a template for each business page).  Allows you to track separate events (our SHF site vs. the objectives of an individual company/business).  
+
 
 
 ### 3. PT/PR reviews
