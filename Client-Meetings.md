@@ -9,6 +9,8 @@
 
 - initial thoughts on the wiki page: https://github.com/AgileVentures/shf-project/wiki/Subcategories
 
+- one way it might look = https://github.com/AgileVentures/shf-project/pull/703
+
 
 
 ---
