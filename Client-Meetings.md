@@ -1,3 +1,15 @@
+## Thursday, 5 Sept, 2019
+
+- Short Review of what we've been working on
+
+
+1. Categories and Subcategories
+
+
+
+---
+
+
 ## Thursday, 17 May, 2019
   Susanna, Jenny, Ashley
 
