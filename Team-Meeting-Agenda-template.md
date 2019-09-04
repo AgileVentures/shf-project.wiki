@@ -6,6 +6,8 @@ _This is a basic agenda for our team meetings.  You can copy this into meeting n
 _Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
 
 
+**Next client meeting scheduled: xxxxx**
+
 **Top Priorities:**
 - 
 - 
