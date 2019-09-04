@@ -3,7 +3,11 @@
 - Short Review of what we've been working on
 
 
-1. Categories and Subcategories
+### 1. Categories and Subcategories
+
+- notes from the May meeting below
+
+- initial thoughts on the wiki page: https://github.com/AgileVentures/shf-project/wiki/Subcategories
 
 
 
