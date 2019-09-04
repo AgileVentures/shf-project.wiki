@@ -1,7 +1,7 @@
 _This is a basic agenda for our team meetings.  You can copy this into meeting notes and then fill out the date and sprint number as needed._
 
 
-## Agenda for dd Month, 2018 (sprint nn)  
+## Agenda for dd Month, 2019 (sprint nn)  
  
 _Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
 
