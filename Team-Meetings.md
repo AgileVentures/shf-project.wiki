@@ -1,3 +1,25 @@
+## Agenda for 5 Sept 2019
+
+### 1. Scrum
+
+### 2. Parking lot items
+- [Ashley] Need to clean up and revamp our PT stories
+
+- Will meet with SHF Board member Jenny.  Main agenda topic = Subcategories
+
+
+### 3. PT/PR reviews
+- Current Sprint
+- Backlog
+- Icebox:  newly added
+
+
+### 4. Blockers?  
+
+
+
+
+---
 ## Agenda for 22 Aug 2019
 Rodrigo, Herman, Susanna, Ashley
 
