@@ -1,22 +1,60 @@
-## Agenda for 5 Sept 2019
+## Agenda for 5 September, 2019 (sprint nn)  
+ 
+_Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
+
+
+
+**Next client meeting scheduled: today at 18:00 UTC**
+- Will meet with SHF Board member Jenny.  Main agenda topic = Subcategories
+
+**Top Priorities:**
+- Subcategories 
+- Analytics information (SEO)
+ 
 
 ### 1. Scrum
 
 ### 2. Parking lot items
-- [Ashley] Need to clean up and revamp our PT stories
+- [Ashley] I'd like to do a slight revision of Github PR template: make the sections bold and a little larger.  I've been doing this manually with my PRs. Can we try it and then adjust based on feedback?
 
-- Will meet with SHF Board member Jenny.  Main agenda topic = Subcategories
-
-
-### 3. PT/PR reviews
-- Current Sprint
-- Backlog
-- Icebox:  newly added
+- [Ashley] Need to clean up and revamp our PT stories. Set another time to discuss?
 
 
-### 4. Blockers?  
+### 3. PT Stories
+
+#### 3 a. Current Sprint Work: Review current stories/chores/bugs being worked on
+_Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
+
+#### 3 b. Backlog: priorities and order ok?  points assigned?
+
+#### 3 c. Icebox:
+- review any newly added items:  person that added them should give a brief explanation and answer questions
 
 
+#### Any BLOCKERs?
+
+#### Any pair programming that would be helpful?
+
+### 4. Code Quality: Reviewing, Refactoring, technical debt
+
+#### Review the most recent RubyCritic report of the `develop` branch and of the *deployed code*
+
+- What needs to be specifically reviewed and refactored?
+
+
+- Status of current refactoring work
+
+
+### 5. Upcoming or Needed Client Discussions
+- Is the next needed discussion scheduled and confirmed with the client?
+   - agenda / notes ready?
+   - Ready with client demo(s)?
+
+- topics that need discussion with the client:
+
+
+
+### 6. Other items
 
 
 ---
