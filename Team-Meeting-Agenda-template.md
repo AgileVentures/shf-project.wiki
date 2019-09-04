@@ -17,20 +17,22 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 
 [YourName]  description of what you want to talk about, issue to raise or address, or something that doesn't quite fit into one of the other agenda categories/items
 
+### 3. PT Stories
 
-### 3. Review finished/delivered stories/chores/bugs**
+#### 3 a. Current Sprint Work: Review current stories/chores/bugs being worked on
 _Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
 
+#### 3 b. Backlog: priorities and order ok?  points assigned?
 
-
-### 4. Current Sprint Work: Review outstanding stories/chores/bugs
+#### 3 c. Icebox:
+- review any newly added items:  person that added them should give a brief explanation and answer questions
 
 
 #### Any BLOCKERs?
 
 #### Any pair programming that would be helpful?
 
-### 5. Code Quality: Reviewing, Refactoring, technical debt
+### 4. Code Quality: Reviewing, Refactoring, technical debt
 
 #### Review the most recent RubyCritic report of the `develop` branch and of the *deployed code*
 
@@ -40,10 +42,16 @@ _Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team ag
 - Status of current refactoring work
 
 
-### 6. Ready with client demo(s)?
+### 5. Upcoming or Needed Client Discussions
+- Is the next needed discussion scheduled and confirmed with the client?
+   - agenda / notes ready?
+   - Ready with client demo(s)?
+
+- topics that need discussion with the client:
 
 
-### 7. Other items
+
+### 6. Other items
 
 ---
 
