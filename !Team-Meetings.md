@@ -17,7 +17,7 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 ### 2. Parking lot items
 - [Ashley] I'd like to do a slight revision of Github PR template: make the sections bold and a little larger.  I've been doing this manually with my PRs. Can we try it and then adjust based on feedback?
 
-- [Ashley] Need to clean up and revamp our PT stories. Set another time to discuss?
+- [Ashley] Need to clean up and revamp our PT stories. Set another time to discuss?  See the new PT story: [Improve our PT stories](https://www.pivotaltracker.com/story/show/168299448)
 
 
 ### 3. PT Stories
