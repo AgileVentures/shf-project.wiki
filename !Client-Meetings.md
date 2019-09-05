@@ -11,6 +11,57 @@
 
 - one way it might look = https://github.com/AgileVentures/shf-project/pull/703
 
+## Meeting Notes:
+- agree on definition of 'subcategory'
+- agree that we'll only have 1 level of subcategory (no "sub-subcategories")
+
+### Building, Maintaining, Using Subcategories:
+What are the "user narratives" (use cases)
+ - by the organization, by admins, members, users, visitors
+
+- Ex: Patrick's _example_ narrative
+  Only admins can manage subcategories
+
+  - A member can see subcategories
+
+  - A member 'applies' for a subcategory
+    - review process 
+
+  - Member is approved for a subcategory
+    - subcategory shows up on the company page
+    - subcategory shows up on the member's page
+
+
+### Jenny:
+- *Categories* need approval, but _subcategories_ do not.
+
+only admins create/edit/maintain subcategories
+  value = keeps members/companies from claiming a subcategory that might be copyrighted/proprietary or otherwise not "valid"
+
+
+**Use Case:**
+- if SHF (as an organization) determines that a there is a need for a subcategory that is proprietary/copyrighted/trademarked, then that can be addressed
+  - would need to show the trademark/copyright mark
+  - members with this subcategory _would_ need to be approved
+
+
+**Use Case:**
+- member proposes a subcategory (-ies)
+
+**Use Case:**
+- we review the search terms being used; they might suggest subcategories we should add
+
+
+### Misc:
+
+value = members show what they specialize in.
+value = helps visitors search and find more exactly what they want
+
+## Examples of subcategories
+1. skills
+2. business offering
+
+dog parkor, nosework
 
 
 ---
