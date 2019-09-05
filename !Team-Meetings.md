@@ -25,6 +25,16 @@ _Note items for discussion and put them in the "parking lot". That way we won't 
 #### 3 a. Current Sprint Work: Review current stories/chores/bugs being worked on
 _Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
 
+- H-markt/Proof of membership context menu
+
+  - Need to have 3 actions as buttons and context menu:  download, copy url, view
+  - style suggestion
+  - Patrick's note about extraneous text in the generated (download) image
+
+  - some discussion of when to generate the image (discussion for later PR)
+
+
+
 #### 3 b. Backlog: priorities and order ok?  points assigned?
 
 #### 3 c. Icebox:
