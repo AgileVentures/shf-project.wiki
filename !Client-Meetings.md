@@ -47,6 +47,7 @@ only admins create/edit/maintain subcategories
 
 **Use Case:**
 - member proposes a subcategory (-ies)
+  - if this is active/ heavy enough, we could implement this in the system somehow  
 
 **Use Case:**
 - we review the search terms being used; they might suggest subcategories we should add
