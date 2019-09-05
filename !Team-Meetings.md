@@ -1,8 +1,6 @@
 ## Agenda for 5 September, 2019 (sprint nn)  
  
-_Note items for discussion and put them in the "parking lot". That way we won't forget about it and we'll be sure to go over it in the meeting. Put your name in there so we know whose idea it is._
-
-
+Basil, Herman,  Patrick, Susanna, Ashley
 
 **Next client meeting scheduled: today at 18:00 UTC**
 - Will meet with SHF Board member Jenny.  Main agenda topic = Subcategories
