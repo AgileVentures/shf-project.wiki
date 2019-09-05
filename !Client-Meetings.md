@@ -36,7 +36,14 @@ What are the "user narratives" (use cases)
 - *Categories* need approval, but _subcategories_ do not.
 
 only admins create/edit/maintain subcategories
+
+  value = keeps terms standardized
+
   value = keeps members/companies from claiming a subcategory that might be copyrighted/proprietary or otherwise not "valid"
+
+**Use Case 1: Admin creates/edits/maintains list of subcategories**
+ 
+**Use Case 2: Member selects subcategories from a list**
 
 
 **Use Case:**
@@ -46,11 +53,14 @@ only admins create/edit/maintain subcategories
 
 
 **Use Case:**
-- member proposes a subcategory (-ies)
+- member proposes a subcategory (-ies) by just emailing the admin
+   show text on the page on the list of subcategories with an email link
+
   - if this is active/ heavy enough, we could implement this in the system somehow  
 
 **Use Case:**
 - we review the search terms being used; they might suggest subcategories we should add
+
 
 
 ### Misc:
