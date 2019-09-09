@@ -12,16 +12,13 @@ It might also be useful to think about a phased implementation.  For instance, p
 
 **NOTE**: Updated with narrative for phase 1, after discussion with client rep Jenny and Thursday, September 5, 2019.
 
-### Phase 1 description (example narrative)
+### Phase 1 description
 
 The admin can manage subcategories (create, edit, delete).  No other role can do so.
 
 A member can _see_ subcategories associated with their approved business categories.  The member can then choose to select any of those categories - to be added to their list of offered business services.  The member can also remove any such subcategory later (presumably because the user decides not to offer that service anymore). There is no admin review or approval process needed for any of these actions.
 
-The added subcategories now show up on the member's company page.
+The added subcategories now show up on the member's company page.  These also are shown on the member's profile page.
 
 Those subcategories also become part of the metadata seen by search engines, and thus help possible customers find the company.
 
-NOTE: this stuff is difficult to write at the correct level - in the above, I may be getting too much into implementation detail. On the other hand, things like entity status as described are admin-visible items, and also drive the logic paths, so one can argue that this kind of detail needs to be specified in the narrative.
-
-NOTE: phase 1 (as described - which of course is _just_ an example) is too big for one release, so it, in turn, would be broken up into sub phased releases.
