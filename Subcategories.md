@@ -22,3 +22,18 @@ The added subcategories now show up on the member's company page.  These also ar
 
 Those subcategories also become part of the metadata seen by search engines, and thus help possible customers find the company.
 
+### Possible additional use cases:
+
+**Use Case** Admin creates/edits/maintains list of subcategories
+ 
+**Use Case** Member selects subcategories from a list
+
+
+**Use Case:**
+- if SHF (as an organization) determines that a there is a need for a subcategory that is proprietary/copyrighted/trademarked, then that can be addressed
+  - would need to show the trademark/copyright mark
+  - members with this subcategory _would_ need to be approved
+
+**Use Case:**
+- member proposes a subcategory (-ies) by just emailing the admin
+   show text on the page on the list of subcategories with an email link.  If the volume of this is significant, we can manage the process within the app.
