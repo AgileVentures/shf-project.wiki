@@ -10,13 +10,13 @@ Probably the best way to start is to create some user narratives here, which we 
 
 It might also be useful to think about a phased implementation.  For instance, phase 1 _could_ focus on an admin-centric set of processes.  Phase 2 could bring in more capabilities for a _member_ to perform limited management (such as create subcategories), etc.  Phase 3 could extend capabilities to a user (such as the ability to specific both categories _and_ subcategories in an application that has not yet been approved).
 
+**NOTE**: Updated with narrative for phase 1, after discussion with client rep Jenny and Thursday, September 5, 2019.
+
 ### Phase 1 description (example narrative)
 
 The admin can manage subcategories (create, edit, delete).  No other role can do so.
 
-A member can _see_ subcategories associated with their business categories.  A member can propose that one or more subcategories be added to their application.  Associated with this request, the member can upload supporting documents.  Each proposed to-be-added subcategory is now associated with the member's application. Each such subcategory also is assigned a status indicating that it is under review (note: probably also need to change the status of the _application_ as well).  This then initiates a review cycle.
-
-The admin reviews the requested application changes, and this review looks much like the initial review cycle (admin can approve, reject, request additional info, etc.).  After the admin reviews each proposed subcategory, the subcategory status is changed accordingly (accepted, reject).  After all proposed subcategories have been reviewed, the application status (if changed in prior step) is changed back to _accepted_.
+A member can _see_ subcategories associated with their approved business categories.  The member can then choose to select any of those categories - to be added to their list of offered business services.  The member can also remove any such subcategory later (presumably because the user decides not to offer that service anymore). There is no admin review or approval process needed for any of these actions.
 
 The added subcategories now show up on the member's company page.
 
