@@ -9,7 +9,8 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
 ### 1. Managing Membership Status
   - approving new members ✅ 
   - renewals 
-  - additional services provide by a member
+  - additional services provide by a member (new "parent" category)
+  - adding a subcategory (no SHF review required)
   - admin gets notified of lapsed memberships _(see email notifications below)_
   - members are reminded of their upcoming renewal
 
@@ -20,6 +21,7 @@ SHF must review documentation and approve
 
 ### 3. 'Supporting' Memberships
 Is for anyone or any organization that just wants to support SHF.  Is not for  active members. People who do not want to have a real company, or just want to support SHF can become supportive members.   
+   - 2019 Sept 9: is now priority #1
 
 
 ### 4. Email Notifications when status changes
