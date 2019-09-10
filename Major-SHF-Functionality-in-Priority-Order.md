@@ -6,6 +6,22 @@ We **should** periodically review this list to see if we are missing any major a
 
 We can use this to help us organize the user stories in PivotalTracker (we can label/tag/categorize the stories with these areas), and to help us define milestones (major tasks that usually span many weeks) and set priorities.
 
+- link with labels (e.g. epic labels, topic labels) in PivotalTracker (optional? )
+
+
+---
+
+## To Be Done:
+(priority list)
+
+- import events from WordPress
+
+
+## Done!
+(mostly organized by feature area)
+
+---
+
 ### 1. Managing Membership Status
   - approving new members ✅ 
   - renewals 
