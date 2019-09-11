@@ -13,78 +13,72 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
 
 ## To Be Done:
 (priority list)
+### 1. 'Supporting' Memberships
+Is for anyone or any organization that just wants to support SHF.  Is not for  active members. People who do not want to have a real company, or just want to support SHF can become supportive members.   
 
-- import events from WordPress
-
-
-## Done!
-(mostly organized by feature area)
-
----
-
-### 1. Managing Membership Status
+### 2. Managing Membership Status
   - approving new members ✅ 
   - renewals 
-  - additional services provide by a member (new "parent" category)
   - adding a subcategory (no SHF review required)
-  - admin gets notified of lapsed memberships _(see email notifications below)_
-  - members are reminded of their upcoming renewal
+  - admin gets notified of lapsed memberships _(see email notifications)_ ✅ 
+  - members are reminded of their upcoming renewal ✅ 
 
-### 2. Approving new categories for a Member
+### 3. Approving new (additional) categories for a Member
 SHF must review documentation and approve
   - admin gets notified when a member wants to add a new category so that the admin can review the documents and approve the additional category
     This is another approval process much like (or a part of) the membership approval process.
 
-### 3. 'Supporting' Memberships
-Is for anyone or any organization that just wants to support SHF.  Is not for  active members. People who do not want to have a real company, or just want to support SHF can become supportive members.   
-   - 2019 Sept 9: is now priority #1
 
 
-### 4. Email Notifications when status changes
-Get an email when something happens regarding membership: approved, rejected, for admins: status changes, etc.
-  - email to the user / member ✅ 
-  - email to the administrator(s) ✅ 
-
-### 5. Payment Processing
- - requires: security ✅ , email notifications working 
- - getting payments from members ✅
- - processing through a service ✅ 
- - depositing into a bank account ✅ 
- - refunds, changes, etc. ✅ 
-
-### 6. Proof of membership ✅
-- Downlodable image with personal photo
+### 4. Company-specific H-Branding Logo (link via URL, download a JPG) 
+- Downlodable image small size ✅
 - Printable a4-pdf
 - Both include link to company page
 - "broken" company link page (a company that isnt displayed anymore needs to show info about that and why)
 
-### 7. Company-specific H-Branding Logo (link via URL, download a JPG) ✅
-
-### 8. Events 
-  - Tie in to [DinKurs.se](https://dinkurs.se/?set_lang=sv) system to show upcoming member events to the public.
+### 5. Events 
+  - Tie in to [DinKurs.se](https://dinkurs.se/?set_lang=sv) system to show upcoming member events to the public. ✅
     - site visitors can search for events near them that SHF Members offer
-  - Fetch events from member's sites which are WordPress and WooCommerce
+  - Fetch events from member's WordPress sites with WooCommerce
+  - Build and edit events withing the SHF-system
 
 
-### 9. Member pages for the public
+### 6. Member pages for the public
   - email members that still do not have [complete company information.](https://github.com/AgileVentures/shf-project/wiki/SHF-Business-Goals,-Rules,-and-Decisions#when-theyre-considered-complete-or-not--and-what-complete-means)  "Complete" means they have chosen a region (even if the region is "Sverige" or "online" and there is a company name & the H-branding fee is paid.)
    If the company page is not complete, nothing is shown to the public.
 
-### 10. System Usability / Design 
-Layout, look & feel of the site.  Improvements, changes, etc.
-
-
-### 11. Members using the system
+### 7 Members using the system
 Users signing in, signing up
  - Sign in/up with Facebook/google
  - link to social media accounts; allow them to log in with userid/password from other systems (ex: Facebook, etc.)
 
-### 12. Miscellaneous (Uncategorized and Not Yet Prioritized)
+
+## Miscellaneous (Uncategorized and Not Yet Prioritized)
   - tag members with VOOV: Admin can see which members are willing to work with VOOV
   - search for members (by name)
   - Admin reports (reports that help the Admin work with users, members, companies)
   - Reports for the SHF Board (reports that help them understand their membership and the health and direction of SHF)
   - Member 'dashboard'
 
+
+
+## Done!
+(mostly organized by feature area)
+
+### Email Notifications when status changes  ✅
+Get an email when something happens regarding membership: approved, rejected, for admins: status changes, etc.
+  - email to the user / member ✅ 
+  - email to the administrator(s) ✅ 
+
+
+### Payment Processing ✅
+ - requires: security ✅ , email notifications working  ✅
+ - getting payments from members ✅
+ - processing through a service ✅ 
+ - depositing into a bank account ✅ 
+ - refunds, changes, etc. ✅ 
+
+### Proof of membership ✅
+- Downlodable image with personal photo
 
 
