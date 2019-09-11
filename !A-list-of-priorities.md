@@ -61,19 +61,19 @@ Users signing in, signing up
 ## Done!
 (mostly organized by feature area)
 
-** Email Notifications when status changes  ✅**
+**Email Notifications when status changes**
 Get an email when something happens regarding membership: approved, rejected, for admins: status changes, etc.
-  - email to the user / member ✅ 
-  - email to the administrator(s) ✅ 
+  - email to the user / member 
+  - email to the administrator(s) 
 
-** Payment Processing ✅**
- - requires: security ✅ , email notifications working  ✅
- - getting payments from members ✅
- - processing through a service ✅ 
- - depositing into a bank account ✅ 
- - refunds, changes, etc. ✅ 
+**Payment Processing**
+ - requires: security , email notifications working  
+ - getting payments from members 
+ - processing through a service 
+ - depositing into a bank account 
+ - refunds, changes, etc. 
 
-** Proof of membership ✅**
+**Proof of membership**
 - Downlodable image with personal photo
 
 
