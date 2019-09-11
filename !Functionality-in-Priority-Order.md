@@ -1,4 +1,4 @@
-# SHF Project Major Areas
+# Major Areas
 
 These are the areas covering the main functionality of the SHF system. They are priority order (most important at the top, least important at the bottom).  
 
@@ -8,8 +8,6 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
 
 - link with labels (e.g. epic labels, topic labels) in PivotalTracker (optional? )
 
-
----
 
 ## To Be Done:
 (priority list)
@@ -27,8 +25,6 @@ Is for anyone or any organization that just wants to support SHF.  Is not for  a
 SHF must review documentation and approve
   - admin gets notified when a member wants to add a new category so that the admin can review the documents and approve the additional category
     This is another approval process much like (or a part of) the membership approval process.
-
-
 
 ### 4. Company-specific H-Branding Logo (link via URL, download a JPG) 
 - Downlodable image small size ✅
@@ -65,20 +61,19 @@ Users signing in, signing up
 ## Done!
 (mostly organized by feature area)
 
-### Email Notifications when status changes  ✅
+** Email Notifications when status changes  ✅**
 Get an email when something happens regarding membership: approved, rejected, for admins: status changes, etc.
   - email to the user / member ✅ 
   - email to the administrator(s) ✅ 
 
-
-### Payment Processing ✅
+** Payment Processing ✅**
  - requires: security ✅ , email notifications working  ✅
  - getting payments from members ✅
  - processing through a service ✅ 
  - depositing into a bank account ✅ 
  - refunds, changes, etc. ✅ 
 
-### Proof of membership ✅
+** Proof of membership ✅**
 - Downlodable image with personal photo
 
 
