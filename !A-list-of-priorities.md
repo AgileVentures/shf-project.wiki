@@ -48,10 +48,12 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
 
 ### 2. Managing Membership Status
   - approving new members ✅ 
+  - sign the ethical guidelines (check a box to show that they agree to them)
   - renewals 
   - adding a subcategory (no SHF review required)
   - admin gets notified of lapsed memberships _(see email notifications)_ ✅ 
   - members are reminded of their upcoming renewal ✅ 
+
 
 ### 3. Approving new (additional) categories for a Member
 SHF must review documentation and approve
