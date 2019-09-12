@@ -18,7 +18,27 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
 **Organization goal:**  provide a membership for people that want to support SHF but do not want to be a 'regular' member.  (Ex: Perhaps they do not own a dog business)
 - also known as a "Supportive Membership"
 - Is for anyone or any organization that just wants to support SHF.  
-- Is not for  active members. People who do not want to have a real company, or just want to support SHF can become supportive members.   
+- Is not for  active members. People who do not want to have a real company, or just want to support SHF can become supportive members.
+- they will have access to a different set of pages in the site (a smaller, limited set of pages)
+- only get some of the discounts 
+   - need to show this on their welcome/landing page?  or on their membership page
+- different "membership badge" image.  Theirs will be called an "I support..." badge
+- yearly membership payment ( = same scheduling as a full member)
+- fee amount is the _same_ as a "full member" fee
+
+
+##### Implementation
+- a different user role
+
+
+### Questions/Issues:
+- "membership" is now a general term.  Do we need specific terms to refer to the different kinds of membership?
+   - is "Member" and "Supportive member" enough of a distinction?  Yes for SHF.
+   - seems clear enough for now.
+
+
+
+
 
 #### Status: Story(-ies) still being developed (SHF needs to clarify)
 
