@@ -6,13 +6,23 @@ We **should** periodically review this list to see if we are missing any major a
 
 We can use this to help us organize the user stories in PivotalTracker (we can label/tag/categorize the stories with these areas), and to help us define milestones (major tasks that usually span many weeks) and set priorities.
 
-- link with labels (e.g. epic labels, topic labels) in PivotalTracker (optional? )
+**Contents:**
+- [To Be Done](to-be-done)
+- [Done](#done)
 
+---
 
 ## To Be Done:
-(priority list)
+(in priority order)
 ### 1. 'Supporting' Memberships
-Is for anyone or any organization that just wants to support SHF.  Is not for  active members. People who do not want to have a real company, or just want to support SHF can become supportive members.   
+**Organization goal:**  provide a membership for people that want to support SHF but do not want to be a 'regular' member.  (Ex: Perhaps they do not own a dog business)
+- also known as a "Supportive Membership"
+- Is for anyone or any organization that just wants to support SHF.  
+- Is not for  active members. People who do not want to have a real company, or just want to support SHF can become supportive members.   
+
+#### Status: Story(-ies) still being developed (SHF needs to clarify)
+
+- Developers can provide open questions to prompt discussion and ideas
 
 ### 2. Managing Membership Status
   - approving new members ✅ 
