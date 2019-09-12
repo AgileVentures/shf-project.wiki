@@ -36,6 +36,8 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
    - is "Member" and "Supportive member" enough of a distinction?  Yes for SHF.
    - seems clear enough for now.
 
+- No approval process.  Anyone that pays automatically is a Supportive Member
+
 
 
 
