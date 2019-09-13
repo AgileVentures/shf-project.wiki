@@ -60,7 +60,14 @@ SHF must review documentation and approve
   - admin gets notified when a member wants to add a new category so that the admin can review the documents and approve the additional category
     This is another approval process much like (or a part of) the membership approval process.
 
-### 4. Company-specific H-Branding Logo (link via URL, download a JPG) 
+### 4. Proof of Membership for Individuals and Companies
+How individual and companies show the public that they are members of SHF.
+- Individuals: membership 'card' image that shows their name, membership number, etc.
+- Companies: H-Branding Logo ("H-markt") that shows the company name, etc. = "Company specific H-Branding logo"
+
+1. Downloadable image they can use (print out, use in their own media/materials)
+2. link to the image (URL)
+
 - Downlodable image small size ✅
 - Printable a4-pdf
 - Both include link to company page
