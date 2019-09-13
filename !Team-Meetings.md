@@ -3,7 +3,7 @@
 **Next client meeting scheduled: ..?..**
 
 
-**[Top Priorities](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities):**
+### [Top Priorities (from our list)](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities):
 1. [Supporting Memberships](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#1-supporting-memberships)
 2. [Managing Membership Status](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#2-managing-membership-status)
 3. [Approving new (additional) categories for a Member](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#3-approving-new-additional-categories-for-a-member)
