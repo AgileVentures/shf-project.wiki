@@ -20,6 +20,10 @@
 #### 3 a. Current Sprint Work: Review current stories/chores/bugs being worked on
 _Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
 
+- [Ashley] [Admin: becoming a user  UX : needs hint about password](https://www.pivotaltracker.com/story/show/168385051):  (see my comment in [PR #712](https://github.com/AgileVentures/shf-project/pull/712) ) I think we need to use the `devise_masquerade` gem.
+   - also: tooltip vs. modal?
+
+
 #### 3 b. Backlog: priorities and order ok?  points assigned?
 
 #### 3 c. Icebox:
