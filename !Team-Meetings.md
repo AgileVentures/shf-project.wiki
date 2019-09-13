@@ -1,6 +1,6 @@
 ## Agenda for 16 September, 2019 
  
-**Next client meeting scheduled: ..?.. **
+**Next client meeting scheduled: ..?..**
 
 
 **[Top Priorities](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities):**
