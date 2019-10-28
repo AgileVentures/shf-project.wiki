@@ -6,9 +6,6 @@ We **should** periodically review this list to see if we are missing any major a
 
 We can use this to help us organize the user stories in PivotalTracker (we can label/tag/categorize the stories with these areas), and to help us define milestones (major tasks that usually span many weeks) and set priorities.
 
-
-- subcategories needs to be added to this
-
 **Contents:**
 - [To Be Done](to-be-done)
 - [Done](#done)
@@ -19,6 +16,9 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
 (in priority order)
 
 ### 1. Users Acknowledge ("sign") the list of Ethical Guidelines
+**Organization Goal:** Ensure that all members explicitly agree to the organization's guidelines so that the integrity of the organization is maintained.
+
+PT story: https://www.pivotaltracker.com/story/show/169129942
 
 - Need mock up (lo-fi design)
 - Need actual list of guidelines
@@ -60,19 +60,27 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
 - No approval process.  Anyone that pays automatically is a Supportive Member
 
 
- SEO information for Members
-Organization goals:  Provide value to members by telling them how many visitors they've had to their pages (Company pages, Member pages)
+### 4.  SEO information for Members
+
+**Organization goal:**  Provide value to members by telling them how many visitors they've had to their pages (Company pages, Member pages)
+
+
+### 5. Business Subcategories
+**Organization goals:** Visitors can search and find SHF companies that better (more specifically) match their needs by giving companies a way to ... <something something> specify subcategories.  [Obv. this needs better words]
+
+PT Story(-ies): https://www.pivotaltracker.com/story/show/167925311
+
+- (no SHF review required)
 
 
 
-#### Status: Story(-ies) still being developed (SHF needs to clarify)
+## Status: Story(-ies) still being developed (SHF needs to clarify)
 
 - Developers can provide open questions to prompt discussion and ideas
 
-### 2. Managing Membership Status
+### 1. Managing Membership Status
   - approving new members ✅ 
   - renewals 
-  - adding a subcategory (no SHF review required)
   - admin gets notified of lapsed memberships _(see email notifications)_ ✅ 
   - members are reminded of their upcoming renewal ✅ 
 
