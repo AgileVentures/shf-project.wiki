@@ -14,6 +14,24 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
 
 ## To Be Done:
 (in priority order)
+
+### 1. Users Acknowledge ("sign") the list of Ethical Guidelines
+
+- Need mock up (lo-fi design)
+- Need actual list of guidelines
+
+- When do they see this?
+  - new members
+    - before payment?  after payment?
+
+  - current members
+    - when they log in next?
+
+- what to do with only partially acknowledged (checked off)?
+
+- what to do if they have not acknowledged after X days?
+
+
 ### 1. 'Supporting' Memberships
 **Organization goal:**  provide a membership for people that want to support SHF but do not want to be a 'regular' member.  (Ex: Perhaps they do not own a dog business)
 - also known as a "Supportive Membership"
@@ -40,6 +58,9 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
 
 
 
+3. SEO information for Members
+Organization goals:  Provide value to members by telling them how many visitors they've had to their pages (Company pages, Member pages)
+
 
 
 #### Status: Story(-ies) still being developed (SHF needs to clarify)
@@ -48,7 +69,6 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
 
 ### 2. Managing Membership Status
   - approving new members ✅ 
-  - sign the ethical guidelines (check a box to show that they agree to them)
   - renewals 
   - adding a subcategory (no SHF review required)
   - admin gets notified of lapsed memberships _(see email notifications)_ ✅ 
@@ -65,13 +85,13 @@ How individual and companies show the public that they are members of SHF.
 - Individuals: membership 'card' image that shows their name, membership number, etc.
 - Companies: H-Branding Logo ("H-markt") that shows the company name, etc. = "Company specific H-Branding logo"
 
-1. Downloadable image they can use (print out, use in their own media/materials)
-2. link to the image (URL)
+1. Downloadable image they can use (print out, use in their own media/materials) ✅
+2. link to the image (URL) ✅
 
 - Downlodable image small size ✅
 - Printable a4-pdf
 - Both include link to company page
-- "broken" company link page (a company that isnt displayed anymore needs to show info about that and why)
+- "broken" company link page (a company that isn't displayed anymore needs to show info about that and why)
 
 ### 5. Events 
   - Tie in to [DinKurs.se](https://dinkurs.se/?set_lang=sv) system to show upcoming member events to the public. ✅
