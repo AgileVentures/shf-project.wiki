@@ -6,6 +6,9 @@ We **should** periodically review this list to see if we are missing any major a
 
 We can use this to help us organize the user stories in PivotalTracker (we can label/tag/categorize the stories with these areas), and to help us define milestones (major tasks that usually span many weeks) and set priorities.
 
+
+- subcategories needs to be added to this
+
 **Contents:**
 - [To Be Done](to-be-done)
 - [Done](#done)
@@ -32,7 +35,7 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
 - what to do if they have not acknowledged after X days?
 
 
-### 1. 'Supporting' Memberships
+### 2. 'Supporting' Memberships
 **Organization goal:**  provide a membership for people that want to support SHF but do not want to be a 'regular' member.  (Ex: Perhaps they do not own a dog business)
 - also known as a "Supportive Membership"
 - Is for anyone or any organization that just wants to support SHF.  
@@ -57,8 +60,7 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
 - No approval process.  Anyone that pays automatically is a Supportive Member
 
 
-
-3. SEO information for Members
+ SEO information for Members
 Organization goals:  Provide value to members by telling them how many visitors they've had to their pages (Company pages, Member pages)
 
 
