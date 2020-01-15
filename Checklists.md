@@ -32,7 +32,7 @@ Once a User Checklist has been created, based on a Master Checklist, changing a 
 
       2020:
       -----
-      1 januari:   Guideline #99 "be nice to dogs" created and added to the master checklist "Membershil Guidelines"
+      1 januari:   Guideline #99 "be nice to dogs" created and added to the master checklist "Membership Guidelines"
 
       2 januari:   Application for User 1 is approved, so the "Membership Guidelines" checklist is created for them
                    User 1 sees "be nice to dogs" for Guideline #99
