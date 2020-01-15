@@ -20,12 +20,12 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
 
 PT story: https://www.pivotaltracker.com/story/show/169129942
 
-- Need mock up (lo-fi design)
-- Need actual list of guidelines
+- mock up (lo-fi design)  ✅
+- Need actual list of guidelines  ✅
 
 - When do they see this?
   - new members
-    - before payment?  after payment?
+    - before payment?  ✅
 
   - current members
     - when they log in next?
