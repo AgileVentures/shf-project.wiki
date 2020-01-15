@@ -35,7 +35,14 @@ PT story: https://www.pivotaltracker.com/story/show/169129942
 - what to do if they have not acknowledged after X days?
 
 
-### 2. 'Supporting' Memberships
+### 2.  SEO information for Members
+
+**Organization goal:**  Provide value to members by telling them how many visitors they've had to their pages (Company pages, Member pages)
+
+As SHF raises the bar for membership (makes gaining membership tougher/ has higher standards), SHF must make sure they provide value to members. Showing members that they have traffic to their SHF Company page(s) is an important way to provide value to members.
+
+
+### 3. 'Supporting' Memberships
 **Organization goal:**  provide a membership for people that want to support SHF but do not want to be a 'regular' member.  (Ex: Perhaps they do not own a dog business)
 - also known as a "Supportive Membership"
 - Is for anyone or any organization that just wants to support SHF.  
@@ -60,12 +67,8 @@ PT story: https://www.pivotaltracker.com/story/show/169129942
 - No approval process.  Anyone that pays automatically is a Supportive Member
 
 
-### 4.  SEO information for Members
 
-**Organization goal:**  Provide value to members by telling them how many visitors they've had to their pages (Company pages, Member pages)
-
-
-### 5. Business Subcategories
+### 4. Business Subcategories
 **Organization goals:** Visitors can search and find SHF companies that better (more specifically) match their needs by giving companies a way to ... <something something> specify subcategories.  [Obv. this needs better words]
 
 PT Story(-ies): https://www.pivotaltracker.com/story/show/167925311
