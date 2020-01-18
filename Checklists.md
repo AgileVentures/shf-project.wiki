@@ -61,10 +61,9 @@ Once a User Checklist has been created, based on a Master Checklist, changing a 
 
 ```
 
-
-UX Design for an applicant going through and agreeing to the 'Membership Terms' / 'Ethical Guidelines'  docs/wiki/Membership Terms checklist v2.pdf
-
-[Membership Terms checklist v2](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/Membership%20Terms%20checklist%20v2.pdf)
+### UX Design: Membership Terms
+UX Design for an applicant going through and agreeing to the 'Membership Terms' / 'Ethical Guidelines': 
+[Membership Terms checklist v2.pdf](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/Membership%20Terms%20checklist%20v2.pdf)
 
 
 
