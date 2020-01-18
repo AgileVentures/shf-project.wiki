@@ -60,7 +60,9 @@ Once a User Checklist has been created, based on a Master Checklist, changing a 
 ```
 
 
+UX Design for an applicant going through and agreeing to the 'Membership Terms' / 'Ethical Guidelines'  docs/wiki/Membership Terms checklist v2.pdf
 
+[Membership Terms checklist v2](../../docs/wiki/Membership Terms checklist v2.pdf)
 
 
 
