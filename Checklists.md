@@ -1,4 +1,4 @@
-_(This is just the start of a page.)_
+
 
 ## Master Checklists
 - This is the 'template' for each User Checklist
@@ -15,6 +15,8 @@ OR
 
 ## When can a Master Checklist be changed?
 Once a User Checklist has been created, based on a Master Checklist, changing a master checklist must follow these rules:
+(reviewed and approved by SHF board members Susanna L & Jenny):
+
 
 ```
   If there are no user checklist items associated with the item to be replaced,
@@ -62,7 +64,7 @@ Once a User Checklist has been created, based on a Master Checklist, changing a 
 
 UX Design for an applicant going through and agreeing to the 'Membership Terms' / 'Ethical Guidelines'  docs/wiki/Membership Terms checklist v2.pdf
 
-[Membership Terms checklist v2](../../docs/wiki/Membership Terms checklist v2.pdf)
+[Membership Terms checklist v2](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/Membership%20Terms%20checklist%20v2.pdf)
 
 
 
