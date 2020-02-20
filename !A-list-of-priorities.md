@@ -35,6 +35,14 @@ PT story: https://www.pivotaltracker.com/story/show/169129942
 
 - what to do if they have not acknowledged after X days?
 
+### Anything that makes it easier for Visitors to _search_ and find Member Company pages
+- searching for "companies near me"
+- searching by categories and subcategory words
+
+- Later, with events:
+   - searching by Dinkurs events   (or "just" the SHF version of an event)
+   - searching by Dinkurs events near me
+
 
 ### 2.  SEO information for Members
 
