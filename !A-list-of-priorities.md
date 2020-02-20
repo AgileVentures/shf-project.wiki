@@ -76,6 +76,9 @@ PT Story(-ies): https://www.pivotaltracker.com/story/show/167925311
 
 - (no SHF review required)
 
+### ?? Visitors:  Find a company 'near' me / search by location
+- where is this in the priorities?
+
 
 
 ## Status: Story(-ies) still being developed (SHF needs to clarify)
