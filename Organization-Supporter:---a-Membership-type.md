@@ -40,4 +40,5 @@ How is this the same/different with a "supportive" member?
     - menus: have _lots_ of conditionals in the menu.  Need to simplify; this will add more possibilities and restrictions.
 
 ## Future
+(checkbox to allow us to list them) 
  When we have more than 8 or so, list them on a public page
