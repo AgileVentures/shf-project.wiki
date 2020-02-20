@@ -38,3 +38,6 @@ How is this the same/different with a "supportive" member?
  - Payments:  Currently have 2 payment types (although represented in 1 class); will need a third type. So time to refactor
  - Member: will need another class (Have Visitor, Member.  Now will need another type/class.
     - menus: have _lots_ of conditionals in the menu.  Need to simplify; this will add more possibilities and restrictions.
+
+## Future
+ When we have more than 8 or so, list them on a public page
