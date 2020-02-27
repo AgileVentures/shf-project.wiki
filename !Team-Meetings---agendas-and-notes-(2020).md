@@ -18,11 +18,11 @@
 ### 2. Parking lot items
 - What is the date of the SHF Annual Meeting?  
 
-- Will we have "Ethical Guidelines" done by then? (implemented, deployed)
-  - UI/UX is the most work right now
-  - reviewing PRs
+  - Will we have "Ethical Guidelines" done by then? (implemented, deployed)
+    - UI/UX is the most work right now
+    - reviewing PRs
 
-
+- Merge PT 767 (cluster map markers) ?
 
 
 ### 3. PT Stories
