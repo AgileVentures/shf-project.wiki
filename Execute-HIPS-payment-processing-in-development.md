@@ -9,5 +9,5 @@ To exercise the payment process in development, you'll need to do the following:
 3. Add ENV variables in `.env.development` for ngrok as described in the above link.
 4. For payment (credit card) processing, use:
     - CC number:  `4111111111111111`
-    - Expires: `02/20`
+    - Expires: `12/25`
     - CVV: `123`
