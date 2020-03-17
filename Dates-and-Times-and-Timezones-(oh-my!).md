@@ -11,6 +11,8 @@ This write up is what finally put it all together for me:
 
 **[_or What is the difference between Time.zone.now and Time.now_](http://danilenko.org/2012/7/6/rails_timezones/)**
 
+(Here's another: https://thoughtbot.com/blog/its-about-time-zones)
+
 
 
 The explanation is excellent:  simple, straightforward examples that explain the different classes and how things can end up wacky. It's not a very long read; I really recommend it.
