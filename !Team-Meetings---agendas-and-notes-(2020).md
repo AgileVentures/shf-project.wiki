@@ -23,14 +23,14 @@
 
 ### 3. PT Stories
 
-#### 3 a. Current Sprint Work: Review current stories/chores/bugs being worked on
+   #### 3 a. Current Sprint Work: Review current stories/chores/bugs being worked on
 _Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
 
 
 
-#### 3 b. Backlog: priorities and order ok?  points assigned?
+   #### 3 b. Backlog: priorities and order ok?  points assigned?
 
-#### 3 c. Icebox:
+   #### 3 c. Icebox:
 - review any newly added items:  person that added them should give a brief explanation and answer questions
 
 
