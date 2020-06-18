@@ -1,4 +1,70 @@
 
+## Agenda for 18 juni, 2020 
+
+**Next client meeting scheduled: ..?..**
+
+
+### [Top Priorities (from our list)](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities):
+1. [Users Acknowledge ("sign") the list of Ethical Guidelines](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#1-users-acknowledge-sign-the-list-of-ethical-guidelines)
+2. [SEO information for Members](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#2--seo-information-for-members)
+1. [Supporting Memberships](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#1-supporting-memberships)
+2. [Managing Membership Status](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#2-managing-membership-status)
+3. [Approving new (additional) categories for a Member](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#3-approving-new-additional-categories-for-a-member)
+4. [Proof of Membership for Individuals and Companies](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#4-proof-of-membership-for-individuals-and-companies)
+
+
+### 1. Scrum
+
+### 2. Parking lot items
+
+- Active/Inactive Members [Ashley]: [Start of discussion (new wiki page)](https://github.com/AgileVentures/shf-project/wiki/Active-Inactive-Member-Status-WIP)
+
+
+
+### 3. PT Stories
+
+#### 3 a. Current Sprint Work: Review current stories/chores/bugs being worked on
+_Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
+
+
+
+#### 3 b. Backlog: priorities and order ok?  points assigned?
+
+#### 3 c. Icebox:
+- review any newly added items:  person that added them should give a brief explanation and answer questions
+
+
+#### Any BLOCKERs?
+
+#### Any pair programming that would be helpful?
+
+### 4. Code Quality: Reviewing, Refactoring, technical debt
+
+#### Review the most recent RubyCritic report of the `develop` branch and of the *deployed code*
+
+- What needs to be specifically reviewed and refactored?
+
+
+- Status of current refactoring work
+
+
+### 5. Upcoming or Needed Client Discussions
+- Is the next needed discussion scheduled and confirmed with the client?
+   - agenda / notes ready?
+   - Ready with client demo(s)?
+
+- topics that need discussion with the client:
+
+
+
+
+### 6. Other items
+
+
+---
+
+
+
 ## Agenda for 27 februari, 2020 
 
 **Next client meeting scheduled: ..?..**
