@@ -18,6 +18,8 @@
 ### 2. Parking lot items
 
 - Active/Inactive Members [Ashley]: [Start of discussion (new wiki page)](https://github.com/AgileVentures/shf-project/wiki/Active-Inactive-Member-Status-WIP)
+   - We talked about this.  Ashley will revise the wiki page with what we discussed.
+
 
 - Admin changes the membership status () [Ashley]
    - The current business rule is: 
@@ -33,11 +35,14 @@
 
    Do we need to revisit and discuss this?  Is this still correct? 
 
-   Susanna:  If someone does not want to pay through the system, Susanna will manually do a 'payment' for them through HIPS choosing the option that _sends an invoice_ to the applicant. 
+   Susanna:  Yes, this business rule is still correct.  
+   _SHF applicants/members should use the SHF system to do payments._  This is what SHF want to happen; it's best for the organization if applicants/members use the SHF system (and thus HIPS) to make their payments.
+
+   If someone does not want to pay through the system, Susanna will manually do a 'payment' for them through HIPS choosing the option that _sends an invoice_ to the applicant. 
       - this will (1) be a successful payment from HIPS and reported back to our system (via the webhooks)
    This will then be a successful payment in the system.
 
-   So the business rule still stands:  Members must have at least 1 sucessful electronic payment done through our system.
+   So the business rule still stands:  Members must have at least 1 successful electronic payment done through our system.
 
 
 
