@@ -19,6 +19,20 @@
 
 - Active/Inactive Members [Ashley]: [Start of discussion (new wiki page)](https://github.com/AgileVentures/shf-project/wiki/Active-Inactive-Member-Status-WIP)
 
+- Admin changes the membership status () [Ashley]
+   - The current business rule is: 
+   ```
+      app/models/concerns/payment_utility.rb:
+
+      # This is our current rule:  an admin cannot edit the  status if there are no payments [2019-12-05]
+      def admin_can_edit_status?
+        has_successful_payments?
+      end
+   ```
+   An admin can only change the membership status if a user _already has made successful payments._
+
+   Do we need to revisit and discuss this?  Is this still correct? 
+
 
 
 ### 3. PT Stories
