@@ -33,6 +33,12 @@
 
    Do we need to revisit and discuss this?  Is this still correct? 
 
+   Susanna:  If someone does not want to pay through the system, Susanna will manually do a 'payment' for them through HIPS choosing the option that _sends an invoice_ to the applicant. 
+      - this will (1) be a successful payment from HIPS and reported back to our system (via the webhooks)
+   This will then be a successful payment in the system.
+
+   So the business rule still stands:  Members must have at least 1 sucessful electronic payment done through our system.
+
 
 
 ### 3. PT Stories
