@@ -1,5 +1,3 @@
-# Member status:  Active or Inactive
-
 ## Use Cases:
 1. A member wants to 'pause' their membership. Perhaps they are going to not be active with their dog business 
 for some reason for a few months. When they resume their dog business, they want their SHF membership to resume.
