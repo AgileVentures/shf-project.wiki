@@ -17,7 +17,7 @@
 
 ### 2. Parking lot items
 
-- Active/Inactive Members [Ashley]: [Start of discussion (new wiki page)](https://github.com/AgileVentures/shf-project/wiki/Active-Inactive-Member-Status-WIP)
+- Active/Inactive Members [Ashley]: [Start of discussion (new wiki page)](https://github.com/AgileVentures/shf-project/wiki/Member-Status:-Active,-Paused,-Suspended)
    - We talked about this.  Ashley will revise the wiki page with what we discussed.
 
 
