@@ -19,17 +19,31 @@ These cases happen pretty rarely, so handling it via mostly manual processes is 
    Usually the member has already sent an email to the membership chair; there is already a conversation going about this.  (The member has initiated by saying they want to be "paused").  
    - Email should go to [SHF Chair | Membership chair] to remind/prompt them to send an email/contact the member.
       - list all of the changes (you /your company will not be visible, cannot edit company info, etc.)
+
+   - Pat Comments:
+     - I think the app should also send an email to the paused member to confirm that they have been paused, and list the ramifications of this (TBD)
+     - What does it mean to be _paused_?
+       - The member is no longer shown on any associated company page?
+       - If the member is a sole member associated with a company, that company is not "visible" in the app?
+       - The member can / cannot edit their company?
 		
 - Payments: If their payment term(s) expire during the time they are 'paused,' they just need to pay again.
    - We will not recalculate/pro-rate the payment term(s) [membership or branding-fee].  This quickly becomes intensive for just a few cases.  Most organizations do not do this.  
 
 
-### 3. Suspended
+### 3. Suspended: the member is moved to this status by the organization
 
 - Confirm to the member that their membership state has been changed _and_ the specifics about what this means.
-   Usually the member has already sent an email to the membership chair; there is already a conversation going about this.  (The member has initiated by saying they want to be "paused").  
+   ~~Usually the member has already sent an email to the membership chair; there is already a conversation going about this.  (The member has initiated by saying they want to be "paused").~~ 
    - Email should go to [SHF Chair | Membership chair] to remind/prompt them to send an email/contact the member.
       - list all of the changes (you /your company will not be visible, cannot edit company info, etc.)
+
+    - Pat Comments:
+      - I think the app should also send an email to the paused member to confirm that they have been suspended, and list the ramifications of this (TBD) (we cannot rely on a chairperson to remember to do this, and cannot assume that the chairperson would include all applicable information in such an email).
+      - What does it mean to be _suspended_?
+        - The member is no longer shown on any associated company page?
+        - If the member is a sole member associated with a company, that company is not "visible" in the app?
+        - The member can / cannot edit their company?
 		
 - Payments:  The member can request a refund for the time they are suspended.
    - This use case happens rarely, so it is fine to handle this manually
