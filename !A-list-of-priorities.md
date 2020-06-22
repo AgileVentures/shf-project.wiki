@@ -43,14 +43,21 @@ PT story: https://www.pivotaltracker.com/story/show/169129942
    - searching by Dinkurs events near me
 
 
-### 2.  SEO information for Members
+### 2. Business Subcategories
+**Organization goals:** Visitors can search and find SHF companies that better (more specifically) match their needs by giving companies a way to ... <something something> specify subcategories.  [Obv. this needs better words]
+
+PT Story(-ies): https://www.pivotaltracker.com/story/show/167925311
+
+- (no SHF review required)
+
+### 3.  SEO information for Members
 
 **Organization goal:**  Provide value to members by telling them how many visitors they've had to their pages (Company pages, Member pages)
 
 As SHF raises the bar for membership (makes gaining membership tougher/ has higher standards), SHF must make sure they provide value to members. Showing members that they have traffic to their SHF Company page(s) is an important way to provide value to members.
 
 
-### 3. 'Supporting' Memberships
+### 4. 'Supporting' Memberships
 **Organization goal:**  provide a membership for people that want to support SHF but do not want to be a 'regular' member.  (Ex: Perhaps they do not own a dog business)
 - also known as a "Supportive Membership"
 - Is for anyone or any organization that just wants to support SHF.  
@@ -76,12 +83,6 @@ As SHF raises the bar for membership (makes gaining membership tougher/ has high
 
 
 
-### 4. Business Subcategories
-**Organization goals:** Visitors can search and find SHF companies that better (more specifically) match their needs by giving companies a way to ... <something something> specify subcategories.  [Obv. this needs better words]
-
-PT Story(-ies): https://www.pivotaltracker.com/story/show/167925311
-
-- (no SHF review required)
 
 ### ?? Visitors:  Find a company 'near' me / search by location
 - where is this in the priorities?
