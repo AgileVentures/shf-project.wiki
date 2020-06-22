@@ -34,27 +34,26 @@ PT story: https://www.pivotaltracker.com/story/show/169129942
 
 - what to do if they have not acknowledged after X days?
 
-### 2. Anything that makes it easier for Visitors to _search_ and find Member Company pages
-- searching for "companies near me"
-- searching by categories and subcategory words
-
-- Later, with events:
-   - searching by Dinkurs events   (or "just" the SHF version of an event)
-   - searching by Dinkurs events near me
-
-
-### 3. Business Subcategories
+### 2. Business Subcategories
 **Organization goals:** Visitors can search and find SHF companies that better (more specifically) match their needs by giving companies a way to ... <something something> specify subcategories.  [Obv. this needs better words]
 
 PT Story(-ies): https://www.pivotaltracker.com/story/show/167925311
 
 - (no SHF review required)
 
-### 4.  SEO information for Members
+### 3.  SEO information for Members
 
 **Organization goal:**  Provide value to members by telling them how many visitors they've had to their pages (Company pages, Member pages)
 
 As SHF raises the bar for membership (makes gaining membership tougher/ has higher standards), SHF must make sure they provide value to members. Showing members that they have traffic to their SHF Company page(s) is an important way to provide value to members.
+
+### 4. Anything that makes it easier for Visitors to _search_ and find Member Company pages
+- searching for "companies near me"
+- searching by categories and subcategory words
+
+- Later, with events:
+   - searching by Dinkurs events   (or "just" the SHF version of an event)
+   - searching by Dinkurs events near me
 
 
 ### 5. 'Supporting' Memberships
