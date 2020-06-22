@@ -28,7 +28,6 @@ PT story: https://www.pivotaltracker.com/story/show/169129942
     - before payment?  ✅
 
   - current members
-    - when they log in next?  Just show them a link to the guidelines on the SHF page. (no tracking checkboxes yet)
     - only when they renew do they have to check off each box.  (cannot pay until they have agreed to all the guidelines)
 
 - what to do with only partially acknowledged (checked off)?
