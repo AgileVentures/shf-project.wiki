@@ -30,9 +30,12 @@ PT story: https://www.pivotaltracker.com/story/show/169129942
   - current members
     - only when they renew do they have to check off each box.  (cannot pay until they have agreed to all the guidelines)
 
-- what to do with only partially acknowledged (checked off)?
+- If a user has not checked off _all_ of the guidelines:  ✅
+   - they cannot pay (the payment button is disabled)
+   - The 'complete the ethical guidelines' button/link will take them to the next guideline they need to check off/acknowledge
 
-- what to do if they have not acknowledged after X days?
+
+- what to do if they have not acknowledged after X days?: TBD at a later date.  This probably will be addressed whenever we implement 'User has been not a member for over 2 years'
 
 
 ### 1.5. Update Member Landing page
