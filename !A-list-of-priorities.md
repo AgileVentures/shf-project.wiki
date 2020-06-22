@@ -34,7 +34,7 @@ PT story: https://www.pivotaltracker.com/story/show/169129942
 
 - what to do if they have not acknowledged after X days?
 
-### Anything that makes it easier for Visitors to _search_ and find Member Company pages
+### 2. Anything that makes it easier for Visitors to _search_ and find Member Company pages
 - searching for "companies near me"
 - searching by categories and subcategory words
 
@@ -43,21 +43,21 @@ PT story: https://www.pivotaltracker.com/story/show/169129942
    - searching by Dinkurs events near me
 
 
-### 2. Business Subcategories
+### 3. Business Subcategories
 **Organization goals:** Visitors can search and find SHF companies that better (more specifically) match their needs by giving companies a way to ... <something something> specify subcategories.  [Obv. this needs better words]
 
 PT Story(-ies): https://www.pivotaltracker.com/story/show/167925311
 
 - (no SHF review required)
 
-### 3.  SEO information for Members
+### 4.  SEO information for Members
 
 **Organization goal:**  Provide value to members by telling them how many visitors they've had to their pages (Company pages, Member pages)
 
 As SHF raises the bar for membership (makes gaining membership tougher/ has higher standards), SHF must make sure they provide value to members. Showing members that they have traffic to their SHF Company page(s) is an important way to provide value to members.
 
 
-### 4. 'Supporting' Memberships
+### 5. 'Supporting' Memberships
 **Organization goal:**  provide a membership for people that want to support SHF but do not want to be a 'regular' member.  (Ex: Perhaps they do not own a dog business)
 - also known as a "Supportive Membership"
 - Is for anyone or any organization that just wants to support SHF.  
@@ -100,12 +100,12 @@ As SHF raises the bar for membership (makes gaining membership tougher/ has high
   - members are reminded of their upcoming renewal ✅ 
 
 
-### 3. Approving new (additional) categories for a Member
+### 2. Approving new (additional) categories for a Member
 SHF must review documentation and approve
   - admin gets notified when a member wants to add a new category so that the admin can review the documents and approve the additional category
     This is another approval process much like (or a part of) the membership approval process.
 
-### 4. Proof of Membership for Individuals and Companies
+### 3. Proof of Membership for Individuals and Companies
 How individual and companies show the public that they are members of SHF.
 - Individuals: membership 'card' image that shows their name, membership number, etc.
 - Companies: H-Branding Logo ("H-markt") that shows the company name, etc. = "Company specific H-Branding logo"
@@ -118,18 +118,18 @@ How individual and companies show the public that they are members of SHF.
 - Both include link to company page
 - "broken" company link page (a company that isn't displayed anymore needs to show info about that and why)
 
-### 5. Events 
+### 4. Events 
   - Tie in to [DinKurs.se](https://dinkurs.se/?set_lang=sv) system to show upcoming member events to the public. ✅
     - site visitors can search for events near them that SHF Members offer
   - Fetch events from member's WordPress sites with WooCommerce
   - Build and edit events withing the SHF-system
 
 
-### 6. Member pages for the public
+### 5. Member pages for the public
   - email members that still do not have [complete company information.](https://github.com/AgileVentures/shf-project/wiki/SHF-Business-Goals,-Rules,-and-Decisions#when-theyre-considered-complete-or-not--and-what-complete-means)  "Complete" means they have chosen a region (even if the region is "Sverige" or "online" and there is a company name & the H-branding fee is paid.)
    If the company page is not complete, nothing is shown to the public.
 
-### 7 Members using the system
+### 6. Members using the system
 Users signing in, signing up
  - Sign in/up with Facebook/google
  - link to social media accounts; allow them to log in with userid/password from other systems (ex: Facebook, etc.)
