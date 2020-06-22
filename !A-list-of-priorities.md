@@ -34,6 +34,9 @@ PT story: https://www.pivotaltracker.com/story/show/169129942
 
 - what to do if they have not acknowledged after X days?
 
+
+### 1.5. Update Member Landing page
+
 ### 2. Business Subcategories
 **Organization goals:** Visitors can search and find SHF companies that better (more specifically) match their needs by giving companies a way to ... <something something> specify subcategories.  [Obv. this needs better words]
 
