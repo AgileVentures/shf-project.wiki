@@ -6,11 +6,11 @@
 
 ### [Top Priorities (from our list)](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities):
 1. [Users Acknowledge ("sign") the list of Ethical Guidelines](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#1-users-acknowledge-sign-the-list-of-ethical-guidelines)
+2. [Update Member landing page/dashboard](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#2-business-subcategories)
+2. [Business Subcategories](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#2-business-subcategories)
 2. [SEO information for Members](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#2--seo-information-for-members)
+3. [Anything that makes it easier for Visitors to search and find Member Company pages](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#4-anything-that-makes-it-easier-for-visitors-to-search-and-find-member-company-pages)
 1. [Supporting Memberships](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#1-supporting-memberships)
-2. [Managing Membership Status](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#2-managing-membership-status)
-3. [Approving new (additional) categories for a Member](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#3-approving-new-additional-categories-for-a-member)
-4. [Proof of Membership for Individuals and Companies](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#4-proof-of-membership-for-individuals-and-companies)
 
 
 ### 1. Scrum
