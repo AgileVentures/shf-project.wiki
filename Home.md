@@ -2,6 +2,8 @@
 
 - **[Client review meetings](https://github.com/AgileVentures/shf-project/wiki/!Client-Meetings)**
 
+   - Review "Active/Inactive" membership with Fredrik, SHF Board chair: 9 July, 16:00 UTC (= 18:00 sv time).
+
    - Next meeting: 5 Sept at 18:00pm UTC
 
 - Next [Team Meeting](https://github.com/AgileVentures/shf-project/wiki/!Team-Meetings---agendas-and-notes-(2020)) on our regular schedule of every Monday and Thursday at 17:30 UTC 
