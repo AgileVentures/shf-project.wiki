@@ -6,7 +6,7 @@
 
    - Next meeting: 5 Sept at 18:00pm UTC
 
-- Next [Team Meeting](https://github.com/AgileVentures/shf-project/wiki/!Team-Meetings---agendas-and-notes-(2020)) on our regular schedule of every Monday and Thursday at 17:30 UTC 
+- Next [Team Meeting](https://github.com/AgileVentures/shf-project/wiki/!Team-Meetings---agendas-and-notes-(2020)) on our regular schedule of every Monday and Thursday at 15:30 UTC 
 
   ([World Time Buddy](https://www.worldtimebuddy.com/) is a website that shows and converts time zones. Many of us use it to convert UTC and to see the local time in multiple locations at once.)
 
