@@ -32,6 +32,7 @@ PT story: https://www.pivotaltracker.com/story/show/169129942
 
 
 ### 2. Update Member Landing page
+**Organization Goal:** Provide a member with clear status of their SHF membership and anything they need to do (e.g. make a payment, agree to Ethical guidelines, etc.)
 
 [Draft of the Member landing page](https://github.com/AgileVentures/shf-project/wiki/Landing-page-sketches-(Members))
 
