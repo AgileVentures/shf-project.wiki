@@ -31,7 +31,7 @@ PT story: https://www.pivotaltracker.com/story/show/169129942
 - what to do if they have not acknowledged after X days?: TBD at a later date.  This probably will be addressed whenever we implement 'User has been not a member for over 2 years'  [the "Active/Inactive" PT story?](https://www.pivotaltracker.com/story/show/173384745)
 
 
-### 2. Update Member Landing page
+### 2. Member Landing page
 **Organization Goal:** Provide a member with clear status of their SHF membership and anything they need to do (e.g. make a payment, agree to Ethical guidelines, etc.)
 
 [Draft of the Member landing page](https://github.com/AgileVentures/shf-project/wiki/Landing-page-sketches-(Members))
