@@ -20,40 +20,39 @@ We can use this to help us organize the user stories in PivotalTracker (we can l
 
 PT story: https://www.pivotaltracker.com/story/show/169129942
 
-- mock up (lo-fi design)  ✅
-- Need actual list of guidelines  ✅
 
-- When do they see this?
-  - new members
-    - before payment?  ✅
+- New Members (applicants): Must agree to all before they can pay ✅
 
-  - current members
-    - only when they renew do they have to check off each box.  (cannot pay until they have agreed to all the guidelines)
+- Current members:  Must agree to all when they **RENEW**
+   - must clearly define the _renewal process_  (Overlaps with the 'Renew' task')
+   - must clearly display what is required of the member on their account (or _"dashboard"_) page.  This overlaps with the "Update Member Landing page" story
+   - cannot pay until they have agreed to all the guidelines
 
-- If a user has not checked off _all_ of the guidelines:  ✅
-   - they cannot pay (the payment button is disabled)
-   - The 'complete the ethical guidelines' button/link will take them to the next guideline they need to check off/acknowledge
+- what to do if they have not acknowledged after X days?: TBD at a later date.  This probably will be addressed whenever we implement 'User has been not a member for over 2 years'  [the "Active/Inactive" PT story?](https://www.pivotaltracker.com/story/show/173384745)
 
 
-- what to do if they have not acknowledged after X days?: TBD at a later date.  This probably will be addressed whenever we implement 'User has been not a member for over 2 years'
+### 2. Update Member Landing page
+
+[Draft of the Member landing page](https://github.com/AgileVentures/shf-project/wiki/Landing-page-sketches-(Members))
+
+- Need to agree on definition / terms:   "dashboard" or  "landing page" or "home page" ...
 
 
-### 1.5. Update Member Landing page
-
-### 2. Business Subcategories
+### 3. Business Subcategories
 **Organization goals:** Visitors can search and find SHF companies that better (more specifically) match their needs by giving companies a way to ... <something something> specify subcategories.  [Obv. this needs better words]
 
 PT Story(-ies): https://www.pivotaltracker.com/story/show/167925311
 
 - (no SHF review required)
 
-### 3.  SEO information for Members
+
+### 4.  SEO information for Members
 
 **Organization goal:**  Provide value to members by telling them how many visitors they've had to their pages (Company pages, Member pages)
 
 As SHF raises the bar for membership (makes gaining membership tougher/ has higher standards), SHF must make sure they provide value to members. Showing members that they have traffic to their SHF Company page(s) is an important way to provide value to members.
 
-### 4. Anything that makes it easier for Visitors to _search_ and find Member Company pages
+### 5. Anything that makes it easier for Visitors to _search_ and find Member Company pages
 - searching for "companies near me"
 - searching by categories and subcategory words
 
@@ -62,7 +61,7 @@ As SHF raises the bar for membership (makes gaining membership tougher/ has high
    - searching by Dinkurs events near me
 
 
-### 5. 'Supporting' Memberships
+### 6. 'Supporting' Memberships
 **Organization goal:**  provide a membership for people that want to support SHF but do not want to be a 'regular' member.  (Ex: Perhaps they do not own a dog business)
 - also known as a "Supportive Membership"
 - Is for anyone or any organization that just wants to support SHF.  
@@ -99,8 +98,8 @@ As SHF raises the bar for membership (makes gaining membership tougher/ has high
 - Developers can provide open questions to prompt discussion and ideas
 
 ### 1. Managing Membership Status
+  - RENEWALS
   - approving new members ✅ 
-  - renewals 
   - admin gets notified of lapsed memberships _(see email notifications)_ ✅ 
   - members are reminded of their upcoming renewal ✅ 
 
@@ -167,4 +166,17 @@ Get an email when something happens regarding membership: approved, rejected, fo
 **Proof of membership**
 - Downlodable image with personal photo
 
+
+
+**Users Acknowledge ("sign") the list of Ethical Guidelines**
+Organization Goal: Ensure that all members explicitly agree to the organization's guidelines so that the integrity of the organization is maintained.
+
+PT story: https://www.pivotaltracker.com/story/show/169129942
+
+- mock up (lo-fi design)
+- Need actual list of guidelines
+- New members see this before they can pay
+- If a user has not checked off _all_ of the guidelines: 
+   - they cannot pay (the payment button is disabled)
+   - The 'complete the ethical guidelines' button/link will take them to the next guideline they need to check off/acknowledge
 
