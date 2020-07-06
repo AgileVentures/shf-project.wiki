@@ -24,10 +24,10 @@ If a member is _inactive,_ then:
    - they cannot make H-mark branding/licensing payments
 
 **Questions:**
-- can the member edit their profile?
-- what about the "proof of membership" image(s)?  Are they changed or removed or invalidated in some way?
-- can the member edit their company if they are the only employee?
-- can the inactive member edit their company if they are _not_ the only employee?
+  - can an _inactive_ member edit their profile?
+  - what about the "proof of membership" image(s) for an _inactive_ member?  Is it changed or removed or invalidated in some way?
+  - can an _inactive_ member edit their company if they are the only employee?
+  - can an _inactive_ member edit their company if they are _not_ the only employee?
 
 ---
 
