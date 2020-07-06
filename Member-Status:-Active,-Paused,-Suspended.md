@@ -18,7 +18,7 @@ These cases happen pretty rarely, so handling it via mostly manual processes is 
 If a member is _inactive,_ then:
 - they do not appear on the SHF website to the public: they do not appear in the list of members, on any maps, or in any searches, etc.
 - they cannot make membership payments
-- they cannot delete any of the membership qualification/kwalification documents they have uploaded: These are "frozen" in case they need to be reviewed later as part of an appeals process.
+- they cannot delete any of the membership qualification/kvalifikation documents they have uploaded: These are "frozen" in case they need to be reviewed later as part of an appeals process.
 - if the member is the only employee of a company:
    - the company is not visible to the public on the SHF website: it does not appear in the list of companies, on any maps, or in any searches, etc.
    - they cannot make H-mark branding/licensing payments
