@@ -1,6 +1,14 @@
+
+
 [Model design aspects](https://github.com/AgileVentures/shf-project/wiki/Business-rules-for-managing-membership-status-and-membership-fee-payment#model-design-aspects)
 
 [Production migration strategy](https://github.com/AgileVentures/shf-project/wiki/Business-rules-for-managing-membership-status-and-membership-fee-payment#production-migration-strategy)
+
+## Basic process:
+
+![New and Renewal process](https://github.com/AgileVentures/shf-project/blob/develop/docs/wiki/MembershipApplication%20States%20-%20New%20and%20Renewal%20(2020-07%20v%200.2).png)
+
+---
 
 ## Scenario: User becomes Member (first time or after losing membership)
   - Background
