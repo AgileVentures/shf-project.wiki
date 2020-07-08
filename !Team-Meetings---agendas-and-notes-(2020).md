@@ -1,4 +1,79 @@
 
+## Agenda for 9 juli, 2020 
+
+**Next client meeting scheduled: ..?..**
+- Had a meeting on 6 juli with Fredrik, the SHF board chair.  Ashley will type up some notes.
+
+### [Top Priorities (from our list)](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities):
+1. [Users Acknowledge ("sign") the list of Ethical Guidelines](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#1-users-acknowledge-sign-the-list-of-ethical-guidelines)
+1. Renewals
+2. [Update Member landing page/dashboard](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#2-business-subcategories)
+2. [Business Subcategories](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#2-business-subcategories)
+3. Add another Category to your Membership
+2. [SEO information for Members](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#2--seo-information-for-members)
+3. [Anything that makes it easier for Visitors to search and find Member Company pages](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#4-anything-that-makes-it-easier-for-visitors-to-search-and-find-member-company-pages)
+1. [Supporting Memberships](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#1-supporting-memberships)
+
+
+### 1. Scrum
+- Ashley:
+   - worked with Susanna to figure out why the admin couldn't edit the membership status for a member that did have past payments
+      - the _edit membership status modal_ isn't being displayed because of the CSS `.fade` class.  PT story (bug) created
+   - deployed to production
+   - PRs created
+
+### 2. Parking lot items
+- Deploying: what I'd like to implement [Ashley]
+  - create a git tag
+  - some kind of semantic versioning (e.g.  version 1.01.01)
+  - show the current version (and git REVISION info) in a simple `About...`  modal
+  - automatically create a CHANGELOG.txt file (from the git PRs) _this is a lower priority_
+
+- Documenting [Ashley]:  this is a task from our meeting with Fredrick
+  - I created a PT story, but this is likely to be an _epic_ with many smaller stories
+  - Anyone can help by writing up outlines and basic content and doing screen shots, but the main translation will be in Swedish, so that means work for Susanna.  (Just pointing that out)
+
+
+### 3. PT Stories
+
+   #### 3 a. Current Sprint Work: Review current stories/chores/bugs being worked on
+_Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
+
+   #### 3 b. Backlog: priorities and order ok?  points assigned?
+
+   #### 3 c. Icebox:
+- review any newly added items:  person that added them should give a brief explanation and answer questions
+
+
+#### Any BLOCKERs?
+
+#### Any pair programming that would be helpful?
+
+### 4. Code Quality: Reviewing, Refactoring, technical debt
+
+#### Review the most recent RubyCritic report of the `develop` branch and of the *deployed code*
+
+- What needs to be specifically reviewed and refactored?
+
+
+- Status of current refactoring work
+
+
+### 5. Upcoming or Needed Client Discussions
+- Is the next needed discussion scheduled and confirmed with the client?
+   - agenda / notes ready?
+   - Ready with client demo(s)?
+
+- topics that need discussion with the client:
+
+
+
+
+### 6. Other items
+
+
+---
+
 ## Agenda for 22 juni, 2020 
 
 **Next client meeting scheduled: ..?..**
