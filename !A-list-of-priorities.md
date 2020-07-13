@@ -62,9 +62,12 @@ PT story: https://www.pivotaltracker.com/story/show/169129942
 ### 2. Member Landing page
 **Organization Goal:** Provide a member with clear status of their SHF membership and anything they need to do (e.g. make a payment, agree to Ethical guidelines, etc.)
 
-[Draft of the Member landing page](https://github.com/AgileVentures/shf-project/wiki/Landing-page-sketches-(Members))
+[Draft of the Member Dashboard ~~landing page~~](https://github.com/AgileVentures/shf-project/wiki/Landing-page-sketches-(Members))
 
-- Need to agree on definition / terms:   "dashboard" or  "landing page" or "home page" ...
+- ~~Need to agree on definition / terms:   "dashboard" or  "landing page" or "home page" ...~~~
+
+- We will call this the **Member Dashboard**
+
 
 
 ### 3. Business Subcategories
