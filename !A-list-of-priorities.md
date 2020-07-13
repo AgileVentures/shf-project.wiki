@@ -31,14 +31,12 @@ PT story: https://www.pivotaltracker.com/story/show/169129942
 - what to do if they have not acknowledged after X days?: TBD at a later date.  This probably will be addressed whenever we implement 'User has been not a member for over 2 years'  [the "Active/Inactive" PT story?](https://www.pivotaltracker.com/story/show/173384745)
 
 ### 1.5 (?) RENEWALS
-- version 1.0
-   - in order to make a payment:
-      - members must upload a file (any file)  
-      - must have agreed to the membership guidelines
+
+#### Questions and Examples:
 
 - how early can they do those things before they can renew?  
-   - If their renewal date is 2020-12-31, is it OK that they uploaded a file on 2020-01-01 and agreed on 2020-01-01?
-   - how early can they pay?  any time
+      - If their renewal date is 2020-12-31, is it OK that they uploaded a file on 2020-01-01 and agreed on 2020-01-01?
+      - how early can they pay?  any time
 
 - how long can they pay in advance?
 
@@ -51,22 +49,29 @@ PT story: https://www.pivotaltracker.com/story/show/169129942
    - on 2020-08-02 their membership has expired
    - how long do they stay in the "membership expired" state before they go to 'Inactive' ?
 
+      - what happens when the admin is reviewing a file for renewal and does not think the member qualifies for renewal?
 
+
+### Possible versions:
+- version 1.0
+   - in order to make a payment:
+      - members must upload a file (any file)  
+      - must have agreed to the membership guidelines
 
 - version 2.0
    - admin reviews some files at random (not all of them)
-      - 
 
 
 
-### 2. Member Landing page
+### 2. Member Dashboard ~Landing page~
 **Organization Goal:** Provide a member with clear status of their SHF membership and anything they need to do (e.g. make a payment, agree to Ethical guidelines, etc.)
 
-[Draft of the Member Dashboard ~~landing page~~](https://github.com/AgileVentures/shf-project/wiki/Landing-page-sketches-(Members))
+[Draft of the Member Dashboard ~landing page~](https://github.com/AgileVentures/shf-project/wiki/Landing-page-sketches-(Members))
 
-- ~~Need to agree on definition / terms:   "dashboard" or  "landing page" or "home page" ...~~~
+- [x] Need to agree on definition / terms:   "dashboard" or  "landing page" or "home page" ...
 
-- We will call this the **Member Dashboard**
+   - We will call this the **Member Dashboard**
+   - eventually we need to change the code to use "dashboard" (and also for Users (and "applicants"), etc.)
 
 
 
