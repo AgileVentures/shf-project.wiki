@@ -27,7 +27,7 @@ John gave an overview of HIPS (they're a young, small company getting started). 
 
 
 ### Useful Links
-- https://hips.com/se/docs
+- https://docs.hips.com/docs
 - https://static.hips.com/doc/api/index.html?shell#introduction
 - Usage pricing: https://hips.com/se/pricing
 
