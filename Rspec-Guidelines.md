@@ -37,3 +37,8 @@ Consider using [FactoryBot](https://github.com/thoughtbot/factory_bot)'s `build_
 
 I would argue that event some end-to-end-ish tests, like controller specs should only test that messages are sent correctly; in other cases a cucumber scenario might already fulfill the same objective.
 
+
+
+---
+Ashley:  Here's a really good list of testing guidelines from EvilMartians:  https://github.com/evilmartians/terraforming-rails/blob/master/guides/flaky.md
+- perhaps we can list some of the main guides that we also should use as well as point to it as 'further reading' or another resource
