@@ -1,6 +1,6 @@
 # SHF RSpec guidelines
 
-## Style Guide [WIP]
+## Style Guide
 
 A .rubocop.yml file is provided with the project, configured to also check RSpec and Rails styles.
 
