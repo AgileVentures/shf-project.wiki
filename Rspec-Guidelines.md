@@ -57,15 +57,32 @@ The best way to ensure this is to use a block.  Ex:
 ```
 
 
-## Try not to test a behaviour more than once
+## Make sure tests pass offline
+Tests should not depend on the outside world.
 
+Use VCR and/or mocks (ex: RSpec 'doubles') to simulate any interaction with outside systems.
+
+
+## General testing concepts/guidelines
+
+### Do not test a behaviour more than once
+
+Do not test something already covered in a test. 
+It is repeating code and so causes the same problems:  you will have to be sure to update code in more than one place, etc.
+
+A typical examples would be database operations in unit testing. We know the database works, we checked that in the model specs.
+
+
+### Slow tests encourage sloppy coverage
 Faster tests make developers happy, slow tests tend to encourage a sloppier coverage. While it is usually possible to test using only a subset of examples during development, the full suite should be run at least once locally.
 
-Avoid testing something already covered while inside a new test. A typical examples would be database operations in unit testing. We know the database works, we checked that in the model specs.
 
 Consider using [FactoryBot](https://github.com/thoughtbot/factory_bot)'s `build_stubbed` method instead of `create`, for example, or RSpec `stubs` and `doubles`.
 
-I would argue that event some end-to-end-ish tests, like controller specs should only test that messages are sent correctly; in other cases a cucumber scenario might already fulfill the same objective.
+### End-to-end tests
+Some end-to-end-ish tests, like controller specs should only test that messages are sent correctly; in other cases a cucumber scenario might already fulfill the same objective.
+
+When you are doing end-to-end tests, mock/stub as much as you possibly can _while still ensuring you are testing the right things._
 
 
 
