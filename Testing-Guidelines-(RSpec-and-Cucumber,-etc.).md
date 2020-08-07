@@ -76,6 +76,10 @@ Faster tests make developers happy, slow tests tend to encourage a sloppier cove
 
 Consider using [FactoryBot](https://github.com/thoughtbot/factory_bot)'s `build_stubbed` method instead of `create`, for example, or RSpec `stubs` and `doubles`.
 
+### Tests are code that doesn’t have tests; keep them simple.
+
+If it's hard to write simple tests then probably the code base is too interdependent and you might want to refactor it.
+
 ### End-to-end tests
 Some end-to-end-ish tests, like controller specs should only test that messages are sent correctly; in other cases a cucumber scenario might already fulfill the same objective.
 
