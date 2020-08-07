@@ -19,6 +19,10 @@
    - [Resolving Pull Request merge conflicts](https://github.com/AgileVentures/shf-project/wiki/Resolving-Pull-Request-merge-conflicts)
 - [Workflow: Using PivotalTracker](https://github.com/AgileVentures/shf-project/wiki/Workflow:-Using-Pivotal-Tracker) - how we use PivotalTracker
 
+- [Testing Guidelines](https://github.com/AgileVentures/shf-project/wiki/Testing-Guidelines-(RSpec-and-Cucumber,-etc.))
+
+
+
 ### Meeting Agendas and Notes
 We have a weekly **team** meeting (scrum & review) every **MONDAY and THURSDAY at 17:30 UTC** (== 18:30 CET, 12:30 EDT, 9:30 PDT). We review the current state of the project with each other and plan ahead for the upcoming client meeting.  _(Here is a blank agenda you can copy and paste for each meeting: [[Team Meeting Agenda template]])_
 
