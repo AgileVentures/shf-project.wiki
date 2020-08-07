@@ -4,9 +4,10 @@
 
 A .rubocop.yml file is provided with the project, configured to also check RSpec and Rails styles.
 
+You can read about the [RSpec styles expected here.](https://rspec.rubystyle.guide/)
+
 This can be used with an editor or IDE to check or autocorrect code in the tests; alternatively it is possible to run `bundle exec rubocop` from the command line, with the option to auto-fix file (`bundle exec rubocop -a`).
 
-**Note:** this is not yet enforced, as we are still setting up the configuration file and gems for rubocop.
 
 ## Run examples in random order
 
