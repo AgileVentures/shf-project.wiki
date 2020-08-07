@@ -10,9 +10,6 @@ This can be used with an editor or IDE to check or autocorrect code in the tests
 
 ---
 
-- no before(:all)
-
-
 ## Run examples in random order
 
 RSpec is configured to run with `--order random` by default.
