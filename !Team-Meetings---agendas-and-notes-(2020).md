@@ -1,4 +1,90 @@
 
+## Agenda for 27 August, 2020 
+
+**Next client meeting scheduled: ..?..**
+
+
+### [Top Priorities (from our list)](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities):
+1. [Users Acknowledge ("sign") the list of Ethical Guidelines](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#1-users-acknowledge-sign-the-list-of-ethical-guidelines)
+1. Renewals
+2. [Update Member landing page/dashboard](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#2-business-subcategories)
+2. [Business Subcategories](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#2-business-subcategories)
+3. Add another Category to your Membership
+2. [SEO information for Members](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#2--seo-information-for-members)
+3. [Anything that makes it easier for Visitors to search and find Member Company pages](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#4-anything-that-makes-it-easier-for-visitors-to-search-and-find-member-company-pages)
+1. [Supporting Memberships](https://github.com/AgileVentures/shf-project/wiki/!A-list-of-priorities#1-supporting-memberships)
+
+
+### 1. Scrum
+
+
+### 2. Parking lot items
+   1. Proof of Membership: The image that is a member's proof of current membership in SHF
+      1. who can access the simple .jpg file that is a member's proof of membership?  EVERYONE
+         - Patrick will create an endpoint (publicly available route) for the .jpg file
+
+       Notes:
+       1. "jpg proof of membership"  [endpoint]
+       Anyone should be able to access/download the jpg of a Member's proof of membership.
+
+          A member needs to be able to download their proof of membership image
+          so that they can show it to potential customers.
+
+          Because some may view the proof of membership image in an iFrame,
+          we cannot check who is accessing the jpg proof of membership,
+          so we must set access so that anyone can access the jpg proof of membership.
+          Some (members, usually) will download this to put into their WordPress blogs,
+          etc.
+
+        2. See the image as HTML with helper text  (has the text at the bottom about size and short url)
+           should this one have any security?
+           - used for those accessing it via iFrame
+
+           Will this still be needed once (#1 endpoint) is done?
+           Nope.  #1 will replace this version.  (Susanna will let people know that #1 is available)
+
+
+
+### 3. PT Stories
+
+   #### 3 a. Current Sprint Work: Review current stories/chores/bugs being worked on
+_Mark as "Accept" (feature),  "Deliver" (bug), or  "Finished" (chore) if team agrees_
+
+   #### 3 b. Backlog: priorities and order ok?  points assigned?
+
+   #### 3 c. Icebox:
+- review any newly added items:  person that added them should give a brief explanation and answer questions
+
+
+#### Any BLOCKERs?
+
+#### Any pair programming that would be helpful?
+
+### 4. Code Quality: Reviewing, Refactoring, technical debt
+
+#### Review the most recent RubyCritic report of the `develop` branch and of the *deployed code*
+
+- What needs to be specifically reviewed and refactored?
+
+
+- Status of current refactoring work
+
+
+### 5. Upcoming or Needed Client Discussions
+- Is the next needed discussion scheduled and confirmed with the client?
+   - agenda / notes ready?
+   - Ready with client demo(s)?
+
+- topics that need discussion with the client:
+
+
+
+
+### 6. Other items
+
+
+---
+
 ## Agenda for 9 juli, 2020 
 
 **Next client meeting scheduled: ..?..**
