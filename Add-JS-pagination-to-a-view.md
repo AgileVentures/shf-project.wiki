@@ -45,7 +45,7 @@ The example code used here can be seen in its entirety at ```app/views/companies
 Note that the last hash argument to sort_link is explained [here](https://github.com/activerecord-hackery/ransack/issues/124).
 
 #### Embed the table in a div with an ID
-In the code snippet above the table is contained in a div with ID == #companies_list.
+In the code snippet above the table is contained in a div with ID == `#companies_list`.
 
 We will use that ID later in order to replace the div with a new pagination page.
 
