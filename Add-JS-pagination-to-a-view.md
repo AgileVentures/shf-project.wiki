@@ -93,7 +93,7 @@ The footer looks like this:
 ```
 In the code above, we are:
 
-1. Using a renderer provided by the ```will_paginate-bootstrap``` gem,
+1. Using a renderer (WillPaginate::ActionView::BootstrapLinkRenderer)provided by the ```will_paginate-bootstrap``` gem (see `module RemoteLinkPaginationHelper` to see how that is used),
 2. Specifying ```link_options``` that will result is an XHR request being sent to the controller (read about the ```remote: true``` option for Rails links in the reference cited above), and,
 3. Specifying a class (here, ```.companies_pagination```) that will be applied to all of the pagination links (we'll use that later).  This class should be unique to this particular paginated table on this page (that is, if another paginated table is present on this page also then that table should have _another_ class specified here), and,
 4. Adding a `select` tag that allows the user to select how many items to show on a pagination page.
