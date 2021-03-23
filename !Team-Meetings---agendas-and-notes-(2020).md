@@ -1,3 +1,29 @@
+Been on kind of a light schedule for working and tracking items since August 2020. 
+_(hello pandemic)_
+
+
+Decisions from Susanna and Fredrik (SHF Board Chair)
+
+From PivotalTracker: Renewal Process
+https://www.pivotaltracker.com/story/show/175802657
+
+Decision:
+
+Reminder sent When their payment runs out - 90 days
+User fills in membership guidelines
+(That's checked off)
+Submits a file
+( Submit file checked off)
+Pays
+( Payment checked off)
+365 days minus 90 days
+= Reminder of time to renew.
+
+if a member has paid ahead they just wont need to go through the process until it is time for them to renew.
+
+And like now if they are unpaid/unrenewed they will be invisible. They are allowed to linger unpaid for 3 years before being manually deleted after a manual heads up (phone if possible, otherwise email) and will need to reapply etc.
+
+
 
 ## Agenda for 27 August, 2020 
 
