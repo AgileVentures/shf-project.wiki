@@ -14,4 +14,4 @@
 > In order to finalize the payment, and initiate the payout to you, you need to capture the order after you have shipped it to the consumer. You can either use our APIs for 
 managing orders, or you can perform this action manually each time in our Merchant Portal.
 
-Do you want to complete the "capture order" (their term for this) in the Merchant Portal, or should we do in via the app?
+Do you want to complete the "capture order" (their term for this) in the Merchant Portal, or should we do this in via the app?
