@@ -6,7 +6,7 @@
 - BankID
 - Klarna
 
-* We could add ["external payment options"](https://developers.klarna.com/documentation/klarna-checkout/in-depth/external-payment-methods/) to this - but then we're responsible for the managing the order process, so more complexity for us.  Do we want to explore that?
+* We could add ["external payment options"](https://developers.klarna.com/documentation/klarna-checkout/in-depth/external-payment-methods/) to this - but then we're responsible for managing the order process, so more complexity for us.  Do we want to explore that?
 * Is "BankID" the same as Swish?  I don't think so.  Anyway, I did find this reference for a possible future Swish option(?): https://www.swish.nu/newsroom/news/klarna-bank-connects-to-swish
 
 2. After the payment has been acknowledged by us, there is a final step to make sure the payment flows to SHF:
