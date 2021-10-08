@@ -1,5 +1,3 @@
-# Backups on AWS
-
 **“Backups”** mean the data in the system, and _does not include the files that members upload._  We can back those up separately and less frequently.  It _does_ include files uploaded by SHF admins.
 
 **Financial info** must be kept for 10 years
@@ -9,7 +7,7 @@
 **SHF Board reviewed and approved** the schedule and how long information must be kept on the Google Doc "Frågor från utvecklarna av hemsidan" ("Questions from the website developers") 2021-04-12.  (Owner of that document is @thesuss)
 
 
-## Unanswered Questions
+# Unanswered Questions
 
 1. [ ] How long do we need to keep backups for answering and dealing with members and applicants (for someone has a dispute or problem or question)?
 
@@ -26,7 +24,7 @@ financial info 10 yrs
 5. [ ] @thesuss: _Perhaps put on Loopia instead of a monthly charging place?_ 
 
 
-## Backup schedule
+# Backup schedule
 
 | backup frequency  | how long to keep  | AWS storage class| notes  | 
 |-------------------|-------------------|------------------|--------|
@@ -36,7 +34,7 @@ financial info 10 yrs
 | yearly  |  all years | Deep Archive  | backup on 1 January  |   
 
 
-#### Ex: Today is 31 March, 2021
+### Ex: Today is 31 March, 2021
 
 We would have these backups:
 - Every day for the past 2 months: all of March and all of February
