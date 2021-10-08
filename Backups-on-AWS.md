@@ -23,7 +23,7 @@ financial info 10 yrs
 
 5. [ ] @thesuss: _Perhaps put on Loopia instead of a monthly charging place?_ 
 
-6. [ ] Should we back up user uploaded files as a courtesy?  [[(See draft schedule below)|#backup-schedule-for-shf-user-uploaded-files]]
+6. [ ] Should we back up user uploaded files as a courtesy?  [(See draft schedule below)](#backup-schedule-for-shf-user-uploaded-files)
 
 
 
