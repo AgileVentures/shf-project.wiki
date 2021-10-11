@@ -33,8 +33,8 @@ financial info 10 yrs
 |-------------------|-------------------|------------------|--------|
 | daily  | 2 months  | STANDARD IA  | Ex: months 1 & 2  |   
 | weekly  | -  |   | not needed  |   
-| monthly  | 12 months  | Glacier  | Ex: months 3 - 15  |   
-| yearly  |  all years | Deep Archive  | backup on 1 January  |   
+| monthly (backups made on the 1st of each month)  | 12 months  | Glacier  | Ex: months 3 - 15  |   
+| yearly (backups made on 1 January of each year) |  all years | Deep Archive  |   |   
 
 
 ### Ex: Today is 31 March, 2021
