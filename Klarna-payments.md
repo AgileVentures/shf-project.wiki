@@ -1,3 +1,14 @@
+#### Testing Klarna
+
+[Klarna Test Environment](https://docs.klarna.com/resources/test-environment/)
+
+##### SHF Test Environmentals:
+
+ - SHF_KLARNA_CHECKOUT_URL = 'https://api.playground.klarna.com/checkout/v3/orders/'
+ - SHF_KLARNA_ORDER_MGMT_URL = 'https://api.playground.klarna.com/ordermanagement/v1/orders/'
+ - SHF_KLARNA_API_AUTH_USERNAME_DEV = 'PK37529_9397d245f192'
+ - SHF_KLARNA_API_AUTH_PASSWORD_DEV = 'oQDZtwYlJIqVRi1R'
+
 #### Notes
 
 1. Test account - are emails sent?
